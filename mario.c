@@ -4,18 +4,10 @@
 int main(void)
 {
     // Get size of grid
+    int n = get_size();
 
-
-    //Print the grid of brics
-    for(int i=0; i<n; i++)
-    {
-        for(int j=0; j<n; j++)
-        {
-            printf("#");
-        }
-        printf("\n");
-    }
-    printf("\n");
+    //Print grid of brics
+    print_grid(n);
 }
 
 int get_size(void)
@@ -27,4 +19,17 @@ int get_size(void)
     }
     while (n < 1);
     return n;
+}
+
+void print_grid(int size)
+{
+    for(int i=0; i<n; i++)
+    {
+        for(int j=0; j<n; j++)
+        {
+            printf("#");
+        }
+        printf("\n");
+    }
+    printf("\n");
 }
