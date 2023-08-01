@@ -11,7 +11,7 @@ int main(void)
     }
     while (n < 1);
 
-    //Print the Gird
+    //Print the grid of brics
     for(int i=0; i<n; i++)
     {
         for(int j=0; j<n; j++)
