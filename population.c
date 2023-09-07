@@ -7,5 +7,11 @@ int main(void)
 
     int final_population = get_int("What is the final population?");
 
-    
+    int year_count = 0;
+
+    while(initial_population == final_population)
+    {
+        initial_population = initial_population + initial_population/3 - initial_population/4;
+        year_count++;
+    }
 }
