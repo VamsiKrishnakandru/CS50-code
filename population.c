@@ -16,7 +16,7 @@ int main(void)
 
     while(initial_population < final_population)
     {
-        initial_population = initial_population + initial_population/3 - initial_population/4;
+        initial_population += initial_population / 12;
         year_count++;
     }
 
