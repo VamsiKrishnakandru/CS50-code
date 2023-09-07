@@ -9,9 +9,11 @@ int main(void)
 
     int year_count = 0;
 
-    while(initial_population == final_population)
+    while(initial_population < final_population)
     {
         initial_population = initial_population + initial_population/3 - initial_population/4;
         year_count++;
     }
+
+    printf("Number of years to reach final population: %d", year_count);
 }
