@@ -9,10 +9,7 @@ int main(void)
     printf("After:  ");
     for (int i = 0; i < strlen(s); i++)
     {
-        if (islower(s[i]))
-        {
-            printf("%c", toupper(s[i]));
-        
+        printf("%c", toupper(s[i]));
     }
     printf("\n");
 }
