@@ -14,7 +14,7 @@ int main(void)
 
     twice[0] = 1;
     printf("%i\n", twice[0]);
-    for (int i = 0; i < length; i++)
+    for (int i = 1; i < length; i++)
     {
         twice[i] = 2 * twice[i-1];
         printf("%i\n", twice[i]);
