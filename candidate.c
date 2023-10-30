@@ -1,14 +1,14 @@
 #include <stdio.h>
 #include <cs50.h>
 
-candidate get_candidate(string prompt);
-
 typedef struct
 {
     string name;
     int votes;
 }
 candidate;
+
+candidate get_candidate(string prompt);
 
 int main(void)
 {
