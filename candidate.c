@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <cs50.h>
 
-
+candidate get_candidate(string prompt);
 
 typedef struct
 {
@@ -14,7 +14,7 @@ int main(void)
 {
     candidate president = get_candidate("Enter a candidate: ");
     printf("%s\n", president.name);
-    printf("%s\n", president.votes);
+    printf("%i\n", president.votes);
 }
 
 candidate get_candidate(string prompt)
