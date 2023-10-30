@@ -6,10 +6,14 @@ int factorial(int number);
 int main(void)
 {
     // Prompt the user for a number
-    int n = get_int()
+    int n = get_int("Type a number: ");
+    printf("%i\n", factorial(n));
 }
 
 int factorial(int number)
 {
-
+    if (number == 1)
+    {
+        return 1;
+    }
 }
