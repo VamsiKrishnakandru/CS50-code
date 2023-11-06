@@ -1,8 +1,8 @@
 #include <stdio.h>
-#include <cs50.h>
 
 int main(void)
 {
-    string s = "HI!";
-    printf("%p\n", s);
+    int n = 50;
+    int *p = &n;
+    printf("%p\n", p);
 }
