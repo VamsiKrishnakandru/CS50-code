@@ -4,5 +4,5 @@ int main(void)
 {
     int x;
     print("x: ");
-    scanf();
+    scanf("%i", &x);
 }
