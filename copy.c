@@ -10,9 +10,9 @@ int main(void)
 
     char *t = malloc(strlen(s) + 1);
 
-    for (int i = 0; i < strlen[s] + 1; i++)
+    for (int i = 0; i < strlen(s) + 1; i++)
     {
-        t[i] = s[i]
+        t[i] = s[i];
     }
 
     if (strlen(t) > 0)
