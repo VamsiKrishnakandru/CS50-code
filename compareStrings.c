@@ -8,10 +8,10 @@ int main(void)
 
     if (s == t)
     {
-        printf("");
+        printf("Same\n");
     }
     else
     {
-        printf("x is equal to y\n");
+        printf("Different\n");
     }
 }
