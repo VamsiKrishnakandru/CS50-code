@@ -73,4 +73,6 @@ void cardCompany(long number, int digitCount)
     }
     firstTwoDigits = number / firstTwoDigits;
     printf("%li\n", firstTwoDigits);
+
+    if (firstTwoDigits == )
 }
