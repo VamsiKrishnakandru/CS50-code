@@ -3,6 +3,7 @@
 
 int calculate_quarters(int cents);
 int calculate_dimes(int cents);
+int calculate_nickels(int cents);
 
 int main(void)
 {
@@ -58,4 +59,16 @@ int calculate_dimes(int cents)
         cents = cents - 10;
     }
     return dimes;
+}
+
+int calculate_nickels(int cents)
+{
+    // Calculate how many nickels you should give customer
+    int nickels = 0;
+    while (cents >= 5)
+    {
+        nickels++;
+        cents = cents - 5;
+    }
+    return nickels;
 }
