@@ -24,7 +24,7 @@ void validate(long number)
     int sum = 0;
     while (i < number)
     {
-        int product = 2 * (number / i);
+        int product = 2 * ((number / i) % 10);
         if (product > 9)
         {
             sum = sum + (product % 10) + 1;
@@ -32,6 +32,6 @@ void validate(long number)
             sum = sum + product;
         }
         i = i * 100;
-        printf("%i\n", sum);
     }
+    printf("%i\n", sum);
 }
