@@ -60,4 +60,9 @@ void cardCompany(long number, int digitCount)
 {
     // To find the company that the card belongs to
     int firstTwoDigits = 0;
+    for (int i; i < digitCount; i++)
+    {
+        firstTwoDigits = firstTwoDigits * 10;
+    }
+    firstTwoDigits = firstTwoDigits
 }
