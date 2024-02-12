@@ -12,7 +12,9 @@ int main(void)
     for (int i = 0; i < height; i++)
     {
         // Print row of bricks
-        print_row(i + 1, height - (i + 1));
+        print_row(height - (i + 1), i + 1);
+        // Print new line
+        printf("\n");
     }
 }
 
