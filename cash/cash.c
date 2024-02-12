@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-int calculate_quarters(int cents, int denomination);
+int calculate(int cents, int denomination);
 
 int main(void)
 {
@@ -34,11 +34,10 @@ int main(void)
     // Calculate how many pennies you should give customer
     int pennies = calculate(cents, 10);
 
-    // Subtract the value of those pennies from remaining cents
-    cents = cents - (pennies * 10);
-
     // Sum the number of quarters, dimes, nickels, and pennies used
+    int sum = quarters + dimes + cents + pennies;
     // Print that sum
+    printf("%i\n", sum);
 }
 
 int calculate(int cents, int denomination)
