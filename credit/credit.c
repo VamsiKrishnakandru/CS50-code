@@ -20,11 +20,5 @@ int main(void)
 void validate(long number)
 {
     //Using Luhn's Algorithm
-    int coins = 0;
-    while (cents >= denomination)
-    {
-        coins++;
-        cents = cents - denomination;
-    }
-    return coins;
+    for (int i = 0; i < )
 }
