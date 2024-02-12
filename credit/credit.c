@@ -15,13 +15,14 @@ int main(void)
     while (number < 0);
 
     // Validate the number using Luhn's Algorithm
-    if (validate(number) == 0)
+    int digitCount = validate(number);
+    if (digitCount == 0)
     {
         printf("INVALID\n");
     }
     else
     {
-        cardCompany(number);
+        cardCompany(number, digitCount);
     }
 }
 
@@ -52,10 +53,10 @@ int validate(long number)
         i = i * 10;
         k++;
     }
-    return sum % 10 == 0 : k ? 0;
+    return sum % 10 == 0 : k - 1 ? 0;
 }
 
-void cardCompany(long number)
+void cardCompany(long number, int digitCount)
 {
     // To find the company that the card belongs to
     int firstTwoDigits = 0;
