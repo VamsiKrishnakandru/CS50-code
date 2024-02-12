@@ -66,6 +66,7 @@ int validate(long number)
 void cardCompany(long number, int digitCount)
 {
     // To find the company that the card belongs to
+    printf("%i\n", digitCount);
     int firstTwoDigits = 0;
     for (int i = 0; i < digitCount; i++)
     {
