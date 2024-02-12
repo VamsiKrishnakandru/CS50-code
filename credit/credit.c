@@ -72,7 +72,21 @@ void cardCompany(long number, int digitCount)
         firstTwoDigits = firstTwoDigits * 10;
     }
     firstTwoDigits = number / firstTwoDigits;
-    printf("%li\n", firstTwoDigits);
 
-    if (firstTwoDigits == )
+    if (firstTwoDigits == 34 || firstTwoDigits == 37)
+    {
+        printf("AMEX\n");
+    }
+    else if (firstTwoDigits < 56 && firstTwoDigits > 50)
+    {
+        printf("MASTERCARD\n");
+    }
+    else if (firstTwoDigits < 50 && firstTwoDigits > 39)
+    {
+        printf("VISA\n");
+    }
+    else
+    {
+        printf("INVALID\n");
+    }
 }
