@@ -31,6 +31,12 @@ void print_row(int spaces, int bricks)
     {
         printf("#");
     }
+    printf("  ");
+    // Print bricks
+    for (int i = 0; i < bricks; i++)
+    {
+        printf("#");
+    }
 }
 
 int get_height()
