@@ -2,6 +2,7 @@
 #include <stdio.h>
 
 int calculate_quarters(int cents);
+int calculate_dimes(int cents);
 
 int main(void)
 {
@@ -20,7 +21,10 @@ int main(void)
     cents = cents - (quarters * 25);
 
     // Calculate how many dimes you should give customer
+    int dimes = calculate_quarters(cents);
+
     // Subtract the value of those dimes from remaining cents
+    cents = cents - (dimes * 10);
 
     // Calculate how many nickels you should give customer
     // Subtract the value of those nickels from remaining cents
@@ -42,4 +46,16 @@ int calculate_quarters(int cents)
         cents = cents - 25;
     }
     return quarters;
+}
+
+int calculate_dimes(int cents)
+{
+    // Calculate how many dimes you should give customer
+    int dimes = 0;
+    while (cents >= 10)
+    {
+        dimes++;
+        cents = cents - 10;
+    }
+    return dimes;
 }
