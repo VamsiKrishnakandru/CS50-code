@@ -64,5 +64,6 @@ void cardCompany(long number, int digitCount)
     {
         firstTwoDigits = firstTwoDigits * 10;
     }
-    firstTwoDigits = (number / firstTwoDigits) * 10 + (number / (firstTwoDigits / 10)) * 10;
+    firstTwoDigits = (number / firstTwoDigits) * 10 + (number / (firstTwoDigits / 10)) % 10;
+    printf("%i\n", firstTwoDigits);
 }
