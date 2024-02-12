@@ -2,6 +2,7 @@
 #include <stdio.h>
 
 int validate(long number);
+void cardCompany(long number);
 
 int main(void)
 {
@@ -20,7 +21,7 @@ int main(void)
     }
     else
     {
-        
+        cardCompany(number);
     }
 }
 
@@ -52,4 +53,10 @@ int validate(long number)
         k++;
     }
     return sum % 10 == 0 : 1 ? 0;
+}
+
+void cardCompany(long number)
+{
+    // To find the company that the card belongs to
+    int firstTwoDigits;
 }
