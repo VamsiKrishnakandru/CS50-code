@@ -26,9 +26,10 @@ void validate(long number)
         int product = 2 * ((number % (i * 10)) - (number % i) - (i * 10));
         if (product > 9)
         {
-            sum = sum + product % 10 ;
+            sum = sum + product % 10 + 1;
+        } else {
+            sum = sum + product;
         }
-        sum = sum +
         i = i * 100;
     }
 }
