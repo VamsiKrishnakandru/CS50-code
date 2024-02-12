@@ -31,7 +31,7 @@ int validate(long number)
     // Using Luhn's Algorithm
     long i = 1;
     int sum = 0, k = 1;
-    while (i < number)
+    while (i <= number)
     {
         if (k % 2 == 0)
         {
