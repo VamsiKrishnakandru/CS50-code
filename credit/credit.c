@@ -20,7 +20,7 @@ int main(void)
 void validate(long number)
 {
     //Using Luhn's Algorithm
-    int i = 1, sum = 0;
+    int i = 10, sum = 0;
     while (i < number)
     {
         sum = sum + 2 * (number % (i * 10) - number % i);
