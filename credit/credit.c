@@ -37,7 +37,7 @@ void validate(long number)
             }
         }
 
-        i = i * 100;
+        i = i * 10;
     }
     printf("%i\n", sum);
 }
