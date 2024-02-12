@@ -35,7 +35,7 @@ int main(void)
     int pennies = calculate(cents, 1);
 
     // Sum the number of quarters, dimes, nickels, and pennies used
-    int sum = quarters + dimes + cents + pennies;
+    int sum = quarters + dimes + nickels + pennies;
     // Print that sum
     printf("%i\n", sum);
 }
