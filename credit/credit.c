@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-int validation(int cents, int denomination);
+void validate(long number);
 
 int main(void)
 {
@@ -11,12 +11,15 @@ int main(void)
     {
         number = get_long("Number: ");
     }
-    while (number < 0 || number > 9999999999999999);
+    while (number < 0);
+
+    //Validate the number using Luhn's Algorithm
+    validate(number);
 }
 
-int validation(int cents, int denomination)
+void validate(long number)
 {
-    // Calculate how many coins you should give customer
+    //Using Luhn's Algorithm
     int coins = 0;
     while (cents >= denomination)
     {
