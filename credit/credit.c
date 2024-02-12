@@ -58,5 +58,5 @@ int validate(long number)
 void cardCompany(long number)
 {
     // To find the company that the card belongs to
-    int firstTwoDigits;
+    int firstTwoDigits = 0;
 }
