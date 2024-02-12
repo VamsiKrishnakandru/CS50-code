@@ -24,14 +24,14 @@ void validate(long number)
     int sum = 0;
     while (i < number)
     {
-        int product = 2 * ((number % (i * 10)) / i);
+        int product = 2 * (number / i);
         if (product > 9)
         {
             sum = sum + (product % 10) + 1;
         } else {
             sum = sum + product;
         }
-        i = i * 1000;
+        i = i * 100;
         printf("%i\n", sum);
     }
 }
