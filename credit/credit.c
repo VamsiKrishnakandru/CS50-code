@@ -53,7 +53,14 @@ int validate(long number)
         i = i * 10;
         k++;
     }
-    return sum % 10 == 0 : k - 1 ? 0;
+    if (sum % 10 == 0)
+    {
+        return k-1;
+    }
+    else
+    {
+        return 0;
+    }
 }
 
 void cardCompany(long number, int digitCount)
