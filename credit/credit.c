@@ -21,10 +21,10 @@ void validate(long number)
 {
     // Using Luhn's Algorithm
     long i = 1;
-    int sum = 0;
+    int sum = 0, k = 1;
     while (i < number)
     {
-        if (i % 10 == 0)
+        if (k % 2 == 0)
         {
             int product = 2 * ((number / i) % 10);
             if (product > 9)
@@ -36,8 +36,13 @@ void validate(long number)
                 sum = sum + product;
             }
         }
+        else
+        {
+            sum = sum + ((number / i) % 10);
+        }
 
         i = i * 10;
+        k++;
     }
     printf("%i\n", sum);
 }
