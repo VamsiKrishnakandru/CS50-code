@@ -20,7 +20,8 @@ int main(void)
 void validate(long number)
 {
     //Using Luhn's Algorithm
-    int i = 10, sum = 0;
+    long i = 10;
+    int sum = 0;
     while (i < number)
     {
         int product = 2 * ((number % (i * 10)) / i);
@@ -31,6 +32,6 @@ void validate(long number)
             sum = sum + product;
         }
         i = i * 1000;
+        printf("%i\n", sum);
     }
-    printf("%i", sum);
 }
