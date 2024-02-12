@@ -9,14 +9,14 @@ int main(void)
 
     for(int i=0; i<height; i++)
     {
-        print_row(i);
+        print_row(i+1);
         printf("\n");
     }
 }
 
 void print_row(int lenght)
 {
-    for(int j=0; j<lenght+1; j++)
+    for(int j=0; j<lenght; j++)
         {
             printf("#");
         }
