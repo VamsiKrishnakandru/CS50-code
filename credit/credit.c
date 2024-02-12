@@ -23,11 +23,10 @@ void validate(long number)
     int i = 10, sum = 0;
     while (i < number)
     {
-        int digitSum = 0;
         int product = 2 * ((number % (i * 10)) - (number % i) - (i * 10));
         if (product > 9)
         {
-            digitSum = digitSum + nu
+            sum = sum + product % 10 ;
         }
         sum = sum +
         i = i * 100;
