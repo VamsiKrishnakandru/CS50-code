@@ -24,7 +24,7 @@ void validate(long number)
     int sum = 0;
     while (i < number)
     {
-        if (i % 100 == 0)
+        if (i % 10 == 0)
         {
             int product = 2 * ((number / i) % 10);
             if (product > 9)
