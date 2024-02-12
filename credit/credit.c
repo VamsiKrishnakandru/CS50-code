@@ -20,5 +20,5 @@ int main(void)
 void validate(long number)
 {
     //Using Luhn's Algorithm
-    for (int i = 0; i < )
+    while (i < )
 }
