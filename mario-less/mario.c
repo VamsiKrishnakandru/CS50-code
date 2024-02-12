@@ -2,8 +2,36 @@
 #include <stdio.h>
 
 void print_row(int spaces, int bricks);
+int get_height();
 
 int main(void)
+{
+    // Get the height from the function
+    int height = get_height();
+    // Print a pyramid of that height
+    for (int i = 0; i < height; i++)
+    {
+        // Print row of bricks
+        print_row(i + 1, height - (i + 1));
+    }
+}
+
+void print_row(int spaces, int bricks)
+{
+    // Print spaces
+    for (int i = 0; i < spaces; i++)
+    {
+        printf(" ");
+    }
+
+    // Print bricks
+    for (int i = 0; i < bricks; i++)
+    {
+        printf("#");
+    }
+}
+
+int get_height()
 {
     // Prompt the user for the pyramid's height
     int n;
@@ -13,16 +41,5 @@ int main(void)
     }
     while (n < 1);
 
-    // Print a pyramid of that height
-    for (int i = 0; i < n; i++)
-    {
-        // Print row of bricks
-    }
-}
-
-void print_row(int spaces, int bricks)
-{
-    // Print spaces
-
-    // Print bricks
+    return n;
 }
