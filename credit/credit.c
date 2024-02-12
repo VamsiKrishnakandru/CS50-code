@@ -55,7 +55,7 @@ int validate(long number)
     }
     if (sum % 10 == 0)
     {
-        return k-1;
+        return k - 1;
     }
     else
     {
