@@ -1,6 +1,8 @@
 #include <cs50.h>
 #include <stdio.h>
 
+int calculate_quarters(int cents);
+
 int main(void)
 {
     // Prompt the user for change owed, in cents
@@ -12,7 +14,10 @@ int main(void)
     while (cents < 0);
 
     // Calculate how many quarters you should give customer
+    int quarters = calculate_quarters(cents);
+
     // Subtract the value of those quarters from cents
+    cents = cents - (quarters * 25);
 
     // Calculate how many dimes you should give customer
     // Subtract the value of those dimes from remaining cents
