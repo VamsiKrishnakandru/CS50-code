@@ -23,7 +23,8 @@ void validate(long number)
     int i = 10, sum = 0;
     while (i < number)
     {
-        sum = sum + 2 * (number % (i * 10) - number % i);
+        int product = 2 * (number % (i * 10) - number % i);
+        sum = sum + 
         i = i * 100;
     }
 }
