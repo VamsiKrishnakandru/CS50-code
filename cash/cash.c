@@ -26,3 +26,15 @@ int main(void)
     // Sum the number of quarters, dimes, nickels, and pennies used
     // Print that sum
 }
+
+int calculate_quarters(int cents)
+{
+    // Calculate how many quarters you should give customer
+    int quarters = 0;
+    while (cents >= 25)
+    {
+        quarters++;
+        cents = cents - 25;
+    }
+    return quarters;
+}
