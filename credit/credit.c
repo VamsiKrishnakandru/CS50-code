@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-void validate(long number);
+int validate(long number);
 
 int main(void)
 {
@@ -14,10 +14,17 @@ int main(void)
     while (number < 0);
 
     // Validate the number using Luhn's Algorithm
-    validate(number);
+    if (validate(number) == 0)
+    {
+        printf("INVALID\n");
+    }
+    else
+    {
+        
+    }
 }
 
-void validate(long number)
+int validate(long number)
 {
     // Using Luhn's Algorithm
     long i = 1;
@@ -44,5 +51,5 @@ void validate(long number)
         i = i * 10;
         k++;
     }
-    printf("%i\n", sum);
+    return sum % 10 == 0 : 1 ? 0;
 }
