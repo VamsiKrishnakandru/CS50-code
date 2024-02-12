@@ -66,11 +66,11 @@ int validate(long number)
 void cardCompany(long number, int digitCount)
 {
     // To find the company that the card belongs to
-    int firstTwoDigits = 0;
+    long firstTwoDigits = 1;
     for (int i = 0; i < digitCount; i++)
     {
         firstTwoDigits = firstTwoDigits * 10;
     }
     firstTwoDigits = (number / firstTwoDigits) * 10 + (number / (firstTwoDigits / 10)) % 10;
-    printf("%i\n", firstTwoDigits);
+    printf("%li\n", firstTwoDigits);
 }
