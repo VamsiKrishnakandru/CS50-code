@@ -26,13 +26,13 @@ int main(void)
     cents = cents - (dimes * 10);
 
     // Calculate how many nickels you should give customer
-    int nickels = calculate(cents, 10);
+    int nickels = calculate(cents, 5);
 
     // Subtract the value of those nickels from remaining cents
-    cents = cents - (nickels * 10);
+    cents = cents - (nickels * 5);
 
     // Calculate how many pennies you should give customer
-    int pennies = calculate(cents, 10);
+    int pennies = calculate(cents, 1);
 
     // Sum the number of quarters, dimes, nickels, and pennies used
     int sum = quarters + dimes + cents + pennies;
