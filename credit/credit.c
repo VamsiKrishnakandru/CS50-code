@@ -2,7 +2,7 @@
 #include <stdio.h>
 
 int validate(long number);
-void cardCompany(long number);
+void cardCompany(long number, int digitCount);
 
 int main(void)
 {
@@ -52,7 +52,7 @@ int validate(long number)
         i = i * 10;
         k++;
     }
-    return sum % 10 == 0 : 1 ? 0;
+    return sum % 10 == 0 : k ? 0;
 }
 
 void cardCompany(long number)
