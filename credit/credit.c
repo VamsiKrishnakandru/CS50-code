@@ -67,10 +67,10 @@ void cardCompany(long number, int digitCount)
 {
     // To find the company that the card belongs to
     long firstTwoDigits = 1;
-    for (int i = 1; i < digitCount; i++)
+    for (int i = 2; i < digitCount; i++)
     {
         firstTwoDigits = firstTwoDigits * 10;
     }
-    firstTwoDigits = (number / firstTwoDigits) / 10;
+    firstTwoDigits = number / firstTwoDigits;
     printf("%li\n", firstTwoDigits);
 }
