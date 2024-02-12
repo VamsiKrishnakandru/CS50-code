@@ -4,8 +4,8 @@
 int main(void)
 {
     string first_name = get_string("Enter your first name: ");
-    string last_name = get-string("Enter your last name: ");
-    string phone_number = get_sting)("Enter your phone number: ");
+    string last_name = get_string("Enter your last name: ");
+    string phone_number = get_string)("Enter your phone number: ");
 
     printf("First name : %s". first_name);
     printf("Last name : %s", last_name);
