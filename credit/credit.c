@@ -30,6 +30,7 @@ void validate(long number)
         } else {
             sum = sum + product;
         }
-        i = i * 100;
+        i = i * 1000;
     }
+    printf("%i", sum);
 }
