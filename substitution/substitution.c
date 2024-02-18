@@ -31,7 +31,7 @@ int main(int argc, string argv[])
     for (int i = 0, n = strlen(phrase); i < n; i++)
     {
         // Rotate the character if it's a letter
-        char maskedChar = substitute(phrase[i], key);
+        char maskedChar = substitute(phrase[i], argv[1]);
         printf("%c", maskedChar);
     }
     printf("\n");
