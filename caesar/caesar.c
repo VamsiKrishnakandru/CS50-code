@@ -1,6 +1,7 @@
 #include <cs50.h>
 #include <ctype.h>
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 bool only_digits(string key);
@@ -22,8 +23,10 @@ int main(int argc, string argv[])
     }
 
     // Convert argv[1] from a `string` to an `int`
+    int key = atoi(argv[1]);
 
     // Prompt user for plaintext
+    string phrase = get_string("plainttext:  ");
 
     // For each character in the plaintext:
 
