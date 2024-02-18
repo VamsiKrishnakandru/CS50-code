@@ -59,8 +59,22 @@ char rotate(char c, int n)
     //Rotate the char by n places and return it
     if (isalpha(c))
     {
-        if ()
-        return c;
+        if (isupper(c))
+        {
+            //For uppercase letters
+            c = c - 'A';
+            c = (char)(((int)c + (int)n) % 25);
+            c = c + 'A';
+            return c;
+        }
+        else
+        {
+            //For lowercase letters
+            c = c - 'a';
+            c = (char)(((int)c + (int)n) % 25);
+            c = c + 'a';
+            return c;
+        }
     }
     return c;
 }
