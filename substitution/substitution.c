@@ -79,27 +79,28 @@ bool only_substitution_key(string key)
     return var;
 }
 
-// char rotate(char c, int n)
-// {
-//     // Rotate the char by n places and return it
-//     if (isalpha(c))
-//     {
-//         if (isupper(c))
-//         {
-//             // For uppercase letters
-//             c = c - 'A';
-//             c = (char) (((int) c + (int) n) % 26);
-//             c = c + 'A';
-//             return c;
-//         }
-//         else
-//         {
-//             // For lowercase letters
-//             c = c - 'a';
-//             c = (char) (((int) c + (int) n) % 26);
-//             c = c + 'a';
-//             return c;
-//         }
-//     }
-//     return c;
-// }
+char substitute(char c, char key)
+{
+    // Substitute the char with corresponding letter in the key
+    // Checking if the char is alphabet
+    if (isalpha(c))
+    {
+        if (isupper(c))
+        {
+            // For uppercase letters
+            c = c - 'A';
+            c = (char) (((int) c + (int) n) % 26);
+            c = c + 'A';
+            return c;
+        }
+        else
+        {
+            // For lowercase letters
+            c = c - 'a';
+            c = (char) (((int) c + (int) n) % 26);
+            c = c + 'a';
+            return c;
+        }
+    }
+    return c;
+}
