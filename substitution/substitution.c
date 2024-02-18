@@ -50,18 +50,18 @@ bool only_substitution_key(string key)
     if (size == 26)
     {
         for (int i = 0; i < size; i++)
-    {
-        if (isdigit(key[i]))
         {
-            var = true;
+            if (isalpha(key[i]))
+            {
+                var = true;
+            }
+            else
+            {
+                var = false;
+                return var;
+            }
         }
-        else
-        {
-            var = false;
-            return var;
-        }
-    }
-    return var;
+        return var;
     }
     return var;
 }
