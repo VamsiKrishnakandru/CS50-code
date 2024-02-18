@@ -46,7 +46,10 @@ bool only_substitution_key(string key)
 {
     // Return true if string contains 26 letters and all are unique
     bool var = false;
-    for (int i = 0, n = strlen(key); i < n; i++)
+    int size = strlen(key);
+    if (size == 26)
+    {
+        for (int i = 0; i < size; i++)
     {
         if (isdigit(key[i]))
         {
@@ -57,6 +60,8 @@ bool only_substitution_key(string key)
             var = false;
             return var;
         }
+    }
+    return var;
     }
     return var;
 }
