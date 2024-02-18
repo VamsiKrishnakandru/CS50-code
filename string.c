@@ -2,7 +2,7 @@
 #include <cs50.h>
 #include <string.h>
 
-int main(void)
+int main(void) 
 {
     string name = "Emma";
     int length = strlen(name);
