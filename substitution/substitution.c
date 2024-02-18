@@ -5,7 +5,7 @@
 #include <string.h>
 
 bool only_substitution_key(string key);
-// char rotate(char c, int n);
+char substitute(char c, string key);
 
 int main(int argc, string argv[])
 {
@@ -26,15 +26,15 @@ int main(int argc, string argv[])
     // Prompt user for plaintext
     string phrase = get_string("plaintext:  ");
 
-    // // For each character in the plaintext:
-    // printf("ciphertext: ");
-    // for (int i = 0, n = strlen(phrase); i < n; i++)
-    // {
-    //     // Rotate the character if it's a letter
-    //     char maskedChar = rotate(phrase[i], key);
-    //     printf("%c", maskedChar);
-    // }
-    // printf("\n");
+    // For each character in the plaintext:
+    printf("ciphertext: ");
+    for (int i = 0, n = strlen(phrase); i < n; i++)
+    {
+        // Rotate the character if it's a letter
+        char maskedChar = substitute(phrase[i], key);
+        printf("%c", maskedChar);
+    }
+    printf("\n");
 
     return 0;
 }
