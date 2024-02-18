@@ -53,3 +53,11 @@ bool only_digits(string key)
     }
     return var;
 }
+
+char rotate(char c, int n)
+{
+    if (isalpha(c))
+    {
+        
+    }
+}
