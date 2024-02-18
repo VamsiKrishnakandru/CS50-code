@@ -32,7 +32,8 @@ int main(void)
     }
     else
     {
-        printf("Grade %i\n", index++);
+        index++;
+        printf("Grade %i\n", index);
     }
 }
 
