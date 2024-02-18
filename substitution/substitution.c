@@ -52,12 +52,12 @@ bool only_substitution_key(string key)
         for (int i = 0; i < size; i++)
         {
             if (isalpha(key[i]))
-            key[i] = tolower(key[i]);
+            char loweri = tolower(key[i]);
             {
                 for (int j = 0; j < size; j++)
-                key[j] = tolower(key[j]);
+                char lowerj = tolower(key[j]);
                 {
-                    if (i != j && key[i] == key[j])
+                    if (i != j && loweri == lowerj)
                     {
                         var = false;
                         return false;
