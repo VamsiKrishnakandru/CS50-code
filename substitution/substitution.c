@@ -55,7 +55,10 @@ bool only_substitution_key(string key)
             {
                 for (int j = 0; j < size; j++)
                 {
-                    if ()
+                    if (i != j && key[i] != key[j])
+                    {
+                        var = true;
+                    }
                 }
             }
             else
