@@ -53,7 +53,10 @@ bool only_substitution_key(string key)
         {
             if (isalpha(key[i]))
             {
-                var = true;
+                for (int j = 0; j < size; j++)
+                {
+                    if ()
+                }
             }
             else
             {
