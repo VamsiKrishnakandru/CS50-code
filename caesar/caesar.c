@@ -30,8 +30,18 @@ int main(int argc, string argv[])
 bool only_digit(string key)
 {
     //Return true if string contains only digits else false
+    bool var = false;
     for (int i = 0, n = strlen(key) - 1; i < n; i++)
     {
-        
+        if (isdigit(key[i]))
+        {
+            var = true;
+        }
+        else
+        {
+            var = false;
+            return var;
+        }
     }
+    return var;
 }
