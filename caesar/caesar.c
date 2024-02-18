@@ -14,13 +14,12 @@ int main(int argc, string argv[])
         return 1;
     }
 
+    // Make sure every character in argv[1] is a digit
     if (!(only_digits(argv[1])))
     {
         printf("Usage: ./caesar key\n");
         return 1;
     }
-
-    // Make sure every character in argv[1] is a digit
 
     // Convert argv[1] from a `string` to an `int`
 
