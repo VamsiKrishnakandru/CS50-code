@@ -56,8 +56,10 @@ bool only_digits(string key)
 
 char rotate(char c, int n)
 {
+    //Rotate the char by n places and return it
     if (isalpha(c))
     {
-        
+        return c;
     }
+    return c;
 }
