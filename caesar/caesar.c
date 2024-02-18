@@ -27,7 +27,7 @@ int main(int argc, string argv[])
     int key = atoi(argv[1]);
 
     // Prompt user for plaintext
-    string phrase = get_string("plainttext:  ");
+    string phrase = get_string("plaintext:  ");
 
     // For each character in the plaintext:
     printf("ciphertext: ");
