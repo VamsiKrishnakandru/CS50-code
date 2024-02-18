@@ -79,7 +79,7 @@ bool only_substitution_key(string key)
     return var;
 }
 
-char substitute(char c, char key)
+char substitute(char c, string key)
 {
     // Substitute the char with corresponding letter in the key
     // Checking if the char is alphabet
