@@ -89,7 +89,7 @@ char substitute(char c, string key)
         {
             // For uppercase letters
             c = c - 'A';
-            c = toupper(key[(int) c]);
+            c = key[(int) c];
             c = c + 'A';
             return c;
         }
@@ -97,7 +97,7 @@ char substitute(char c, string key)
         {
             // For lowercase letters
             c = c - 'a';
-            c = tolower(key[(int) c]);
+            c = key[(int) c];
             c = c + 'a';
             return c;
         }
