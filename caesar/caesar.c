@@ -70,7 +70,7 @@ char rotate(char c, int n)
         {
             //For uppercase letters
             c = c - 'A';
-            c = (char)(((int)c + (int)n) % 25);
+            c = (char)(((int)c + (int)n) % 26);
             c = c + 'A';
             return c;
         }
@@ -78,7 +78,7 @@ char rotate(char c, int n)
         {
             //For lowercase letters
             c = c - 'a';
-            c = (char)(((int)c + (int)n) % 25);
+            c = (char)(((int)c + (int)n) % 26);
             c = c + 'a';
             return c;
         }
