@@ -44,7 +44,7 @@ int main(int argc, string argv[])
 
 bool only_digits(string key)
 {
-    //Return true if string contains only digits else false
+    // Return true if string contains only digits else false
     bool var = false;
     for (int i = 0, n = strlen(key); i < n; i++)
     {
@@ -63,22 +63,22 @@ bool only_digits(string key)
 
 char rotate(char c, int n)
 {
-    //Rotate the char by n places and return it
+    // Rotate the char by n places and return it
     if (isalpha(c))
     {
         if (isupper(c))
         {
-            //For uppercase letters
+            // For uppercase letters
             c = c - 'A';
-            c = (char)(((int)c + (int)n) % 26);
+            c = (char) (((int) c + (int) n) % 26);
             c = c + 'A';
             return c;
         }
         else
         {
-            //For lowercase letters
+            // For lowercase letters
             c = c - 'a';
-            c = (char)(((int)c + (int)n) % 26);
+            c = (char) (((int) c + (int) n) % 26);
             c = c + 'a';
             return c;
         }
