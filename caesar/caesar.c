@@ -5,6 +5,11 @@
 int main(int argc, string argv[])
 {
     // Make sure program was run with just one command-line argument
+    if (argc == 1 || argc > 2)
+    {
+        printf("Usage: ./caesar key\n");
+        return 1;
+    }
 
     // Make sure every character in argv[1] is a digit
 
@@ -15,4 +20,6 @@ int main(int argc, string argv[])
     // For each character in the plaintext:
 
         // Rotate the character if it's a letter
+
+    return 0;
 }
