@@ -24,15 +24,15 @@ int main(void)
     // Print the grade level
     if (index < 1)
     {
-        printf("Before Grade 1");
+        printf("Before Grade 1\n");
     }
     else if (index >= 16)
     {
-        printf("Grade 16+");
+        printf("Grade 16+\n");
     }
     else
     {
-        printf("Grade %i", index);
+        printf("Grade %i\n", index);
     }
 }
 
@@ -47,7 +47,6 @@ int count_letters(string text)
             count++;
         }
     }
-    printf("%i\n", count);
     return count;
 }
 
@@ -62,7 +61,6 @@ int count_words(string text)
             count++;
         }
     }
-    printf("%i\n", count);
     return count;
 }
 
@@ -77,6 +75,5 @@ int count_sentences(string text)
             count++;
         }
     }
-    printf("%i\n", count);
     return count;
 }
