@@ -5,6 +5,7 @@
 #include <string.h>
 
 bool only_digits(string key);
+char rotate(char c, int n);
 
 int main(int argc, string argv[])
 {
@@ -29,8 +30,14 @@ int main(int argc, string argv[])
     string phrase = get_string("plainttext:  ");
 
     // For each character in the plaintext:
-
+    printf("ciphertext: ");
+    for (int i = 0, n = strlen(phrase); i < n -1; i++)
+    {
         // Rotate the character if it's a letter
+        char maskedChar = rotate(phrase[i], key);
+        printf("%c", maskedChar);
+    }
+    printf("\n");
 
     return 0;
 }
