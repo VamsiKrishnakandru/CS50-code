@@ -14,6 +14,6 @@ int main(void)
             return 0;
         }
     }
-    printf("Alphabetical order!");
+    printf("Alphabetical order!\n");
     return 0;
 }
