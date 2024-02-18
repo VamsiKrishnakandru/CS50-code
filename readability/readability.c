@@ -32,7 +32,6 @@ int main(void)
     }
     else
     {
-        index++;
         printf("Grade %i\n", index);
     }
 }
@@ -48,7 +47,6 @@ int count_letters(string text)
             count++;
         }
     }
-    printf("%i", count);
     return count;
 }
 
@@ -63,14 +61,13 @@ int count_words(string text)
             count++;
         }
     }
-    printf("%i", count);
     return count;
 }
 
 int count_sentences(string text)
 {
     // Return the number of sentences in text
-    int count = 1;
+    int count = 0;
     for (int i = 0, n = strlen(text); i < n; i++)
     {
         if (text[i] == '.' || text[i] == '!' || text[i] == '?')
@@ -78,6 +75,5 @@ int count_sentences(string text)
             count++;
         }
     }
-    printf("%i", count);
     return count;
 }
