@@ -4,7 +4,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-bool only_digits(string key);
+bool only_substitution_key(string key);
 char rotate(char c, int n);
 
 int main(int argc, string argv[])
@@ -16,8 +16,8 @@ int main(int argc, string argv[])
         return 1;
     }
 
-    // Make sure every character in argv[1] is a digit
-    if (!(only_digits(argv[1])))
+    // Make sure every character in argv[1] is a substitution key
+    if (!(only_substitution_key(argv[1])))
     {
         printf("Usage: ./caesar key\n");
         return 1;
@@ -42,9 +42,9 @@ int main(int argc, string argv[])
     return 0;
 }
 
-bool only_digits(string key)
+bool only_substitution_key(string key)
 {
-    // Return true if string contains only digits else false
+    // Return true if string contains 26 letters and all are unique
     bool var = false;
     for (int i = 0, n = strlen(key); i < n; i++)
     {
