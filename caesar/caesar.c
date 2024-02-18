@@ -31,7 +31,7 @@ int main(int argc, string argv[])
 
     // For each character in the plaintext:
     printf("ciphertext: ");
-    for (int i = 0, n = strlen(phrase); i < n -1; i++)
+    for (int i = 0, n = strlen(phrase); i < n; i++)
     {
         // Rotate the character if it's a letter
         char maskedChar = rotate(phrase[i], key);
