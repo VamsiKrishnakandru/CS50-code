@@ -48,6 +48,7 @@ int count_letters(string text)
             count++;
         }
     }
+    printf("%i", count);
     return count;
 }
 
@@ -62,6 +63,7 @@ int count_words(string text)
             count++;
         }
     }
+    printf("%i", count);
     return count;
 }
 
@@ -76,5 +78,6 @@ int count_sentences(string text)
             count++;
         }
     }
+    printf("%i", count);
     return count;
 }
