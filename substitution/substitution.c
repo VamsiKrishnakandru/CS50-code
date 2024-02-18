@@ -46,15 +46,16 @@ bool only_substitution_key(string key)
 {
     // Return true if string contains 26 letters and all are unique
     bool var = false;
-    string lowercasekey = tolower()
     int size = strlen(key);
     if (size == 26)
     {
         for (int i = 0; i < size; i++)
         {
             if (isalpha(key[i]))
+            key[i] = tolower(key[i]);
             {
                 for (int j = 0; j < size; j++)
+                key[j] = tolower(key[j]);
                 {
                     if (i != j && key[i] == key[j])
                     {
