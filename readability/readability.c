@@ -19,8 +19,10 @@ int main(void)
     int sentences = count_sentences(text);
 
     // Compute the Coleman-Liau index
+    int index = round(0.0588 * ((float) letters / words) * 100 - 0.296 * ((float) sentences / words) * 100 - 15.8)
 
     // Print the grade level
+    
 }
 
 int count_letters(string text)
@@ -56,4 +58,14 @@ int count_words(string text)
 int count_sentences(string text)
 {
     // Return the number of sentences in text
+    int count = 1;
+    for (int i = 0, n = strlen(text); i < n; i++)
+    {
+        if (text[i] == '.' || text[i] == '!' || text[i] == '?')
+        {
+            count++;
+        }
+    }
+    printf("%i\n", count);
+    return count;
 }
