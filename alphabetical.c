@@ -2,9 +2,9 @@
 #include <stdio.h>
 #include <string.h>
 
-int main(void)
+int main(int argc, string argv[])
 {
-    string phrase = get_string("Enter a phrase: ");
+    string phrase = argv[1];
     int length = strlen(phrase);
     for (int i = 0; i < length - 1; i++)
     {
