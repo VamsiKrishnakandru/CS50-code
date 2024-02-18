@@ -3,12 +3,18 @@
 #include <stdio.h>
 #include <string.h>
 
-
+bool only_digits(string key);
 
 int main(int argc, string argv[])
 {
     // Make sure program was run with just one command-line argument
     if (argc == 1 || argc > 2)
+    {
+        printf("Usage: ./caesar key\n");
+        return 1;
+    }
+
+    if (!(only_digits(argv[1])))
     {
         printf("Usage: ./caesar key\n");
         return 1;
@@ -27,7 +33,7 @@ int main(int argc, string argv[])
     return 0;
 }
 
-bool only_digit(string key)
+bool only_digits(string key)
 {
     //Return true if string contains only digits else false
     bool var = false;
