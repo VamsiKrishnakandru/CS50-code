@@ -1,6 +1,9 @@
 #include <cs50.h>
-#include <stdio.h>
 #include <ctype.h>
+#include <stdio.h>
+#include <string.h>
+
+
 
 int main(int argc, string argv[])
 {
@@ -22,4 +25,13 @@ int main(int argc, string argv[])
         // Rotate the character if it's a letter
 
     return 0;
+}
+
+bool only_digit(string key)
+{
+    //Return true if string contains only digits else false
+    for (int i = 0, n = strlen(key) - 1; i < n; i++)
+    {
+        
+    }
 }
