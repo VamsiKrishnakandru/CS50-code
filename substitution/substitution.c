@@ -23,11 +23,8 @@ int main(int argc, string argv[])
         return 1;
     }
 
-    // // Convert argv[1] from a `string` to an `int`
-    // int key = atoi(argv[1]);
-
-    // // Prompt user for plaintext
-    // string phrase = get_string("plaintext:  ");
+    // Prompt user for plaintext
+    string phrase = get_string("plaintext:  ");
 
     // // For each character in the plaintext:
     // printf("ciphertext: ");
