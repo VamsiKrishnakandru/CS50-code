@@ -47,15 +47,18 @@ bool only_substitution_key(string key)
     // Return true if string contains 26 letters and all are unique
     bool var = false;
     int size = strlen(key);
+    // Checking if key is of the size 26
     if (size == 26)
     {
         for (int i = 0; i < size; i++)
         {
+            // Checking if the all chars in key are alphabets
             if (isalpha(key[i]))
             {
                 char loweri = tolower(key[i]);
                 for (int j = 0; j < size; j++)
                 {
+                    // Checking if any of the chars are repeating
                     char lowerj = tolower(key[j]);
                     if (i != j && loweri == lowerj)
                     {
