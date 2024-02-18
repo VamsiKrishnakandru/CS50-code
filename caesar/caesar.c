@@ -59,6 +59,7 @@ char rotate(char c, int n)
     //Rotate the char by n places and return it
     if (isalpha(c))
     {
+        if ()
         return c;
     }
     return c;
