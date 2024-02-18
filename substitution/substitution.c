@@ -5,7 +5,7 @@
 #include <string.h>
 
 bool only_substitution_key(string key);
-char rotate(char c, int n);
+// char rotate(char c, int n);
 
 int main(int argc, string argv[])
 {
@@ -23,21 +23,21 @@ int main(int argc, string argv[])
         return 1;
     }
 
-    // Convert argv[1] from a `string` to an `int`
-    int key = atoi(argv[1]);
+    // // Convert argv[1] from a `string` to an `int`
+    // int key = atoi(argv[1]);
 
-    // Prompt user for plaintext
-    string phrase = get_string("plaintext:  ");
+    // // Prompt user for plaintext
+    // string phrase = get_string("plaintext:  ");
 
-    // For each character in the plaintext:
-    printf("ciphertext: ");
-    for (int i = 0, n = strlen(phrase); i < n; i++)
-    {
-        // Rotate the character if it's a letter
-        char maskedChar = rotate(phrase[i], key);
-        printf("%c", maskedChar);
-    }
-    printf("\n");
+    // // For each character in the plaintext:
+    // printf("ciphertext: ");
+    // for (int i = 0, n = strlen(phrase); i < n; i++)
+    // {
+    //     // Rotate the character if it's a letter
+    //     char maskedChar = rotate(phrase[i], key);
+    //     printf("%c", maskedChar);
+    // }
+    // printf("\n");
 
     return 0;
 }
@@ -55,7 +55,12 @@ bool only_substitution_key(string key)
             {
                 for (int j = 0; j < size; j++)
                 {
-                    if (i != j && key[i] != key[j])
+                    if (i != j && key[i] == key[j])
+                    {
+                        var = false;
+                        return false;
+                    }
+                    else if (i != j)
                     {
                         var = true;
                     }
@@ -72,27 +77,27 @@ bool only_substitution_key(string key)
     return var;
 }
 
-char rotate(char c, int n)
-{
-    // Rotate the char by n places and return it
-    if (isalpha(c))
-    {
-        if (isupper(c))
-        {
-            // For uppercase letters
-            c = c - 'A';
-            c = (char) (((int) c + (int) n) % 26);
-            c = c + 'A';
-            return c;
-        }
-        else
-        {
-            // For lowercase letters
-            c = c - 'a';
-            c = (char) (((int) c + (int) n) % 26);
-            c = c + 'a';
-            return c;
-        }
-    }
-    return c;
-}
+// char rotate(char c, int n)
+// {
+//     // Rotate the char by n places and return it
+//     if (isalpha(c))
+//     {
+//         if (isupper(c))
+//         {
+//             // For uppercase letters
+//             c = c - 'A';
+//             c = (char) (((int) c + (int) n) % 26);
+//             c = c + 'A';
+//             return c;
+//         }
+//         else
+//         {
+//             // For lowercase letters
+//             c = c - 'a';
+//             c = (char) (((int) c + (int) n) % 26);
+//             c = c + 'a';
+//             return c;
+//         }
+//     }
+//     return c;
+// }
