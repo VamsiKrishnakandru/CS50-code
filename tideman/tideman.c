@@ -184,9 +184,9 @@ void print_winner(void)
         {
             if (locked[i][j])
             {
-                if (pairs[i].winner != pairs[j].loser)
+                if (pairs[i].winner == pairs[j].loser)
                 {
-                    printf("%s\n", candidates[pairs[i].winner]);
+                    break;
                 }
             }
         }
