@@ -1,7 +1,7 @@
 #include <cs50.h>
 #include <stdio.h>
 
-void collatz(int n);
+int collatz(int n);
 
 int main(void)
 {
@@ -9,7 +9,7 @@ int main(void)
     collatz(number);
 }
 
-void collatz(int n)
+int collatz(int n)
 {
     if (n == 1)
     {
