@@ -170,14 +170,7 @@ void lock_pairs(void)
 {
     for (int i = 1; i < pair_count; i++)
     {
-        for (int j = 0; j < pair_count; j++)
-        {
-            if (pairs[i].winner != pairs[j].loser)
-            {
-                locked[pairs[i].winner][pairs[i].loser] = true;
-            }
-        }
-        if (pairs.winner)
+        locked[pairs[i].winner][pairs[i].loser] = true;
     }
     return;
 }
@@ -185,13 +178,16 @@ void lock_pairs(void)
 // Print the winner of the election
 void print_winner(void)
 {
-    int candidate_index = 0;
     for (int j = 0; j < pair_count; j++)
     {
         bool majority = false;
         for (int i = 0; i < pair_count; i++)
         {
             majority = locked[i][j] ? false : true;
+        }
+        if (majority)
+        {
+            printf("%s\n", candidates[j]);
         }
     }
     return;
