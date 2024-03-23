@@ -170,6 +170,11 @@ void lock_pairs(void)
 {
     for (int i = 0; i < pair_count; i++)
     {
+        if (pairs[i].loser != pairs[i].winner)
+        {
+            return;
+        }
+        if (pairs[i].loser )
         locked[pairs[i].winner][pairs[i].loser] = true;
     }
     return;
@@ -186,7 +191,7 @@ void print_winner(void)
         {
             majority = locked[i][j] ? false : true;
         }
-        
+
     }
     return;
 }
