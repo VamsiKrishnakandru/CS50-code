@@ -187,7 +187,7 @@ void lock_pairs(void)
                 loop2 = true;
             }
         }
-        if (loop1 & loop2)
+        if (loop1 && loop2)
         {
             locked[pairs[i].winner][pairs[i].loser] = false;
         }
