@@ -150,7 +150,7 @@ void sort_pairs(void)
     {
         int largest = 0;
         int k = 0;
-        for (int i = j; i < pair_count - 1; i++)
+        for (int i = j; i < pair_count; i++)
         {
             if (preferences[pairs[i].winner][pairs[i].loser] > largest)
             {
