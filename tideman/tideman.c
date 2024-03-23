@@ -218,11 +218,6 @@ void print_winner(void)
         }
         if (majority)
         {
-            int total[];
-            for (int k = 0; k < pair_count; k++)
-            {
-                total[k] = total[k] + preferences[j][k];
-            }
             printf("%s\n", candidates[j]);
         }
     }
