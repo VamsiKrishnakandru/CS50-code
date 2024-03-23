@@ -177,7 +177,6 @@ void lock_pairs(void)
                 locked[pairs[i].winner][pairs[i].loser] = true;
             }
         }
-        if (pairs.winner)
     }
     return;
 }
