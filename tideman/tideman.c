@@ -182,12 +182,11 @@ void print_winner(void)
     {
         for (int j = 0; j < pair_count; j++)
         {
-            if (pairs[i].winner == pairs[j].loser)
+            if (pairs[i].winner != pairs[j].loser)
             {
-                
+                printf("%s\n", candidates[pairs[0].winner]);
             }
         }
     }
-    printf("%s\n", candidates[pairs[0].winner]);
     return;
 }
