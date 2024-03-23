@@ -182,7 +182,7 @@ int find_min(void)
             }
         }
     }
-    return 0;
+    return lowest_votes;
 }
 
 // Return true if the election is tied between all candidates, false otherwise
