@@ -176,7 +176,7 @@ int find_min(void)
     {
         if (candidates[i].eliminated == false)
         {
-
+            if (lowest_votes )
         }
     }
     return 0;
