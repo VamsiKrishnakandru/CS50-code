@@ -186,7 +186,7 @@ void print_winner(void)
             {
                 if (pairs[i].winner != pairs[j].loser)
                 {
-                    printf("%s\n", candidates[pairs[0].winner]);
+                    printf("%s\n", candidates[pairs[i].winner]);
                 }
             }
         }
