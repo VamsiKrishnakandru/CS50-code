@@ -2,6 +2,7 @@
 #include <stdio.h>
 
 void collatz(int n);
+int steps=0;
 
 int main(void)
 {
@@ -11,7 +12,6 @@ int main(void)
 
 void collatz(int n)
 {
-    int steps = 0;
     if (n == 1)
     {
         printf("%i\n",steps);
