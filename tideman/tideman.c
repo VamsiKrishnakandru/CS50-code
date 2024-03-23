@@ -158,8 +158,7 @@ void sort_pairs(void)
                 k = i;
             }
         }
-        pair temp;
-        temp.number
+        pair temp = pairs[k];
         pairs[k] = pairs[j];
         pairs[j] = temp;
     }
