@@ -1,20 +1,21 @@
 #include <cs50.h>
 #include <stdio.h>
 
-int collatz(int n);
+void collatz(int n);
 
 int main(void)
 {
     int number = get_int("Number: ");
-    printf("%i", collatz(number));
+    collatz(number);
 }
 
-int collatz(int n)
+void collatz(int n)
 {
     int steps = 0;
     if (n == 1)
     {
-        return steps;
+        printf("%i",steps);
+        return;
     }
     else
     {
