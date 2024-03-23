@@ -198,13 +198,6 @@ void lock_pairs(void)
         {
             locked[pairs[i].winner][pairs[i].loser] = false;
         }
-        if (var1 != var2)
-        {
-            if (loop1 && loop2)
-            {
-                locked[pairs[i].winner][pairs[i].loser] = false;
-            }
-        }
     }
     return;
 }
