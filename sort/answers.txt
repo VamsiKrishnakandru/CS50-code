@@ -1,11 +1,11 @@
 sort1 uses: Bubble sort
 
-How do you know?: This is able to sort a reversed list in 0.326s. 0.071s 0.204s
+How do you know?: This is able to sort a sorted list the fastest but takes relative more time to solve reversed and random lists.
 
-sort2 uses: TODO
+sort2 uses: Merge sort
 
-How do you know?: This is able to sort a reversed list in 0.073s. 0.110s 0.087
+How do you know?: This is able to sort a reversed list the fastest. Also able sort a sorted list relatively faster.
 
-sort3 uses: TODO
+sort3 uses: Selection sort
 
 How do you know?: This is able to sort a reversed list in 0.318s. 0.146s 0.140
