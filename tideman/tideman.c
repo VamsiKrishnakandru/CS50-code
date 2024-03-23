@@ -147,10 +147,10 @@ void sort_pairs(void)
 {
     for (int i == 0; i < pair_count - 1; i++)
     {
-        if (preferences[pairs[i].winner][pairs[i].loser] < preferences[pairs[i + 1].winner][pairs[i + 1].loser])
+        int largest = 0;
+        if (preferences[pairs[i].winner][pairs[i].loser] > largest)
         {
-            pair temp = pairs[i];
-            pair[i] = pairs[i + 1]
+            largest = preferences[pairs[i].winner][pairs[i].loser];
         }
     }
     return;
