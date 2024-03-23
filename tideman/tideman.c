@@ -218,7 +218,17 @@ void print_winner(void)
         }
         if (majority)
         {
-            printf("%s\n", candidates[j]);
+            int votes1 = 0;
+            int votes2 = 0;
+            for (int k = 0; k < pair_count; k++)
+            {
+                votes1 = votes1 + perferences[j][k];
+            }
+            for (int k = 0; k < pair_count; k++)
+            {
+                votes2 = votes2 + perferences[j + 1][k];
+            }
+            votes2 > votes1 ? printf("%s\n", candidates[j + 1]) : printf("%s\n", candidates[j]);
         }
     }
     return;
