@@ -15,12 +15,13 @@ int collatz(int n)
     if (n == 1)
     {
         return steps;
-    }
-    if (n%2 == 0) {
+    } else {
+        if (n%2 == 0) {
         steps++;
         collatz(n/2);
     } else {
         steps++;
         collatz(3*n+1);
+    }
     }
 }
