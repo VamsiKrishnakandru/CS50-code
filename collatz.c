@@ -14,7 +14,7 @@ void collatz(int n)
     int steps = 0;
     if (n == 1)
     {
-        printf("%i",steps);
+        printf("%i\n",steps);
         return;
     }
     else
