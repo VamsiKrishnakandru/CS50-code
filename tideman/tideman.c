@@ -172,7 +172,10 @@ void lock_pairs(void)
     {
         for (int j = 0; j < pair_count; j++)
         {
-            
+            if (pairs[i].loser == pairs[j].winner)
+            {
+                h
+            }
         }
         locked[pairs[i].winner][pairs[i].loser] = true;
         if (pairs.winner)
