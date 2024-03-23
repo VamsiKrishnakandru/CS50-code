@@ -178,6 +178,12 @@ void lock_pairs(void)
 // Print the winner of the election
 void print_winner(void)
 {
-    printf("%s\n", candidates[pairs[0].winner]);
+    for (int i = 0; i < pair_count; i++)
+        {
+            if (preferences[pairs[0].winner][pairs[0].loser] == preferences[pairs[i].winner][pairs[i].loser])
+            {
+                printf("%s\n", candidates[pairs[i].winner]);
+            }
+        }
     return;
 }
