@@ -146,7 +146,7 @@ void add_pairs(void)
 // Sort pairs in decreasing order by strength of victory
 void sort_pairs(void)
 {
-    for (int j = 0; j < pair_count - 1; i++)
+    for (int j = 0; j < pair_count - 1; j++)
     {
         int largest = 0;
         int k = 0;
@@ -159,8 +159,8 @@ void sort_pairs(void)
             }
         }
         pair temp = pairs[k];
-        pairs[k] = pairs[i];
-        pairs[i] = temp;
+        pairs[k] = pairs[j];
+        pairs[j] = temp;
     }
     return;
 }
