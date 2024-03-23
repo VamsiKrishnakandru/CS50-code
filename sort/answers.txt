@@ -8,4 +8,4 @@ How do you know?: This is able to sort a reversed list in 0.073s. 0.110s
 
 sort3 uses: TODO
 
-How do you know?: This is able to sort a reversed list in 0.318s.
+How do you know?: This is able to sort a reversed list in 0.318s. 0.146s
