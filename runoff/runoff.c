@@ -128,7 +128,11 @@ bool vote(int voter, int rank, string name)
 {
     for (int i = 0; i < candidate_count; i++)
     {
-        preferences[voter][rank]
+        if (strcmp(name, candidates[i].name) == 0)
+        {
+            preference[voter][rank] = i;
+            return true;
+        }
     }
     return false;
 }
