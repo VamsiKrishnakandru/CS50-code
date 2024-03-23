@@ -1,11 +1,11 @@
 sort1 uses: TODO
 
-How do you know?: This is able to sort a already sorted list fastest. 
+How do you know?: This is able to sort a already sorted list fastest.
 
 sort2 uses: TODO
 
-How do you know?: TODO
+How do you know?: This is able to sort a already sorted list fastest.
 
 sort3 uses: TODO
 
-How do you know?: TODO
+How do you know?: This is able to sort a already sorted list fastest.
