@@ -148,9 +148,11 @@ void sort_pairs(void)
     for (int i == 0; i < pair_count - 1; i++)
     {
         int largest = 0;
+        int k = 0;
         if (preferences[pairs[i].winner][pairs[i].loser] > largest)
         {
             largest = preferences[pairs[i].winner][pairs[i].loser];
+            k = i;
         }
     }
     return;
