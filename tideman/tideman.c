@@ -177,11 +177,11 @@ void lock_pairs(void)
             {
                 return;
             }
-            if (pairs[i].loser == pairs[i].winner)
+            if (pairs[i].loser == pairs[j].winner)
             {
                 loop = true;
+                return;
             }
-            
         }
         if (loop)
         {
