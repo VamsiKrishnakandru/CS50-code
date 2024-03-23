@@ -182,6 +182,9 @@ void lock_pairs(void)
             {
                 loop1 = true;
             }
+        }
+        for (int j = i - 1; j >= 0; j--)
+        {
             if (pairs[i].winner == pairs[j].loser)
             {
                 loop2 = true;
