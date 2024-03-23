@@ -79,6 +79,13 @@ bool vote(string name)
 // Print the winner (or winners) of the election
 void print_winner(void)
 {
-    int 
+    int highest_count = 0;
+    for (i = 0; i < candidate_count; i++)
+    {
+        if (highest_count < canditates[i].votes)
+        {
+            highest_count = 
+        }
+    }
     return;
 }
