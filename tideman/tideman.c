@@ -170,7 +170,7 @@ void lock_pairs(void)
 {
     for (int i = 1; i < pair_count; i++)
     {
-        for (int j = 0; j < pair_count; j++)
+        for (int j = i; j > 0; j--)
         {
             if (pairs[i].loser == pairs[j].winner)
             {
