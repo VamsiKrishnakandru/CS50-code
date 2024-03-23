@@ -11,6 +11,7 @@ int main(void)
 
 int collatz(int n)
 {
+    int steps = 0;
     if (n == 1)
     {
         return steps;
