@@ -147,7 +147,7 @@ void sort_pairs(void)
 {
     for (int i == 0; i < pair_count; i++)
     {
-        if
+        if (preferences[pair[i].winner][pair[i].loser] > )
     }
     return;
 }
