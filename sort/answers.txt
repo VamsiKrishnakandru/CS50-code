@@ -8,4 +8,4 @@ How do you know?: This is able to sort a reversed list the fastest. Also able so
 
 sort3 uses: Selection sort
 
-How do you know?: This is able to sort a reversed list in 0.318s. 0.146s 0.140
+How do you know?: This is able to sort solve the reversed list in more than the time taken by the sort3 algorithm. The time taken to solve the sort list and random list is almost the same.
