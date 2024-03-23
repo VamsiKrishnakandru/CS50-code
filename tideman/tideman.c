@@ -202,9 +202,9 @@ void lock_pairs(void)
         {
             locked[pairs[i].winner][pairs[i].loser] = false;
         }
-        if (loop2 == false && loop1 == false && preferences[pairs[i].winner][pairs[i].loser] == preferences[pairs[i+1].winner][pairs[i+1].loser])
+        if (loop2 && loop1 && preferences[pairs[i].winner][pairs[i].loser] == preferences[pairs[i+1].winner][pairs[i+1].loser])
         {
-            locked[pairs[i].winner][pairs[i].loser] = false;
+            locked[pairs[i].winner][pairs[i].loser] = true;
         }
     }
     return;
