@@ -116,7 +116,10 @@ void record_preferences(int ranks[])
     {
         for (int j = 0; j < candidate_count; j++)
         {
-            if ()
+            if (ranks[i] > ranks)
+            {
+                preferences[i][j]++;
+            }
         }
     }
     return;
