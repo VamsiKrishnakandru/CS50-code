@@ -154,6 +154,9 @@ void sort_pairs(void)
             largest = preferences[pairs[i].winner][pairs[i].loser];
             k = i;
         }
+        pair temp = pairs[k];
+        pairs[k] = pairs[i];
+        pairs[i] = temp;
     }
     return;
 }
