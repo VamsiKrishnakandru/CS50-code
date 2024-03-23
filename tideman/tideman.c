@@ -1,5 +1,6 @@
 #include <cs50.h>
 #include <stdio.h>
+#include <string.h>
 
 // Max number of candidates
 #define MAX 9
@@ -98,7 +99,7 @@ int main(int argc, string argv[])
 // Update ranks given a new vote
 bool vote(int rank, string name, int ranks[])
 {
-    for (int i == 0; i < candidate_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
         if (strcmp(name, candidates[i]) == 0)
         {
@@ -116,7 +117,7 @@ void record_preferences(int ranks[])
     {
         for (int j = i + 1; j < candidate_count; j++)
         {
-            preferences[rank[i]][rank[j]]++;
+            preferences[ranks[i]][ranks[j]]++;
         }
     }
     return;
@@ -126,9 +127,9 @@ void record_preferences(int ranks[])
 void add_pairs(void)
 {
     int k = 0;
-    for (int i == 0; i < candidate_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
-        for (int j == 0; j < candidate_count; j++)
+        for (int j = 0; j < candidate_count; j++)
         {
             if (preferences[i][j] > preferences[j][i])
             {
@@ -145,7 +146,7 @@ void add_pairs(void)
 // Sort pairs in decreasing order by strength of victory
 void sort_pairs(void)
 {
-    for (int i == 0; i < pair_count - 1; i++)
+    for (int i = 0; i < pair_count - 1; i++)
     {
         int largest = 0;
         int k = 0;
@@ -178,6 +179,6 @@ void lock_pairs(void)
 // Print the winner of the election
 void print_winner(void)
 {
-    // TODO
+    printf("%s\n", candidates[pairs[0].winner]);
     return;
 }
