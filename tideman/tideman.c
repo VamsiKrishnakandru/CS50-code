@@ -171,9 +171,9 @@ void lock_pairs(void)
     for (int j = 0; j < pair_count; j++)
     {
         bool loop = false;
-        for (int i = 0; i < pair_count; i++)
+        for (int i = j + 1; i < pair_count; i++)
         {
-            if (pairs[i].loser != pairs[i].winner)
+            if (pairs[j].loser != pairs[i].winner)
             {
                 return;
             }
