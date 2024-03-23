@@ -142,7 +142,14 @@ void tabulate(void)
 {
     for (int i = 0; i < voter_count; i++)
     {
-        while (candidates[preference[i][]])
+        for (int k = 0; k < candidate_count; k++)
+        {
+            if (candidates[preferences[i][k]].eliminated == false)
+            {
+                candidates[preferences[i][k]].votes++;
+                break;
+            }
+        }
     }
     return;
 }
