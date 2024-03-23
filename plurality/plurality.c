@@ -65,9 +65,9 @@ int main(int argc, string argv[])
 // Update vote totals given a new vote
 bool vote(string name)
 {
-    for (i = 0; i < candidate_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
-        if (strcmp(name, candidates[i]))
+        if (strcmp(name, candidates[i].name))
         {
             candidates[i].votes++;
             return true;
@@ -80,11 +80,18 @@ bool vote(string name)
 void print_winner(void)
 {
     int highest_count = 0;
-    for (i = 0; i < candidate_count; i++)
+    for (int i = 0; i < candidate_count; i++)
     {
         if (highest_count < canditates[i].votes)
         {
-            highest_count = 
+            highest_count = canditates[i].votes;
+        }
+    }
+    for (int i = 0; i < candidate_count; i++)
+    {
+        if (highest_count == canditates[i].votes)
+        {
+            printf("%s\n", canditates[i].name);
         }
     }
     return;
