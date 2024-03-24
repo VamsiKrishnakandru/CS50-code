@@ -203,13 +203,14 @@ void print_winner(void)
 
 bool cycle(int winner, int loser, int index)
 {
-    if ()
+    bool loop1 = false;
+    bool loop2 = false;
+    if (loop1 && loop2 && )
     {
         //base case
     }
     for (int i = index; index >= 0; index--)
     {
-        bool loop = false;
         if (loser == pairs[i].winner)
         {
             loop = true;
