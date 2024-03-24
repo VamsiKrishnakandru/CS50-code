@@ -221,6 +221,7 @@ bool cycle(int winner, int loser)
             {
                 if (loser == pairs[j].winner && locked[pairs[j].winner][pairs[j].loser])
                 {
+                    locked[firstwinner][firstloser] = false;
                     return true;
                 }
             }
