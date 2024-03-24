@@ -195,6 +195,10 @@ void print_winner(void)
         for (int i = 0; i < pair_count; i++)
         {
             majority = locked[i][j] ? false : true;
+            if (!majority)
+            {
+                break;
+            }
         }
         if (majority)
         {
