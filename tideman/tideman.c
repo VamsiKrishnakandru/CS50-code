@@ -205,6 +205,8 @@ bool cycle(int winner, int loser, int index)
 {
     bool loop1 = false;
     bool loop2 = false;
+    int var1 = 0;
+    int var2 = 0;
     if (loop1 && loop2 && )
     {
         //base case
@@ -213,7 +215,13 @@ bool cycle(int winner, int loser, int index)
     {
         if (loser == pairs[i].winner)
         {
-            loop = true;
+            loop1 = true;
+            var1 = pairs[i].loser;
+        }
+        if (loser == pairs[i].winner)
+        {
+            loop2 = true;
+            var2 = pairs[i].loser;
         }
     }
 }
