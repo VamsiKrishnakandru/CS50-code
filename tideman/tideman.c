@@ -209,9 +209,6 @@ int cycle(int winner, int loser)
         {
             return cycle(pairs[i].winner, pairs[i].loser);
         }
-        else
-        {
-            return loser;
-        }
     }
+    return loser;
 }
