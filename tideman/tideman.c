@@ -205,21 +205,13 @@ int cycle(int winner, int loser)
 {
     for (int i = 0; i < pair_count; i++)
     {
-        bool iscycle = false;
-        if ((winner + loser) == (pairs[i].winner + pairs[i].loser))
-        {
-            return true;
-        }
-    }
-    for (int i = 0; i < pair_count; i++)
-    {
         if (loser == pairs[i].winner && blocked[pairs[i].winner][pairs[i].loser])
         {
             return cycle(pairs[i].winner, pairs[i].loser);
         }
         else
         {
-            return 0;
+            return loser;
         }
     }
 }
