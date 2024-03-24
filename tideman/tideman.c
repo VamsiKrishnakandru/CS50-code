@@ -204,10 +204,16 @@ void print_winner(void)
 
 int cycle(int winner, int loser)
 {
+    int k = 0;
     for (int i = 0; i < pair_count; i++)
     {
+        if (k == i)
+        {
+            continue;
+        }
         if (loser == pairs[i].winner && locked[pairs[i].winner][pairs[i].loser])
         {
+            k = i;
             return cycle(pairs[i].winner, pairs[i].loser);
         }
     }
