@@ -210,10 +210,6 @@ bool cycle(int winner, int loser)
         {
             found = true;
         }
-        if (!found)
-        {
-            return false;
-        }
     }
     for (int i = 0; i < pair_count; i++)
     {
