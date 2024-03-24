@@ -220,7 +220,7 @@ bool cycle(int winner, int loser)
         }
         if (firstwinner == loser)
         {
-            true;
+            return true;
         }
     }
     return false;
