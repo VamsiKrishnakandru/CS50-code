@@ -210,7 +210,8 @@ bool cycle(int winner, int loser)
         {
             found = true;
         }
-        if (!found) {
+        if (!found)
+        {
             return false;
         }
     }
@@ -218,10 +219,11 @@ bool cycle(int winner, int loser)
     {
         if (loser == pairs[i].winner && blocked[pairs[i].winner][pairs[i].loser])
         {
-            for (int k = 0; k < index; k++)
-            {
-                 return cycle(pairs[i].winner, pairs[i].loser);
-            }
+            return cycle(pairs[i].winner, pairs[i].loser);
+        }
+        else
+        {
+            return false;
         }
     }
 }
