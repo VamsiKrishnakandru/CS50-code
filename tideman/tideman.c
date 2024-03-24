@@ -211,7 +211,7 @@ bool cycle(int winner, int loser, int index)
     {
         if (loser == pairs[i].winner)
         {
-            
+            cycle(pairs[])
         }
     }
 }
