@@ -24,6 +24,7 @@ pair pairs[MAX * (MAX - 1) / 2];
 
 int pair_count;
 int candidate_count;
+int firstwinner;
 
 // Function prototypes
 bool vote(int rank, string name, int ranks[]);
@@ -32,7 +33,7 @@ void add_pairs(void);
 void sort_pairs(void);
 void lock_pairs(void);
 void print_winner(void);
-void cycle(int winner, int loser);
+bool cycle(int winner, int loser);
 
 int main(int argc, string argv[])
 {
@@ -172,6 +173,7 @@ void lock_pairs(void)
     locked[pairs[0].winner][pairs[0].loser] = true;
     for (int i = 1; i < pair_count; i++)
     {
+        firstwinner = pairs[i].winner;
         if (cycle(pairs[i].winner, pairs[i].loser))
         {
             locked[pairs[i].winner][pairs[i].loser] = false;
@@ -202,7 +204,7 @@ void print_winner(void)
     return;
 }
 
-void cycle(int winner, int loser)
+bool cycle(int winner, int loser)
 {
     for (int i = 0; i < pair_count; i++)
     {
@@ -210,7 +212,10 @@ void cycle(int winner, int loser)
         {
             return cycle(pairs[i].winner, pairs[i].loser);
         }
-        locked[winner][loser] = 
+        if (firstwinner == pairs[i].loser)
+        {
+            return true;
+        }
     }
     return false;
 }
