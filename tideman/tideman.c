@@ -209,7 +209,7 @@ bool cycle(int winner, int loser)
     int var2 = 0;
     for (int j = i - 1; j >= 0; j--)
     {
-        if (pairs[i].loser == pairs[j].winner)
+        if (loser == pairs[j].winner)
         {
             loop1 = true;
             var1 = pairs[j].loser;
@@ -217,7 +217,7 @@ bool cycle(int winner, int loser)
     }
     for (int j = i - 1; j >= 0; j--)
     {
-        if (pairs[i].winner == pairs[j].loser)
+        if (winner == pairs[j].loser)
         {
             loop2 = true;
             var2 = pairs[j].winner;
