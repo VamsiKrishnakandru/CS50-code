@@ -211,6 +211,10 @@ int cycle(int winner, int loser)
         {
             lastloser = cycle(pairs[i].winner, pairs[i].loser);
         }
+        else
+        {
+            lastloser = loser;
+        }
     }
-    return loser;
+    return lastloser;
 }
