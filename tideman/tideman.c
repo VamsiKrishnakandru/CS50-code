@@ -203,10 +203,6 @@ void print_winner(void)
 
 bool cycle(int winner, int loser)
 {
-    if ()
-    {
-        // base case
-    }
     for (int i = 0; i < pair_count; i++)
     {
         if (loser == pairs[i].winner && blocked[pairs[i].winner][pairs[i].loser])
