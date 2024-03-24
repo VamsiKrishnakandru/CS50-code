@@ -32,6 +32,7 @@ void add_pairs(void);
 void sort_pairs(void);
 void lock_pairs(void);
 void print_winner(void);
+bool cycle(int winner, int loser);
 
 int main(int argc, string argv[])
 {
@@ -174,31 +175,7 @@ void lock_pairs(void)
     }
     for (int i = 1; i < pair_count; i++)
     {
-        bool loop1 = false;
-        bool loop2 = false;
-        int var1 = 0;
-        int var2 = 0;
-        for (int j = i - 1; j >= 0; j--)
-        {
-            if (pairs[i].loser == pairs[j].winner)
-            {
-                loop1 = true;
-                var1 = pairs[j].loser;
-            }
-        }
-        for (int j = i - 1; j >= 0; j--)
-        {
-            if (pairs[i].winner == pairs[j].loser)
-            {
-                loop2 = true;
-                var2 = pairs[j].winner;
-            }
-        }
-        if (loop1 && loop2 && var1 == var2)
-        {
-            locked[pairs[i].winner][pairs[i].loser] = false;
-        }
-        if (loop1 && loop2 && locked[var1][var2] == true)
+        if(cycle(pairs[i].winner, pairs[i].loser))
         {
             locked[pairs[i].winner][pairs[i].loser] = false;
         }
@@ -222,4 +199,36 @@ void print_winner(void)
         }
     }
     return;
+}
+
+bool cycle(int winner, int loser)
+{
+    bool loop1 = false;
+    bool loop2 = false;
+    int var1 = 0;
+    int var2 = 0;
+    for (int j = i - 1; j >= 0; j--)
+    {
+        if (pairs[i].loser == pairs[j].winner)
+        {
+            loop1 = true;
+            var1 = pairs[j].loser;
+        }
+    }
+    for (int j = i - 1; j >= 0; j--)
+    {
+        if (pairs[i].winner == pairs[j].loser)
+        {
+            loop2 = true;
+            var2 = pairs[j].winner;
+        }
+    }
+    if (loop1 && loop2 && var1 == var2)
+    {
+        locked[pairs[i].winner][pairs[i].loser] = false;
+    }
+    if (loop1 && loop2 && locked[var1][var2] == true)
+    {
+        locked[pairs[i].winner][pairs[i].loser] = false;
+    }
 }
