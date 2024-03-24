@@ -203,34 +203,9 @@ void print_winner(void)
 
 bool cycle(int winner, int loser, int index)
 {
-    bool loop1 = false;
-    bool loop2 = false;
-    int var1 = 0;
-    int var2 = 0;
-    if (loop1 && loop2 && var1 == var2)
+    if ()
     {
-        return true;
+        //base case
     }
-    if (loop1 && loop2 && locked[var1][var2] == true)
-    {
-        return true;
-    }
-    for (int j = index - 1; j >= 0; j--)
-    {
-        if (loser == pairs[j].winner)
-        {
-            cycle(pairs[j].winner, )
-            loop1 = true;
-            var1 = pairs[j].loser;
-        }
-    }
-    for (int j = index - 1; j >= 0; j--)
-    {
-        if (winner == pairs[j].loser)
-        {
-            loop2 = true;
-            var2 = pairs[j].winner;
-        }
-    }
-    return false;
+    cycle()
 }
