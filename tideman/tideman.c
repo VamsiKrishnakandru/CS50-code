@@ -206,13 +206,9 @@ bool cycle(int winner, int loser)
     for (int i = 0; i < pair_count; i++)
     {
         bool iscycle = false;
-        if (preferences)
+        if ((winner + loser) == (pairs[i].winner + pairs[i].loser))
         {
-            iscycle = true;
-        }
-        if (!iscycle)
-        {
-            return false;
+            return true;
         }
     }
     for (int i = 0; i < pair_count; i++)
