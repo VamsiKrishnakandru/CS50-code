@@ -213,10 +213,14 @@ bool cycle(int winner, int loser)
 
         if (loser == pairs[i].winner && locked[pairs[i].winner][pairs[i].loser])
         {
-            if(cycle(pairs[i].winner, pairs[i].loser))
+            if (!cycle(pairs[i].winner, pairs[i].loser))
             {
-                
+                continue;
             }
+        }
+        if (firstwinner == loser)
+        {
+            true;
         }
     }
     return false;
