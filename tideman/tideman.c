@@ -201,7 +201,7 @@ void print_winner(void)
     return;
 }
 
-bool cycle(int winner, int loser)
+int cycle(int winner, int loser)
 {
     for (int i = 0; i < pair_count; i++)
     {
@@ -219,7 +219,7 @@ bool cycle(int winner, int loser)
         }
         else
         {
-            return false;
+            return 0;
         }
     }
 }
