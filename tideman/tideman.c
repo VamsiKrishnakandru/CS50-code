@@ -209,7 +209,10 @@ int cycle(int winner, int loser)
     {
         if (loser == pairs[i].winner && locked[pairs[i].winner][pairs[i].loser])
         {
-            return cycle(pairs[i].winner, pairs[i].loser);
+            if (cycle(pairs[i].winner, pairs[i].loser) == winner)
+            {
+                return 
+            }
         }
     }
     return loser;
