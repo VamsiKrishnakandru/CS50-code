@@ -219,6 +219,7 @@ bool cycle(int winner, int loser, int index)
     {
         if (loser == pairs[j].winner)
         {
+            cycle(pairs[j].winner, )
             loop1 = true;
             var1 = pairs[j].loser;
         }
