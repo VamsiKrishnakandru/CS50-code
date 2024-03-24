@@ -225,10 +225,10 @@ bool cycle(int winner, int loser)
     }
     if (loop1 && loop2 && var1 == var2)
     {
-        locked[pairs[i].winner][pairs[i].loser] = false;
+        return false;
     }
     if (loop1 && loop2 && locked[var1][var2] == true)
     {
-        locked[pairs[i].winner][pairs[i].loser] = false;
+        return false;
     }
 }
