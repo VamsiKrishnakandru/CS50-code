@@ -207,6 +207,14 @@ bool cycle(int winner, int loser, int index)
     bool loop2 = false;
     int var1 = 0;
     int var2 = 0;
+    if (loop1 && loop2 && var1 == var2)
+    {
+        return true;
+    }
+    if (loop1 && loop2 && locked[var1][var2] == true)
+    {
+        return true;
+    }
     for (int j = index - 1; j >= 0; j--)
     {
         if (loser == pairs[j].winner)
@@ -222,14 +230,6 @@ bool cycle(int winner, int loser, int index)
             loop2 = true;
             var2 = pairs[j].winner;
         }
-    }
-    if (loop1 && loop2 && var1 == var2)
-    {
-        return true;
-    }
-    if (loop1 && loop2 && locked[var1][var2] == true)
-    {
-        return true;
     }
     return false;
 }
