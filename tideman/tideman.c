@@ -210,6 +210,7 @@ int cycle(int winner, int loser)
         if (loser == pairs[i].winner && locked[pairs[i].winner][pairs[i].loser])
         {
             lastloser = cycle(pairs[i].winner, pairs[i].loser);
+            break;
         }
     }
     if (lastloser == 0)
