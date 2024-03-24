@@ -215,13 +215,7 @@ bool cycle(int winner, int loser, int index)
     {
         if (loser == pairs[i].winner)
         {
-            loop1 = true;
-            var1 = pairs[i].loser;
-        }
-        if (loser == pairs[i].winner)
-        {
-            loop2 = true;
-            var2 = pairs[i].loser;
+            cycle(pairs[i].winner, pairs[i].loser);
         }
     }
 }
