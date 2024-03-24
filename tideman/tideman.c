@@ -32,7 +32,7 @@ void add_pairs(void);
 void sort_pairs(void);
 void lock_pairs(void);
 void print_winner(void);
-bool cycle(int winner, int loser, int index);
+int cycle(int winner, int loser, int index);
 
 int main(int argc, string argv[])
 {
@@ -171,7 +171,7 @@ void lock_pairs(void)
 {
     for (int i = 1; i < pair_count; i++)
     {
-        if (cycle(pairs[i].winner, pairs[i].loser))
+        if (cycle(pairs[i].winner, pairs[i].loser) == pairs[i].winner)
         {
             locked[pairs[i].winner][pairs[i].loser] = false;
         }
