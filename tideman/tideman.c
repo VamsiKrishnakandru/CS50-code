@@ -204,7 +204,6 @@ void print_winner(void)
 
 int cycle(int winner, int loser)
 {
-    locked[winner][loser] = true;
     int lastloser = 0;
     bool found = false;
     for (int i = 0; i < pair_count; i++)
