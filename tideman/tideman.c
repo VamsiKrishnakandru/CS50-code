@@ -209,9 +209,10 @@ bool cycle(int winner, int loser, int index)
     }
     for (int i = index; index >= 0; index--)
     {
+        bool loop = true;
         if (loser == pairs[i].winner)
         {
-            cycle(pairs[])
+            loop = true;
         }
     }
 }
