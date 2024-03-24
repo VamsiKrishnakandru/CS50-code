@@ -216,7 +216,7 @@ bool cycle(int winner, int loser)
         }
         else
         {
-            if (firstwinner == pairs[i].loser)
+            if (firstwinner == loser)
             {
                 return true;
             }
