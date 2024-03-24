@@ -208,9 +208,9 @@ bool cycle(int winner, int loser)
         bool iscycle = false;
         if (loser == pairs[i].winner && blocked[pairs[i].winner][pairs[i].loser])
         {
-            found = true;
+            iscycle = true;
         }
-        if (!found)
+        if (!iscycle)
         {
             return false;
         }
