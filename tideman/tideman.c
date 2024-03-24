@@ -169,15 +169,15 @@ void sort_pairs(void)
 // Lock pairs into the candidate graph in order, without creating cycles
 void lock_pairs(void)
 {
-    for (int i = 0; i < pair_count; i++)
-    {
-        locked[pairs[i].winner][pairs[i].loser] = true;
-    }
     for (int i = 1; i < pair_count; i++)
     {
-        if(cycle(pairs[i].winner, pairs[i].loser, i))
+        if(cycle(pairs[i].winner, pairs[i].loser))
         {
             locked[pairs[i].winner][pairs[i].loser] = false;
+        }
+        else
+        {
+            locked[pairs[i].winner][pairs[i].loser] = true;
         }
     }
     return;
@@ -203,22 +203,21 @@ void print_winner(void)
 
 bool cycle(int winner, int loser)
 {
-    bool loop1 = false;
-    bool loop2 = false;
-    int var1 = 0;
-    int var2 = 0;
-    if (loop1 && loop2 && )
+    if ()
     {
         //base case
     }
-    for (int i = 0; index >= 0; index--)
+    for (int i = 0; i < pair_count; i++)
     {
-        if (loser == pairs[i].winner)
+        if (locked[][])
+        {
+            if (loser == pairs[i].winner)
         {
             for (int k = 0; k < index; k++)
             {
                 cycle(pairs[i].winner, pairs[i].loser, k);
             }
+        }
         }
     }
 }
