@@ -207,5 +207,8 @@ bool cycle(int winner, int loser, int index)
     {
         //base case
     }
-    cycle()
+    for (int i = index; index >= 0; index--)
+    {
+        cycle(loser, pairs[i].);
+    }
 }
