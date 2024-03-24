@@ -215,7 +215,10 @@ bool cycle(int winner, int loser, int index)
     {
         if (loser == pairs[i].winner)
         {
-            cycle(pairs[i].winner, pairs[i].loser);
+            for (int k = 0; k < index; k++)
+            {
+                cycle(pairs[i].winner, pairs[i].loser, k);
+            }
         }
     }
 }
