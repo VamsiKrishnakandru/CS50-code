@@ -216,5 +216,9 @@ int cycle(int winner, int loser)
             lastloser = loser;
         }
     }
+    if (lastloser == winner)
+    {
+        return loser;
+    }
     return lastloser;
 }
