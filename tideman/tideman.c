@@ -216,14 +216,9 @@ bool cycle(int winner, int loser)
         }
         else
         {
-            locked[firstwinner][firstloser] = true;
-            for (int j = 0; j < pair_count; j++)
+            if (firstwinner == pairs[i].loser)
             {
-                if (loser == pairs[j].winner && locked[pairs[j].winner][pairs[j].loser])
-                {
-                    locked[firstwinner][firstloser] = false;
-                    return true;
-                }
+                return true;
             }
         }
     }
