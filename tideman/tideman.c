@@ -206,7 +206,7 @@ bool cycle(int winner, int loser)
     for (int i = 0; i < pair_count; i++)
     {
         bool iscycle = false;
-        if ()
+        if (preferences)
         {
             iscycle = true;
         }
