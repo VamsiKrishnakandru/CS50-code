@@ -175,6 +175,7 @@ void lock_pairs(void)
     }
     for (int i = 1; i < pair_count; i++)
     {
+        for (int j =)
         if(cycle(pairs[i].winner, pairs[i].loser, i))
         {
             locked[pairs[i].winner][pairs[i].loser] = false;
@@ -201,7 +202,7 @@ void print_winner(void)
     return;
 }
 
-bool cycle(int winner, int loser, int index)
+bool cycle(int winner, int loser)
 {
     bool loop1 = false;
     bool loop2 = false;
@@ -211,7 +212,7 @@ bool cycle(int winner, int loser, int index)
     {
         //base case
     }
-    for (int i = index; index >= 0; index--)
+    for (int i = 0; index >= 0; index--)
     {
         if (loser == pairs[i].winner)
         {
