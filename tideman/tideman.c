@@ -203,6 +203,7 @@ void print_winner(void)
         if (majority)
         {
             printf("%s\n", candidates[j]);
+            break;
         }
     }
     return;
