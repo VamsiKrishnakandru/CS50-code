@@ -205,11 +205,22 @@ bool cycle(int winner, int loser)
 {
     for (int i = 0; i < pair_count; i++)
     {
+        bool found = false;
+        if (loser == pairs[i].winner && blocked[pairs[i].winner][pairs[i].loser])
+        {
+            found = true;
+        }
+        if (!found) {
+            return false;
+        }
+    }
+    for (int i = 0; i < pair_count; i++)
+    {
         if (loser == pairs[i].winner && blocked[pairs[i].winner][pairs[i].loser])
         {
             for (int k = 0; k < index; k++)
             {
-                cycle(pairs[i].winner, pairs[i].loser);
+                 return cycle(pairs[i].winner, pairs[i].loser);
             }
         }
     }
