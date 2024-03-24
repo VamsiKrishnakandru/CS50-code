@@ -209,7 +209,7 @@ bool cycle(int winner, int loser, int index)
     }
     for (int i = index; index >= 0; index--)
     {
-        bool loop = true;
+        bool loop = false;
         if (loser == pairs[i].winner)
         {
             loop = true;
