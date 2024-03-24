@@ -175,10 +175,12 @@ void lock_pairs(void)
     }
     for (int i = 1; i < pair_count; i++)
     {
-        for (int j =)
-        if(cycle(pairs[i].winner, pairs[i].loser, i))
+        for (int j = i - 1; j >= 0; j--)
         {
-            locked[pairs[i].winner][pairs[i].loser] = false;
+            if (cycle(pairs[i].winner, pairs[i].loser, i))
+            {
+                locked[pairs[i].winner][pairs[i].loser] = false;
+            }
         }
     }
     return;
@@ -208,9 +210,9 @@ bool cycle(int winner, int loser)
     bool loop2 = false;
     int var1 = 0;
     int var2 = 0;
-    if (loop1 && loop2 && )
+    if (loop1 && loop2 &&)
     {
-        //base case
+        // base case
     }
     for (int i = 0; index >= 0; index--)
     {
