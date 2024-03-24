@@ -217,6 +217,10 @@ bool cycle(int winner, int loser)
             {
                 continue;
             }
+            else
+            {
+                return true;
+            }
         }
         if (firstwinner == loser)
         {
