@@ -8,8 +8,9 @@ int main(void)
     {
         return 1;
     }
-    x[1] = 72;
-    x[2] = 73;
-    x[3] = 33;
+    x[0] = 72;
+    x[1] = 73;
+    x[2] = 33;
+    free(x);
     return 0;
 }
