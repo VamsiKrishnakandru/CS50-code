@@ -6,10 +6,10 @@ int main(int argc, string argv[])
 {
     string filename = argv[1];
     FILE *f = fopen(filename, "r");
-    uint8_t buffer[10];
+    uint8_t buffer[4];
     int blocks_read = fread(buffer, 1, 4, f);
 
-    for (int i = 0; i < 10; i++)
+    for (int i = 0; i < 4; i++)
     {
         printf("%i\n", buffer[i]);
     }
