@@ -235,7 +235,8 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
         {
             if ((i > 0 && i < height - 1) && (j > 0 && j < width - 1))
             {
-                
+                int gxgreen = (int) round(-1 * image[i - 1][j - 1].rgbtGreen + (-2) * image[i - 1][j].rgbtGreen + (-1) * );
+                int gy = (int) round();
             }
         }
     }
