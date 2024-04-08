@@ -41,6 +41,7 @@ int main(int argc, char *argv[])
                     printf("Could not open %s.\n", filename);
                     return 4;
                 }
+                fread(buffer, 1, IMAGEBLOCK, img);
             }
             else
             {
@@ -56,7 +57,12 @@ int main(int argc, char *argv[])
                     printf("Could not open %s.\n", filename1);
                     return 4;
                 }
+                fread(buffer, 1, IMAGEBLOCK, img);
             }
+        }
+        else
+        {
+            fread(buffer, 1, IMAGEBLOCK, img);
         }
     }
 }
