@@ -25,7 +25,14 @@ int main(int argc, char *argv[])
     int fileCounter = 0;
     char *filename = malloc(8 * sizeof(char));
     sprintf(filename, "%03i.jpg", fileCounter);
-    FILE *img = fopen(filename, "w");;
+    FILE *img = fopen(filename, "w");
+    if (img == NULL)
+    {
+        printf("Could not open %s.\n", filename);
+        fclose(card);
+        free(filename);
+        return 3;
+    }
 
     // While there's still data left to read from the memory card
     while (fread(buffer, 1, IMAGEBLOCK, card) == IMAGEBLOCK)
@@ -38,30 +45,22 @@ int main(int argc, char *argv[])
             // If first JPEG
             if (fileCounter == 0)
             {
-                if (img == NULL)
-                {
-                    printf("Could not open %s.\n", filename);
-                    fclose(card);
-                    return 3;
-                }
                 fwrite(buffer, 1, IMAGEBLOCK, img);
                 fileCounter++;
-                free(filename);
             }
             else
             {
                 fclose(img);
-                char *filename = malloc(8 * sizeof(char));
                 sprintf(filename, "%03i.jpg", fileCounter);
                 img = fopen(filename, "w");
                 if (img == NULL)
                 {
                     printf("Could not open %s.\n", filename);
                     fclose(card);
+                    free(filename);
                     return 3;
                 }
                 fwrite(buffer, 1, IMAGEBLOCK, img);
-                free(filename);
             }
         }
         else
@@ -72,6 +71,6 @@ int main(int argc, char *argv[])
             }
         }
     }
+    free(filename);
     fclose(card);
-
 }
