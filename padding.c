@@ -1,10 +1,10 @@
 #include <stdio.h>
 
-void printArray(int array[]);
+void printArray(int array[][], int height, int width);
 
 int main(void)
 {
-    int image[3][3] = [[1, 0 ,1], [1, 1 ,1], [1, 0 ,1]];
+    int image[3][3] = {{1, 0, 1}, {1, 1, 1}, {1, 0, 1}};
     int copy[5][5];
     for (int i = 0; i < 5; i++)
     {
@@ -26,7 +26,7 @@ int main(void)
     return 0;
 }
 
-void printArray(int array[], int height, int width)
+void printArray(int array[][], int height, int width)
 {
     for (int i = 0; i < height; i++)
     {
