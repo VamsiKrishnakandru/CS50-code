@@ -240,6 +240,19 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
             if (i < height && j < width)
             {
                 copy[i][j] = image[i][j];
+                continue;
+            }
+            if (i == height)
+            {
+                copy[i][j].rgbtGreen = 0;
+                copy[i][j].rgbtBlue = 0;
+                copy[i][j].rgbtRed = 0;
+            }
+            if (j == width)
+            {
+                copy[i][j].rgbtGreen = 0;
+                copy[i][j].rgbtBlue = 0;
+                copy[i][j].rgbtRed = 0;
             }
         }
     }
@@ -247,21 +260,30 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
     {
         for (int j = 0; j < width; j++)
         {
-            if ((i > 0 && i < height - 1) && (j > 0 && j < width - 1))
-            {
-                int gxgreen = (-1) * image[i - 1][j - 1].rgbtGreen + (-2) * image[i][j - 1].rgbtGreen + (-1) * image[i + 1][j - 1].rgbtGreen + image[i - 1][j + 1].rgbtGreen + 2 * image[i][j + 1].rgbtGreen + image[i + 1][j + 1].rgbtGreen;
-                int gxblue = (-1) * image[i - 1][j - 1].rgbtBlue + (-2) * image[i][j - 1].rgbtBlue + (-1) * image[i + 1][j - 1].rgbtBlue + image[i - 1][j + 1].rgbtBlue + 2 * image[i][j + 1].rgbtBlue + image[i + 1][j + 1].rgbtBlue;
-                int gxred = (-1) * image[i - 1][j - 1].rgbtRed + (-2) * image[i][j - 1].rgbtRed + (-1) * image[i + 1][j - 1].rgbtRed + image[i - 1][j + 1].rgbtRed + 2 * image[i][j + 1].rgbtRed + image[i + 1][j + 1].rgbtRed;
-                int gygreen = (-1) * image[i - 1][j - 1].rgbtGreen + (-2) * image[i - 1][j].rgbtGreen + (-1) * image[i - 1][j + 1].rgbtGreen + image[i + 1][j - 1].rgbtGreen + 2 * image[i + 1][j].rgbtGreen + image[i + 1][j + 1].rgbtGreen;
-                int gyblue = (-1) * image[i - 1][j - 1].rgbtBlue + (-2) * image[i - 1][j].rgbtBlue + (-1) * image[i - 1][j + 1].rgbtBlue + image[i + 1][j - 1].rgbtBlue + 2 * image[i + 1][j].rgbtBlue + image[i + 1][j + 1].rgbtBlue;
-                int gyred = (-1) * image[i - 1][j - 1].rgbtRed + (-2) * image[i - 1][j].rgbtRed + (-1) * image[i - 1][j + 1].rgbtRed + image[i + 1][j - 1].rgbtRed + 2 * image[i + 1][j].rgbtRed + image[i + 1][j + 1].rgbtRed;
-                int sqgreen = (int) round(sqrt(pow(gxgreen, 2) + pow(gygreen, 2)));
-                int sqblue = (int) round(sqrt(pow(gxblue, 2) + pow(gyblue, 2)));
-                int sqred = (int) round(sqrt(pow(gxred, 2) + pow(gyred, 2)));
-                image[i][j].rgbtGreen = lesserOf(255, sqgreen);
-                image[i][j].rgbtBlue = lesserOf(255, sqblue);
-                image[i][j].rgbtRed = lesserOf(255, sqred);
-            }
+            int gxgreen = (-1) * copy[i - 1][j - 1].rgbtGreen + (-2) * copy[i][j - 1].rgbtGreen +
+                          (-1) * copy[i + 1][j - 1].rgbtGreen + copy[i - 1][j + 1].rgbtGreen +
+                          2 * copy[i][j + 1].rgbtGreen + copy[i + 1][j + 1].rgbtGreen;
+            int gxblue = (-1) * copy[i - 1][j - 1].rgbtBlue + (-2) * copy[i][j - 1].rgbtBlue +
+                         (-1) * copy[i + 1][j - 1].rgbtBlue + copy[i - 1][j + 1].rgbtBlue +
+                         2 * copy[i][j + 1].rgbtBlue + copy[i + 1][j + 1].rgbtBlue;
+            int gxred = (-1) * copy[i - 1][j - 1].rgbtRed + (-2) * copy[i][j - 1].rgbtRed +
+                        (-1) * copy[i + 1][j - 1].rgbtRed + copy[i - 1][j + 1].rgbtRed +
+                        2 * copy[i][j + 1].rgbtRed + copy[i + 1][j + 1].rgbtRed;
+            int gygreen = (-1) * copy[i - 1][j - 1].rgbtGreen + (-2) * copy[i - 1][j].rgbtGreen +
+                          (-1) * copy[i - 1][j + 1].rgbtGreen + copy[i + 1][j - 1].rgbtGreen +
+                          2 * copy[i + 1][j].rgbtGreen + copy[i + 1][j + 1].rgbtGreen;
+            int gyblue = (-1) * copy[i - 1][j - 1].rgbtBlue + (-2) * copy[i - 1][j].rgbtBlue +
+                         (-1) * copy[i - 1][j + 1].rgbtBlue + copy[i + 1][j - 1].rgbtBlue +
+                         2 * copy[i + 1][j].rgbtBlue + copy[i + 1][j + 1].rgbtBlue;
+            int gyred = (-1) * copy[i - 1][j - 1].rgbtRed + (-2) * copy[i - 1][j].rgbtRed +
+                        (-1) * copy[i - 1][j + 1].rgbtRed + copy[i + 1][j - 1].rgbtRed +
+                        2 * copy[i + 1][j].rgbtRed + copy[i + 1][j + 1].rgbtRed;
+            int sqgreen = (int) round(sqrt(pow(gxgreen, 2) + pow(gygreen, 2)));
+            int sqblue = (int) round(sqrt(pow(gxblue, 2) + pow(gyblue, 2)));
+            int sqred = (int) round(sqrt(pow(gxred, 2) + pow(gyred, 2)));
+            image[i][j].rgbtGreen = lesserOf(255, sqgreen);
+            image[i][j].rgbtBlue = lesserOf(255, sqblue);
+            image[i][j].rgbtRed = lesserOf(255, sqred);
         }
     }
     return;
