@@ -34,7 +34,7 @@ int main(int argc, char *argv[])
             // If first JPEG
             if (fileCounter == 0)
             {
-                char *filename;
+                char *filename = malloc(8 * sizeof(char));
                 sprintf(filename, "%03i.jpg", fileCounter);
                 FILE *img = fopen(filename, "w");
                 if (img == NULL)
@@ -43,22 +43,23 @@ int main(int argc, char *argv[])
                     return 4;
                 }
                 fwrite(buffer, 1, IMAGEBLOCK, img);
+                free(filename);
             }
             else
             {
-                char *filename;
+                char *filename = malloc(8 * sizeof(char));
                 sprintf(filename, "%03i.jpg", fileCounter);
                 fclose(filename);
                 fileCounter++;
-                char *filename1;
-                sprintf(filename1, "%03i.jpg", fileCounter);
-                FILE *img = fopen(filename1, "w");
+                sprintf(filename, "%03i.jpg", fileCounter);
+                FILE *img = fopen(filename, "w");
                 if (img == NULL)
                 {
-                    printf("Could not open %s.\n", filename1);
+                    printf("Could not open %s.\n", filename);
                     return 4;
                 }
                 fwrite(buffer, 1, IMAGEBLOCK, img);
+                free(filename);
             }
         }
         else
