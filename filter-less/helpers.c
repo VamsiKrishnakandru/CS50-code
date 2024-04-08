@@ -32,9 +32,9 @@ void sepia(int height, int width, RGBTRIPLE image[height][width])
         for (int j = 0; j < width; j++)
         {
             // Compute  sepis values
-            int red =  (int) round(0.393 * image[i][j].rgbtRed) + (int) round(0.769 * image[i][j].rgbtGreen) + (int) round(0.189 * image[i][j].rgbtBlue);
-            int green = (int) round(0.349 * image[i][j].rgbtRed) + (int) round(0.686 * image[i][j].rgbtGreen) + (int) round(0.168 * image[i][j].rgbtBlue);
-            int blue = (int) round(0.272 * image[i][j].rgbtRed) + (int) round(0.534 * image[i][j].rgbtGreen) + (int) round(0.131 * image[i][j].rgbtBlue);
+            int red =  (int) round(0.393 * image[i][j].rgbtRed + 0.769 * image[i][j].rgbtGreen + 0.189 * image[i][j].rgbtBlue);
+            int green = (int) round(0.349 * image[i][j].rgbtRed + 0.686 * image[i][j].rgbtGreen + 0.168 * image[i][j].rgbtBlue);
+            int blue = (int) round(0.272 * image[i][j].rgbtRed + 0.534 * image[i][j].rgbtGreen + 0.131 * image[i][j].rgbtBlue);
 
             // Update pixel values
             image[i][j].rgbtGreen = lesserOf(255, green);
