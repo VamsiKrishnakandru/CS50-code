@@ -27,7 +27,7 @@ int main(int argc, char *argv[])
     while (fread(buffer, 1, IMAGEBLOCK, card) == IMAGEBLOCK)
     {
         // Create JPEGs from the data
-        // start of new JPEG
+        // If start of new JPEG
         if (buffer[0] == 0xff && buffer[1] == 0xd8 && buffer[2] == 0xff &&
             (buffer[3] & 0xf0) == 0xe0)
         {
@@ -41,6 +41,13 @@ int main(int argc, char *argv[])
                     printf("Could not open %s.\n", filename);
                     return 4;
                 }
+            }
+            else
+            {
+                char *filename;
+                sprintf(filename, "%03i.jpg", fileCounter);
+                fclose(filename);
+                fileCounter++;
             }
         }
     }
