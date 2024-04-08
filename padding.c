@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void printArray(int array[][], int height, int width);
+void printArray(int arrayvar[][], int height, int width);
 
 int main(void)
 {
@@ -26,13 +26,13 @@ int main(void)
     return 0;
 }
 
-void printArray(int array[][], int height, int width)
+void printArray(int arrayvar[][], int height, int width)
 {
     for (int i = 0; i < height; i++)
     {
         for (int j = 0; j < width; j++)
         {
-            printf("%i",array[i][j]);
+            printf("%i",arrayvar[i][j]);
         }
         printf("\n");
     }
