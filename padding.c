@@ -4,25 +4,25 @@ void printArray(int array[]);
 
 int main(void)
 {
-    int image[height][width] = [[1, 0 ,1], [1, 1 ,1], [1, 0 ,1]];
-    int copy[height + 2][width + 2];
-    for (int i = 0; i < height + 2; i++)
+    int image[3][3] = [[1, 0 ,1], [1, 1 ,1], [1, 0 ,1]];
+    int copy[5][5];
+    for (int i = 0; i < 5; i++)
     {
-        for (int j = 0; j < width + 2; j++)
+        for (int j = 0; j < 5; j++)
         {
-            if (i < height && j < width && i > 0 && j > 0)
+            if (i < 3 && j < 3 && i > 0 && j > 0)
             {
                 copy[i + 1][j + 1] = image[i][j];
                 continue;
             }
-            if (i == height + 1 || i == 0 || j == width + 1 || j == 0)
+            if (i == 4 || i == 0 || j == 4 || j == 0)
             {
                 copy[i][j] = 0;
             }
         }
     }
-    printArray(image, height, width);
-    printArray(copy, height + 2, width + 2);
+    printArray(image, 3, 3);
+    printArray(copy, 5, 5);
     return 0;
 }
 
