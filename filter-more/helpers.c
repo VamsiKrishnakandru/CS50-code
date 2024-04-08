@@ -235,7 +235,7 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
     RGBTRIPLE copy[height + 2][width + 2];
     for (int i = 0; i < height + 2; i++)
     {
-        for (int j = 0; j < width + 1; j++)
+        for (int j = 0; j < width + 2; j++)
         {
             if (i < height && j < width)
             {
@@ -250,9 +250,9 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
             }
         }
     }
-    for (int i = 0; i < height; i++)
+    for (int i = 1; i < height + 1; i++)
     {
-        for (int j = 0; j < width; j++)
+        for (int j = 1; j < width + 1; j++)
         {
             int gxgreen = (-1) * copy[i - 1][j - 1].rgbtGreen + (-2) * copy[i][j - 1].rgbtGreen +
                           (-1) * copy[i + 1][j - 1].rgbtGreen + copy[i - 1][j + 1].rgbtGreen +
@@ -275,9 +275,9 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
             int sqgreen = (int) round(sqrt(pow(gxgreen, 2) + pow(gygreen, 2)));
             int sqblue = (int) round(sqrt(pow(gxblue, 2) + pow(gyblue, 2)));
             int sqred = (int) round(sqrt(pow(gxred, 2) + pow(gyred, 2)));
-            image[i][j].rgbtGreen = lesserOf(255, sqgreen);
-            image[i][j].rgbtBlue = lesserOf(255, sqblue);
-            image[i][j].rgbtRed = lesserOf(255, sqred);
+            image[i - 1][j - 1].rgbtGreen = lesserOf(255, sqgreen);
+            image[i - 1][j - 1].rgbtBlue = lesserOf(255, sqblue);
+            image[i - 1][j - 1].rgbtRed = lesserOf(255, sqred);
         }
     }
     return;
