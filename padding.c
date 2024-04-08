@@ -32,7 +32,7 @@ void printArray(int *arrayvar, int height, int width)
     {
         for (int j = 0; j < width; j++)
         {
-            printf("%i",*arrayvar[i][j]);
+            printf("%i ",*arrayvar);
         }
         printf("\n");
     }
