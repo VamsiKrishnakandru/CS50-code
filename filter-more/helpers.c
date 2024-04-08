@@ -1,8 +1,8 @@
-c #include "helpers.h"
+#include "helpers.h"
+#include <math.h>
 
-    // Convert image to grayscale
-    void
-    grayscale(int height, int width, RGBTRIPLE image[height][width])
+// Convert image to grayscale
+void grayscale(int height, int width, RGBTRIPLE image[height][width])
 {
     // Loop over all pixels
     for (int i = 0; i < height; i++)
