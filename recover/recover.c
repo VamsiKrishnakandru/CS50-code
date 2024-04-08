@@ -43,14 +43,14 @@ int main(int argc, char *argv[])
                     return 4;
                 }
                 fwrite(buffer, 1, IMAGEBLOCK, img);
+                fileCounter++;
                 free(filename);
             }
             else
             {
                 char *filename = malloc(8 * sizeof(char));
-                sprintf(filename, "%03i.jpg", fileCounter);
+                sprintf(filename, "%03i.jpg", fileCounter - 1);
                 fclose(filename);
-                fileCounter++;
                 sprintf(filename, "%03i.jpg", fileCounter);
                 FILE *img = fopen(filename, "w");
                 if (img == NULL)
@@ -64,7 +64,10 @@ int main(int argc, char *argv[])
         }
         else
         {
-            fwrite(buffer, 1, IMAGEBLOCK, img);
+            if (fileCounter > 0)
+            {
+                fwrite(buffer, 1, IMAGEBLOCK, img);
+            }
         }
     }
     fclose(card);
