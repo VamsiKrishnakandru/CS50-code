@@ -242,7 +242,7 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
                 copy[i + 1][j + 1] = image[i][j];
                 continue;
             }
-            if (i == height || i == 0 || j == width || j == 0)
+            if (i == height + 1 || i == 0 || j == width + 1 || j == 0)
             {
                 copy[i][j].rgbtGreen = 0;
                 copy[i][j].rgbtBlue = 0;
