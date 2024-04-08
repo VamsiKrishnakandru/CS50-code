@@ -1,0 +1,24 @@
+#include <stdio.h>
+
+int main(void)
+{
+    int []
+    for (int i = 0; i < height + 2; i++)
+    {
+        for (int j = 0; j < width + 2; j++)
+        {
+            if (i < height && j < width && i > 0 && j > 0)
+            {
+                copy[i + 1][j + 1] = image[i][j];
+                continue;
+            }
+            if (i == height + 1 || i == 0 || j == width + 1 || j == 0)
+            {
+                copy[i][j].rgbtGreen = 0;
+                copy[i][j].rgbtBlue = 0;
+                copy[i][j].rgbtRed = 0;
+            }
+        }
+    }
+    return 0;
+}
