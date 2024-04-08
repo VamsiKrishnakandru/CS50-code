@@ -17,18 +17,23 @@ int main(void)
             }
             if (i == height + 1 || i == 0 || j == width + 1 || j == 0)
             {
-                copy[i][j].rgbtGreen = 0;
-                copy[i][j].rgbtBlue = 0;
-                copy[i][j].rgbtRed = 0;
+                copy[i][j] = 0;
             }
         }
     }
-    printArray(image);
-    printArray(copy);
+    printArray(image, height, width);
+    printArray(copy, height + 2, width + 2);
     return 0;
 }
 
-void printArray(int array[])
+void printArray(int array[], int height, int width)
 {
-    for (int i = 0; i < )
+    for (int i = 0; i < height; i++)
+    {
+        for (int j = 0; j < width; j++)
+        {
+            printf("%i",array[i][j]);
+        }
+        printf("\n");
+    }
 }
