@@ -2,7 +2,8 @@
 
 int main(void)
 {
-    int []
+    int image[height][width] = [[1, 0 ,1], [1, 1 ,1], [1, 0 ,1]];
+    int copy[height + 2][width + 2];
     for (int i = 0; i < height + 2; i++)
     {
         for (int j = 0; j < width + 2; j++)
@@ -20,5 +21,7 @@ int main(void)
             }
         }
     }
+    print(image);
+    print(copy);
     return 0;
 }
