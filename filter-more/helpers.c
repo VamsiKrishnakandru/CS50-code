@@ -231,3 +231,9 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
 {
     return;
 }
+
+// Function to find the lesser of two numbers
+int lesserOf(int value1, int value2)
+{
+    return value1 < value2 ? value1 : value2;
+}
