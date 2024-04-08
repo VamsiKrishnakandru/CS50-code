@@ -1,5 +1,7 @@
 #include <stdio.h>
 
+void printArray(int array[]);
+
 int main(void)
 {
     int image[height][width] = [[1, 0 ,1], [1, 1 ,1], [1, 0 ,1]];
@@ -21,7 +23,12 @@ int main(void)
             }
         }
     }
-    print(image);
-    print(copy);
+    printArray(image);
+    printArray(copy);
     return 0;
+}
+
+void printArray(int array[])
+{
+    for (int i = 0; i < )
 }
