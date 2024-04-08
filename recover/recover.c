@@ -53,6 +53,7 @@ int main(int argc, char *argv[])
                 fclose(img);
                 sprintf(filename, "%03i.jpg", fileCounter);
                 img = fopen(filename, "w");
+                fileCounter++;
                 if (img == NULL)
                 {
                     printf("Could not open %s.\n", filename);
