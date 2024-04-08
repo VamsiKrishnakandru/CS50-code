@@ -48,6 +48,14 @@ int main(int argc, char *argv[])
                 sprintf(filename, "%03i.jpg", fileCounter);
                 fclose(filename);
                 fileCounter++;
+                char *filename1;
+                sprintf(filename1, "%03i.jpg", fileCounter);
+                FILE *img = fopen(filename1, "w");
+                if (img == NULL)
+                {
+                    printf("Could not open %s.\n", filename1);
+                    return 4;
+                }
             }
         }
     }
