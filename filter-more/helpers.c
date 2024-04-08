@@ -232,14 +232,14 @@ void blur(int height, int width, RGBTRIPLE image[height][width])
 void edges(int height, int width, RGBTRIPLE image[height][width])
 {
     // Create a copy of image
-    RGBTRIPLE copy[height + 1][width + 1];
-    for (int i = 0; i < height + 1; i++)
+    RGBTRIPLE copy[height + 2][width + 2];
+    for (int i = 0; i < height + 2; i++)
     {
         for (int j = 0; j < width + 1; j++)
         {
             if (i < height && j < width)
             {
-                copy[i][j] = image[i][j];
+                copy[i + 1][j + 1] = image[i][j];
                 continue;
             }
             if (i == height || i == 0 || j == width || j == 0)
