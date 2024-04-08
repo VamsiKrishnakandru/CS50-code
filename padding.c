@@ -10,9 +10,9 @@ int main(void)
     {
         for (int j = 0; j < 5; j++)
         {
-            if (i < 4 && j < 4)
+            if (i < 4 && j < 4 && i > 0 && j > 0)
             {
-                copy[i + 1][j + 1] = image[i][j];
+                copy[i][j] = image[i - 1][j - 1];
                 continue;
             }
             if (i == 4 || i == 0 || j == 4 || j == 0)
