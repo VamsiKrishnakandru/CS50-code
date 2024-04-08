@@ -65,4 +65,6 @@ int main(int argc, char *argv[])
             fwrite(buffer, 1, IMAGEBLOCK, img);
         }
     }
+    fclose(card);
+    
 }
