@@ -237,7 +237,7 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
     {
         for (int j = 0; j < width + 2; j++)
         {
-            if (i < height && j < width && i > 0 && j > 0)
+            if (i < height + 1 && j < width + 1 && i > 0 && j > 0)
             {
                 copy[i][j] = image[i - 1][j - 1];
                 continue;
