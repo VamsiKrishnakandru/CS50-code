@@ -50,9 +50,8 @@ int main(int argc, char *argv[])
             }
             else
             {
-                char *filename = malloc(8 * sizeof(char));
-                sprintf(filename, "%03i.jpg", fileCounter - 1);
                 fclose(img);
+                char *filename = malloc(8 * sizeof(char));
                 sprintf(filename, "%03i.jpg", fileCounter);
                 FILE *img = fopen(filename, "w");
                 if (img == NULL)
