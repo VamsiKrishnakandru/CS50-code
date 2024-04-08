@@ -275,7 +275,7 @@ void edges(int height, int width, RGBTRIPLE image[height][width])
             int sqgreen = (int) round(sqrt(pow(gxgreen, 2) + pow(gygreen, 2)));
             int sqblue = (int) round(sqrt(pow(gxblue, 2) + pow(gyblue, 2)));
             int sqred = (int) round(sqrt(pow(gxred, 2) + pow(gyred, 2)));
-            image[i][j].rgbtGreen = lesserOf(255, sqgreen);
+            image[i - 1][j - 1].rgbtGreen = lesserOf(255, sqgreen);
             image[i - 1][j - 1].rgbtBlue = lesserOf(255, sqblue);
             image[i - 1][j - 1].rgbtRed = lesserOf(255, sqred);
         }
