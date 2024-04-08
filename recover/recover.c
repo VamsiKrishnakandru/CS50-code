@@ -16,7 +16,7 @@ int main(int argc, char *argv[])
     if (card == NULL)
     {
         printf("Could not open %s.\n", argv[1]);
-        return 4;
+        return 2;
     }
 
     // Create a buffer for a block of data
@@ -40,7 +40,8 @@ int main(int argc, char *argv[])
                 if (img == NULL)
                 {
                     printf("Could not open %s.\n", filename);
-                    return 4;
+                    fclose(card);
+                    return 3;
                 }
                 fwrite(buffer, 1, IMAGEBLOCK, img);
                 fileCounter++;
@@ -56,7 +57,8 @@ int main(int argc, char *argv[])
                 if (img == NULL)
                 {
                     printf("Could not open %s.\n", filename);
-                    return 4;
+                    fclose(card);
+                    return 3;
                 }
                 fwrite(buffer, 1, IMAGEBLOCK, img);
                 free(filename);
