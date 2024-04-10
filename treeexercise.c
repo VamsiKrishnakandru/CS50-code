@@ -89,8 +89,10 @@ void free_family(person *p)
     }
 
     // TODO: Free parents
-    person *next_generation = p;
+    free_family(p->parents[0]);
+    free_family(p->parents[1]);
     // TODO: Free child
+    free()
 }
 
 // Print each family member and their alleles.
