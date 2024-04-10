@@ -91,6 +91,7 @@ void free_family(person *p)
     // TODO: Free parents
     free_family(p->parents[0]);
     free_family(p->parents[1]);
+    
     // TODO: Free child
     free(p);
 }
