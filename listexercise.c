@@ -48,6 +48,11 @@ int main(void)
 bool unload(node *list)
 {
     // TODO: Free all allocated nodes
+    for (node *ptr = list; ptr == NULL; ptr = list->next)
+    {
+        free(list);
+        list = ptr->next;
+    }
     return false;
 }
 
