@@ -40,6 +40,8 @@ int main(void)
 person *create_family(int generations)
 {
     // TODO: Allocate memory for new person
+    person *new = malloc(sizeof(person));
+
     // Generation with parent data
     if (generations > 1)
     {
