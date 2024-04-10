@@ -75,7 +75,7 @@ person *create_family(int generations)
     }
 
     // TODO: Return newly created person
-    return a;
+    return new_person;
 }
 
 // Free `p` and all ancestors of `p`.
