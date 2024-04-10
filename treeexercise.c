@@ -87,8 +87,9 @@ void free_family(person *p)
     {
         return;
     }
+
     // TODO: Free parents
-    
+    person *next_generation = p;
     // TODO: Free child
 }
 
