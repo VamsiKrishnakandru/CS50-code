@@ -44,15 +44,14 @@ person *create_family(int generations)
     if (new_person == NULL)
     {
         printf("error creating memory");
-        return 1;
     }
 
     // Generation with parent data
     if (generations > 1)
     {
         //Create two new parents for current  person by recursively calling create_family
-        person *parent0 = create_family(generation - 1);
-        person *parent1 = create_family(genreation - 1);
+        person *parent0 = create_family(generations - 1);
+        person *parent1 = create_family(generations - 1);
 
         // TODO: Recursively create blood type histories for parents
         new_person->parents[0] = parent0;
@@ -68,7 +67,7 @@ person *create_family(int generations)
     {
         // TODO: Set parent pointers to NULL
         new_person->parents[0] = NULL;
-        new_person-?parents[1] = NULL;
+        new_person->parents[1] = NULL;
 
         // TODO: Randomly assign alleles
         new_person->alleles[0] = random_allele();
@@ -91,7 +90,7 @@ void free_family(person *p)
     // TODO: Free parents
     free_family(p->parents[0]);
     free_family(p->parents[1]);
-    
+
     // TODO: Free child
     free(p);
 }
