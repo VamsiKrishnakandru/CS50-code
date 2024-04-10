@@ -51,7 +51,7 @@ bool unload(node *list)
     for (node *ptr = list->next; ptr == NULL; ptr = list->next)
     {
         free(list);
-        list = ptr->next;
+        list = ptr;
     }
     if (list->next == NULL)
     {
