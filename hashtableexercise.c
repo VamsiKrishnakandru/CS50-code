@@ -32,5 +32,5 @@ int main(void)
 // TODO: return the correct bucket for a given phrase
 int hash(string phrase)
 {
-    return 0;
+    return (int)(phrase[0] - 'A');
 }
