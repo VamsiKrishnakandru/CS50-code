@@ -52,10 +52,10 @@ bool unload(node *list)
     {
         free(list);
         list = ptr->next;
-        if ()
-        {
-            return true;
-        }
+    }
+    if (list->next == NULL)
+    {
+        return true;
     }
     return false;
 }
