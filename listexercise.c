@@ -55,6 +55,7 @@ bool unload(node *list)
     }
     if (list->next == NULL)
     {
+        free(list);
         return true;
     }
     return false;
