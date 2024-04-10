@@ -31,7 +31,7 @@ int main(void)
         {
             return 1;
         }
-        
+
         n->phrase = phrase;
         n->next = list;
         list=n;
@@ -54,7 +54,7 @@ int main(void)
 bool unload(node *list)
 {
     // TODO: Free all allocated nodes
-    for (node *ptr = list->next; ptr == NULL; ptr = list->next)
+    for (node *ptr = list->next; ptr != NULL; ptr = list->next)
     {
         free(list);
         list = ptr;
