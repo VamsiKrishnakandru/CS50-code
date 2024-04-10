@@ -83,6 +83,7 @@ person *create_family(int generations)
 void free_family(person *p)
 {
     // TODO: Handle base case
+    person *next_generation = p;
     // TODO: Free parents
     // TODO: Free child
 }
