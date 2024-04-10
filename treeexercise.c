@@ -40,20 +40,39 @@ int main(void)
 person *create_family(int generations)
 {
     // TODO: Allocate memory for new person
-    person *new = malloc(sizeof(person));
+    person *new_person = malloc(sizeof(person));
+    if (new_person == NULL)
+    {
+        printf("error creating memory");
+        return 1;
+    }
 
     // Generation with parent data
     if (generations > 1)
     {
+        //Create two new parents for current  person by recursively calling create_family
+        person *parent0 = create_family(generation - 1);
+        person *parent1 = create_family(genreation - 1);
+
         // TODO: Recursively create blood type histories for parents
+        new_person->parents[0] = parent0;
+        new_person->parents[1] = parent1;
+
         // TODO: Randomly assign child alleles based on parents
-    }
+        new_person->alleles[0] = parent0->alleles[rand() % 2];
+        new_person->alleles[1] = parent1->alleles[rand() % 2];
+     }
 
     // Generation without parent data
     else
     {
         // TODO: Set parent pointers to NULL
+        new_person->parents[0] = NULL;
+        new_person-?parents[1] = NULL;
+
         // TODO: Randomly assign alleles
+        new_person->alleles[0] = random_allele();
+        new_person->alleles[1] = random_allele();
     }
 
     // TODO: Return newly created person
