@@ -37,10 +37,18 @@ bool load(const char *dictionary)
 {
     // Open the dictionary file
     FILE *source = fopen(dictionary, "r");
+    if (source == NULL)
+    {
+        printf("failed to allocate the file pointer");
+        return false;
+    }
 
+    char *word = malloc(LENGTH * sizeof(char));
     // Read each word in the file
-
+    while(fscanf(source, "%s", word) == EOF)
+    {
         // Add each word to the hash table
+    }
 
     // Close the dictionary file
     fclose(source);
