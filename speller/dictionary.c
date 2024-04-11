@@ -58,6 +58,8 @@ bool load(const char *dictionary)
         }
         strcpy(dictionary_word->word, word);
         int hashcode = hash(word);
+        dictionary_word->next = table[hashcode];
+        table[hashcode]->next = dictionary_word;
     }
 
     // Close the dictionary file
