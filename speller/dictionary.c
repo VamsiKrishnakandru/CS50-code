@@ -39,7 +39,7 @@ bool load(const char *dictionary)
     FILE *source = fopen(dictionary, "r");
     if (source == NULL)
     {
-        printf("failed to allocate the file pointer");
+        printf("failed to allocate memory to file pointer");
         return false;
     }
 
@@ -48,6 +48,16 @@ bool load(const char *dictionary)
     while(fscanf(source, "%s", word) == EOF)
     {
         // Add each word to the hash table
+        node *dictionary_word = malloc(sizeof(node));
+        if (dictionary_word == NULL)
+        {
+            printf("failed to allocate memory to dictionary word");
+            fclose(source);
+            free(word);
+            return false;
+        }
+        strcpy(dictionary_word->word, word);
+        int hashcode = hash(word);
     }
 
     // Close the dictionary file
