@@ -130,7 +130,7 @@ unsigned int size(void)
 bool unload(void)
 {
     // Iterate over each row in hash table
-    for (int i = 0; i < n;)
+    for (int i = 0; i < N; i++)
     {
         // Iterate over each node in the linked list
         while ()
