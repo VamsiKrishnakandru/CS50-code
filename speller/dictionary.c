@@ -81,12 +81,12 @@ unsigned int hash(const char *word)
         hashcode = sum % (N / 6);
     }
     // Section 2 - 6 to 15 lenght
-    else if (wordlen >= 4 && wordlen < 8)
+    else if (wordlen >= 4 && wordlen < 10)
     {
         hashcode = (N / 6) + sum % (N / 6);
     }
     // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 8 && wordlen < 13)
+    else if (wordlen >= 10 && wordlen < 13)
     {
         hashcode = 2 * (N / 6) + sum % (N / 6);
     }
