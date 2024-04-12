@@ -1,11 +1,11 @@
 // Implements a dictionary's functionality
 
 #include <ctype.h>
-#include <stdio.h>
 #include <stdbool.h>
+#include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 #include <strings.h>
-#include <stdlib.h>
 
 #include "dictionary.h"
 
@@ -59,7 +59,7 @@ bool load(const char *dictionary)
         return false;
     }
 
-    //create a buffer to store the word read from the file
+    // create a buffer to store the word read from the file
     char *word = malloc((LENGTH + 1) * sizeof(char));
     if (word == NULL)
     {
@@ -68,8 +68,13 @@ bool load(const char *dictionary)
         return false;
     }
 
+    for (int i = 0; i < N; i++)
+    {
+        table[i]=NULL;
+    }
+
     // Read each word in the file
-    while(fscanf(source, "%s", word) != EOF)
+    while (fscanf(source, "%s", word) != EOF)
     {
         // Add each word to the hash table
         node *dictionary_word = malloc(sizeof(node));
