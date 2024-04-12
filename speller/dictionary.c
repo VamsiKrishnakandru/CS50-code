@@ -21,7 +21,7 @@ const unsigned int N = 234;
 unsigned int sizeofdictionary = 0;
 
 // Hash table
-node *table[N] = calloc(1, sizeof(node));
+node *table[N];
 
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
@@ -89,6 +89,13 @@ unsigned int hash(const char *word)
 // Loads dictionary into memory, returning true if successful, else false
 bool load(const char *dictionary)
 {
+
+    // Initialize the hash table
+    for (int i = 0; i < N; i++)
+    {
+        table[i] = malloc(sizeof(node));
+    }
+
     // Open the dictionary file
     FILE *source = fopen(dictionary, "r");
     if (source == NULL)
@@ -121,16 +128,8 @@ bool load(const char *dictionary)
         strcpy(dictionary_word->word, word);
         unsigned int hashcode = hash(word);
         sizeofdictionary++;
-        if (table[hashcode] == NULL)
-        {
-            table[hashcode] = dictionary_word;
-            dictionary_word->next = NULL;
-        }
-        else
-        {
-            dictionary_word->next = table[hashcode];
-            table[hashcode] = dictionary_word;
-        }
+        dictionary_word->next = table[hashcode];
+        table[hashcode] = dictionary_word;
     }
 
     // Close the dictionary file
