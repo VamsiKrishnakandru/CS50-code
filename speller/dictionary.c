@@ -30,6 +30,7 @@ bool check(const char *word)
 unsigned int hash(const char *word)
 {
     int wordlen = strlen(word);
+    unsigned int hasdcode = 0;
     //divide the group into three sections
     //section 1 - 0 to 5 lenght
     if (wordlen > 0 && wordlen > 5)
@@ -44,7 +45,7 @@ unsigned int hash(const char *word)
     //section 3 - 15 to 45 lenght
     else if (wordlen > 15 && wordlen < 45)
     {
-        
+
     }
     return toupper(word[0]) - 'A';
 }
