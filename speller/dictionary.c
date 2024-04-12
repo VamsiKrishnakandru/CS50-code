@@ -133,6 +133,7 @@ bool load(const char *dictionary)
 
     // Close the dictionary file
     fclose(source);
+    free(word);
     return true;
 }
 
