@@ -31,7 +31,7 @@ bool check(const char *word)
     // Accessing the linked list at that location
     node *trav = table[hashcode];
     // Traverse linked list, looking for the word strcasecmp
-    while (trav == NULL)
+    while (trav != NULL)
     {
         if (strcasecmp(trav->word, word) == 0)
         {
@@ -61,7 +61,7 @@ bool load(const char *dictionary)
 
     char *word = malloc(LENGTH * sizeof(char));
     // Read each word in the file
-    while(fscanf(source, "%s", word) == EOF)
+    while(fscanf(source, "%s", word) != EOF)
     {
         // Add each word to the hash table
         node *dictionary_word = malloc(sizeof(node));
@@ -81,6 +81,7 @@ bool load(const char *dictionary)
 
     // Close the dictionary file
     fclose(source);
+    printf("%i", sizeofdictionary);
     return true;
 }
 
