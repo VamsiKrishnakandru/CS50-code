@@ -49,7 +49,14 @@ unsigned int hash(const char *word)
     unsigned int hashcode = 0;
     int sum = 0;
     // Logic to calculate hashcode using first three letters
-    if (wordlen > 2 && wordlen < LENGTH)
+    if (wordlen > 3 && wordlen < LENGTH)
+    {
+        for (int i = 0; i < 4; i++)
+        {
+            sum += tolower(word[i]);
+        }
+    }
+    else if (wordlen == 3)
     {
         for (int i = 0; i < 3; i++)
         {
