@@ -130,6 +130,7 @@ bool load(const char *dictionary)
         else
         {
             printf("bye");
+            break;
             dictionary_word->next = table[hashcode];
             table[hashcode] = dictionary_word;
         }
