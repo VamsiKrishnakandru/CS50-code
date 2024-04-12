@@ -98,7 +98,7 @@ bool load(const char *dictionary)
     }
 
     // create a buffer to store the word read from the file
-    char *word = malloc((LENGTH + 1) * sizeof(char));
+    char *word = calloc((LENGTH + 1) * sizeof(char));
     if (word == NULL)
     {
         printf("failed to allocate memory to word");
