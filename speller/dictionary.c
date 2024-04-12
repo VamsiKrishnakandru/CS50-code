@@ -129,6 +129,14 @@ unsigned int size(void)
 // Unloads dictionary from memory, returning true if successful, else false
 bool unload(void)
 {
-    // 
+    // Iterate over each row in hash table
+    while ()
+    {
+        // Iterate over each node in the linked list
+        while ()
+        {
+            // Free the node
+        }
+    }
     return false;
 }
