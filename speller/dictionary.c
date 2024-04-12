@@ -65,7 +65,7 @@ unsigned int hash(const char *word)
     //section 3 - 15 to 45 lenght
     else if (wordlen > 15 && wordlen < 45)
     {
-
+        hashcode = sum % (LENGTH - 10);
     }
     return hashcode;
 }
