@@ -45,6 +45,7 @@ bool check(const char *word)
 // Hashes word to a number
 unsigned int hash(const char *word)
 {
+    char *lower_word = 
     int wordlen = strlen(word);
     unsigned int hashcode = 0;
     int sum = 0;
