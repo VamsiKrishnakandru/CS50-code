@@ -15,7 +15,7 @@ typedef struct node
 
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 234;
-int sizeofdictionary = 0;
+unsigned int sizeofdictionary = 0;
 
 // Hash table
 node *table[N];
@@ -97,6 +97,7 @@ bool load(const char *dictionary)
         }
         strcpy(dictionary_word->word, word);
         int hashcode = hash(word);
+        sizeofdictionary++;
         dictionary_word->next = table[hashcode];
         table[hashcode]->next = dictionary_word;
     }
@@ -110,7 +111,7 @@ bool load(const char *dictionary)
 unsigned int size(void)
 {
 
-    return 0;
+    return sizeofdictionary;
 }
 
 // Unloads dictionary from memory, returning true if successful, else false
