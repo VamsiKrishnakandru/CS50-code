@@ -89,6 +89,12 @@ unsigned int hash(const char *word)
 // Loads dictionary into memory, returning true if successful, else false
 bool load(const char *dictionary)
 {
+    // Initialize all the table pointers to NULL
+    for (int i = 0; i < N; i++)
+    {
+        table[i] = NULL;
+    }
+    
     // Open the dictionary file
     FILE *source = fopen(dictionary, "r");
     if (source == NULL)
@@ -104,12 +110,6 @@ bool load(const char *dictionary)
         printf("failed to allocate memory to word");
         fclose(source);
         return false;
-    }
-
-    // Initialize all the table pointers to NULL
-    for (int i = 0; i < N; i++)
-    {
-        table[i] = NULL;
     }
 
     // Read each word in the file
