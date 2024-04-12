@@ -29,7 +29,8 @@ bool check(const char *word)
     // Obtaining the hashcode for the word
     unsigned int hashcode = hash(word);
     // Accessing the linked list at that location
-    node *trav = table[hashcode];
+    node *trav = malloc(sizeof(node));
+    trav = table[hashcode];
     // Traverse linked list, looking for the word strcasecmp
     while (trav != NULL)
     {
@@ -39,6 +40,7 @@ bool check(const char *word)
         }
         trav = trav->next;
     }
+    free(trav);
     return false;
 }
 
