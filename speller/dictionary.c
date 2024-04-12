@@ -76,6 +76,10 @@ unsigned int hash(const char *word)
     }
     // Divide the group into three sections based on word length
     // Section 1 - 0 to 5 lenght
+    for (int i = 0; i < N; i++)
+    {
+        if (wordlen )
+    }
     if (wordlen > 0 && wordlen < 4)
     {
         hashcode = sum % (N / 10);
