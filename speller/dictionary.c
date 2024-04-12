@@ -43,7 +43,7 @@ bool check(const char *word)
 unsigned int hash(const char *word)
 {
     int wordlen = strlen(word);
-    unsigned int hasdcode = 0;
+    unsigned int hashcode = 0;
     int sum = 0;
     // Logic to calculate hashcode using first three letters
     if (wordlen > 2 || wordlen < LENGTH)
