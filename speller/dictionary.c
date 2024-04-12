@@ -17,7 +17,7 @@ typedef struct node
 } node;
 
 // TODO: Choose number of buckets in hash table
-const unsigned int N = 234;
+const unsigned int N = 416;
 unsigned int sizeofdictionary = 0;
 
 // Hash table
@@ -76,19 +76,24 @@ unsigned int hash(const char *word)
     }
     // Divide the group into three sections based on word length
     // Section 1 - 0 to 5 lenght
-    if (wordlen > 0 && wordlen < 4)
+    if (wordlen > 0 && wordlen < 6)
     {
-        hashcode = sum % (N / 3);
+        hashcode = sum % (N / 4);
     }
     // Section 2 - 6 to 15 lenght
-    else if (wordlen >= 4 && wordlen < 12)
+    else if (wordlen >= 6 && wordlen < 20)
     {
-        hashcode = (N / 3) + sum % (N / 3);
+        hashcode = (N / 4) + sum % (N / 4);
     }
     // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 12 && wordlen < 45)
+    else if (wordlen >= 20 && wordlen < 30)
     {
-        hashcode = 2 * (N / 3) + sum % (N / 3);
+        hashcode = 2 * (N / 4) + sum % (N / 4);
+    }
+    // Section 3 - 15 to 45 lenght
+    else if (wordlen >= 30 && wordlen < 45)
+    {
+        hashcode = 3 * (N / 4) + sum % (N / 4);
     }
     return hashcode;
 }
