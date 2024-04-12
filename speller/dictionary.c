@@ -84,7 +84,7 @@ bool load(const char *dictionary)
         unsigned int hashcode = hash(word);
         sizeofdictionary++;
         dictionary_word->next = table[hashcode];
-        table[hashcode]->next = dictionary_word;
+        table[hashcode] = dictionary_word;
     }
 
     // Close the dictionary file
