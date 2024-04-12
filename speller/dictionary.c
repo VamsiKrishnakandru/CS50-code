@@ -17,7 +17,7 @@ typedef struct node
 } node;
 
 // TODO: Choose number of buckets in hash table
-const unsigned int N = 1040;
+const unsigned int N = 1170;
 unsigned int sizeofdictionary = 0;
 
 // Hash table
@@ -76,57 +76,13 @@ unsigned int hash(const char *word)
     }
     // Divide the group into three sections based on word length
     // Section 1 - 0 to 5 lenght
-    for (int i = 1; i < N; i++)
+    for (int i = 1; i < LENGTH; i++)
     {
-        if (wordlen > i)
+        if (wordlen < i)
         {
-            hashcode = i * (N / 10) + sum % (N / 10);
+            hashcode = i * (N / LENGTH) + sum % (N / LENGTH);
+            break;
         }
-    }
-    if (wordlen > 0 && wordlen < 4)
-    {
-        hashcode = sum % (N / 10);
-    }
-    // Section 2 - 6 to 15 lenght
-    else if (wordlen >= 4 && wordlen < 8)
-    {
-        hashcode = (N / 10) + sum % (N / 10);
-    }
-    // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 8 && wordlen < 12)
-    {
-        hashcode = 2 * (N / 10) + sum % (N / 10);
-    }
-    // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 12 && wordlen < 15)
-    {
-        hashcode = 3 * (N / 10) + sum % (N / 10);
-    }
-    // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 15 && wordlen < 18)
-    {
-        hashcode = 4 * (N / 10) + sum % (N / 10);
-    }
-    // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 18 && wordlen < 22)
-    {
-        hashcode = 5 * (N / 10) + sum % (N / 10);
-    }
-    else if (wordlen >= 22 && wordlen < 26)
-    {
-        hashcode = 6 * (N / 10) + sum % (N / 10);
-    }
-    else if (wordlen >= 26 && wordlen < 30)
-    {
-        hashcode = 7 * (N / 10) + sum % (N / 10);
-    }
-    else if (wordlen >= 30 && wordlen < 35)
-    {
-        hashcode = 8 * (N / 10) + sum % (N / 10);
-    }
-    else if (wordlen >= 35 && wordlen < 45)
-    {
-        hashcode = 9 * (N / 10) + sum % (N / 10);
     }
     return hashcode;
 }
