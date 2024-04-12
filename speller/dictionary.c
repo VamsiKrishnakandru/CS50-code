@@ -21,7 +21,7 @@ const unsigned int N = 234;
 unsigned int sizeofdictionary = 0;
 
 // Hash table
-node *table[N] = {NULL};
+node *table[N] = calloc(height, width * sizeof(RGBTRIPLE));
 
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
