@@ -17,7 +17,7 @@ typedef struct node
 } node;
 
 // TODO: Choose number of buckets in hash table
-const unsigned int N = 26;
+const unsigned int N = 234;
 unsigned int sizeofdictionary = 0;
 
 // Hash table
@@ -45,7 +45,45 @@ bool check(const char *word)
 // Hashes word to a number
 unsigned int hash(const char *word)
 {
-    return toupper(word[0]) - 'A';
+    int wordlen = strlen(word);
+    unsigned int hashcode = 0;
+    int sum = 0;
+    // Logic to calculate hashcode using first three letters
+    if (wordlen > 2 || wordlen < LENGTH)
+    {
+        for (int i = 0; i < 3; i++)
+        {
+            sum += word[i];
+        }
+    }
+    else if (wordlen == 2)
+    {
+        for (int i = 0; i < 2; i++)
+        {
+            sum += word[i];
+        }
+    }
+    else if (wordlen == 1)
+    {
+        sum += word[0];
+    }
+    // Divide the group into three sections based on word length
+    // Section 1 - 0 to 5 lenght
+    if (wordlen > 0 && wordlen < 5)
+    {
+        hashcode = sum % (N / 3);
+    }
+    // Section 2 - 6 to 15 lenght
+    else if (wordlen >= 5 && wordlen < 15)
+    {
+        hashcode = (N / 3) + sum % (N / 3);
+    }
+    // Section 3 - 15 to 45 lenght
+    else if (wordlen >= 15 && wordlen < 45)
+    {
+        hashcode = 2 * (N / 3) + sum % (N / 3);
+    }
+    return hashcode;
 }
 
 // Loads dictionary into memory, returning true if successful, else false
@@ -71,7 +109,7 @@ bool load(const char *dictionary)
     // Initialize all the table pointers to NULL
     for (int i = 0; i < N; i++)
     {
-        table[i]=NULL;
+        table[i] = NULL;
     }
 
     // Read each word in the file
