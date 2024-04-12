@@ -54,6 +54,8 @@ unsigned int hash(const char *word)
         for (int i = 0; i < 3; i++)
         {
             sum += word[i];
+            printf(">2");
+            printf("%i", sum);
         }
     }
     else if (wordlen == 2)
@@ -61,11 +63,15 @@ unsigned int hash(const char *word)
         for (int i = 0; i < 2; i++)
         {
             sum += word[i];
+            printf("=2");
+            printf("%i", sum);
         }
     }
     else if (wordlen == 1)
     {
         sum = word[0];
+        printf("=1");
+        printf("%i", sum);
     }
     // Divide the group into three sections based on word length
     // Section 1 - 0 to 5 lenght
