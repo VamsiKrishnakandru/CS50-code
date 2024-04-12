@@ -92,7 +92,7 @@ bool load(const char *dictionary)
     // Initialize all the table pointers to NULL
     for (int i = 0; i < N; i++)
     {
-        table[i] = NULL;
+        table[i] = (node *) malloc(sizeof(node));;
     }
 
     // Open the dictionary file
