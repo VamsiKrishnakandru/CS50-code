@@ -65,7 +65,7 @@ unsigned int hash(const char *word)
     }
     else if (wordlen == 1)
     {
-        sum += word[0];
+        sum = word[0];
     }
     // Divide the group into three sections based on word length
     // Section 1 - 0 to 5 lenght
