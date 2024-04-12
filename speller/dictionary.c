@@ -89,7 +89,6 @@ bool load(const char *dictionary)
 
     // Close the dictionary file
     fclose(source);
-    printf("%i", sizeofdictionary);
     return true;
 }
 
