@@ -33,26 +33,29 @@ unsigned int hash(const char *word)
     unsigned int hasdcode = 0;
     int sum = 0;
     //logic to calculate hashcode using first three letters
-    if (wordlen > 2 || wordlen < )
+    if (wordlen > 2 || wordlen < LENGTH)
     {
         for (int i = 0; i < 3; i++)
         {
            sum += word[i];
         }
     }
-    else (wordlen == 2)
+    else if (wordlen == 2)
     {
         for (int i = 0; i < 2; i++)
         {
            sum += word[i];
         }
     }
-    else
+    else if (wordlen == 1)
+    {
+        sum += word[0];
+    }
     //divide the group into three sections based on word length
     //section 1 - 0 to 5 lenght
     if (wordlen > 0 && wordlen > 5)
     {
-
+        hashcode = sum % LENGTH;
     }
     //section 2 - 6 to 15 lenght
     else if (wordlen > 6 && wordlen < 15)
