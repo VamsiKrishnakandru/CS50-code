@@ -21,7 +21,7 @@ const unsigned int N = 234;
 unsigned int sizeofdictionary = 0;
 
 // Hash table
-node *table[N];
+node *table[N] = {NULL};
 
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
@@ -89,12 +89,6 @@ unsigned int hash(const char *word)
 // Loads dictionary into memory, returning true if successful, else false
 bool load(const char *dictionary)
 {
-    // Initialize all the table pointers to NULL
-    for (int i = 0; i < N; i++)
-    {
-        table[i] = NULL;
-    }
-
     // Open the dictionary file
     FILE *source = fopen(dictionary, "r");
     if (source == NULL)
