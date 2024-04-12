@@ -17,7 +17,7 @@ typedef struct node
 } node;
 
 // TODO: Choose number of buckets in hash table
-const unsigned int N = 234;
+const unsigned int N = 26;
 unsigned int sizeofdictionary = 0;
 
 // Hash table
@@ -68,6 +68,7 @@ bool load(const char *dictionary)
         return false;
     }
 
+    // Initialize all the table pointers to NULL
     for (int i = 0; i < N; i++)
     {
         table[i]=NULL;
