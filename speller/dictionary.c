@@ -14,7 +14,7 @@ typedef struct node
 } node;
 
 // TODO: Choose number of buckets in hash table
-const unsigned int N = 78;
+const unsigned int N = 234;
 
 // Hash table
 node *table[N];
@@ -55,17 +55,17 @@ unsigned int hash(const char *word)
     //section 1 - 0 to 5 lenght
     if (wordlen > 0 && wordlen > 5)
     {
-        hashcode = sum % (LENGTH - 10);
+        hashcode = sum % (LENGTH/78);
     }
     //section 2 - 6 to 15 lenght
     else if (wordlen > 6 && wordlen < 15)
     {
-        hashcode = sum % (LENGTH - 10);
+        hashcode = 78 + sum % (LENGTH/78);
     }
     //section 3 - 15 to 45 lenght
     else if (wordlen > 15 && wordlen < 45)
     {
-        hashcode = sum % (LENGTH - 10);
+        hashcode = sum % (LENGTH/78);
     }
     return hashcode;
 }
