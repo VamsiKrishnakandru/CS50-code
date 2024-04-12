@@ -23,7 +23,10 @@ node *table[N];
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
 {
-    // TODO
+    // Obtaining the hashcode for the word
+    unsigned int hashcode = hash(word);
+    // Accessing the linked list at that location
+    // Traverse linked list, looking for the word
     return false;
 }
 
@@ -33,7 +36,7 @@ unsigned int hash(const char *word)
     int wordlen = strlen(word);
     unsigned int hasdcode = 0;
     int sum = 0;
-    //logic to calculate hashcode using first three letters
+    // Logic to calculate hashcode using first three letters
     if (wordlen > 2 || wordlen < LENGTH)
     {
         for (int i = 0; i < 3; i++)
@@ -52,21 +55,21 @@ unsigned int hash(const char *word)
     {
         sum += word[0];
     }
-    //divide the group into three sections based on word length
-    //section 1 - 0 to 5 lenght
+    // Divide the group into three sections based on word length
+    // Section 1 - 0 to 5 lenght
     if (wordlen > 0 && wordlen < 5)
     {
-        hashcode = sum % (LENGTH/78);
+        hashcode = sum % (LENGTH / 3);
     }
-    //section 2 - 6 to 15 lenght
+    // Section 2 - 6 to 15 lenght
     else if (wordlen >= 5 && wordlen < 15)
     {
-        hashcode = 78 + sum % (LENGTH/78);
+        hashcode = 78 + sum % (LENGTH / 3);
     }
-    //section 3 - 15 to 45 lenght
+    // Section 3 - 15 to 45 lenght
     else if (wordlen >= 15 && wordlen < 45)
     {
-        hashcode = 156 + sum % (LENGTH/78);
+        hashcode = 156 + sum % (LENGTH / 3);
     }
     return hashcode;
 }
