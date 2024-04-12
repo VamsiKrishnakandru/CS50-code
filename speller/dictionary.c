@@ -59,7 +59,9 @@ bool load(const char *dictionary)
         return false;
     }
 
-    char *word = malloc(LENGTH * sizeof(char));
+    //create a buffer to store the word read from the file
+    char *word = malloc((LENGTH + 1) * sizeof(char));
+
     // Read each word in the file
     while(fscanf(source, "%s", word) != EOF)
     {
