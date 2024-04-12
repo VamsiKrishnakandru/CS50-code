@@ -31,7 +31,7 @@ unsigned int hash(const char *word)
 {
     int wordlen = strlen(word);
     unsigned int hasdcode = 0;
-    //divide the group into three sections
+    //divide the group into three sections based on word length
     //section 1 - 0 to 5 lenght
     if (wordlen > 0 && wordlen > 5)
     {
@@ -47,7 +47,7 @@ unsigned int hash(const char *word)
     {
 
     }
-    return toupper(word[0]) - 'A';
+    return hashcode;
 }
 
 // Loads dictionary into memory, returning true if successful, else false
