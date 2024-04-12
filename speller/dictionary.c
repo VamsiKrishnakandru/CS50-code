@@ -28,7 +28,9 @@ bool check(const char *word)
 // Hashes word to a number
 unsigned int hash(const char *word)
 {
-    // TODO: Improve this hash function
+    //divide the group into three sections
+    //section 1 - 0 to 5 lenght
+    //section 2 - 6 to 
     return toupper(word[0]) - 'A';
 }
 
