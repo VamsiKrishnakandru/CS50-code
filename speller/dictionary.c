@@ -123,11 +123,13 @@ bool load(const char *dictionary)
         sizeofdictionary++;
         if (table[hashcode] == NULL)
         {
+            printf("hi");
             table[hashcode] = dictionary_word;
             dictionary_word->next = NULL;
         }
         else
         {
+            printf("bye");
             dictionary_word->next = table[hashcode];
             table[hashcode] = dictionary_word;
         }
