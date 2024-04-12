@@ -122,5 +122,5 @@ bool unload(void)
             trav = tmp;
         }
     }
-    return false;
+    return true;
 }
