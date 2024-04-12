@@ -53,14 +53,9 @@ unsigned int hash(const char *word)
     {
         for (int i = 0; i < wordlen; i++)
         {
-            if (word[i] != '\0')
-            {
-                sum += tolower(word[i]);
-            }
+            sum += tolower(word[i]);
         }
     }
-    // Divide the group into three sections based on word length
-    // Section 1 - 0 to 5 lenght
     for (int i = 1; i < LENGTH; i++)
     {
         if (wordlen < i)
