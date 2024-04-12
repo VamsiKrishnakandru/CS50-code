@@ -76,32 +76,32 @@ unsigned int hash(const char *word)
     }
     // Divide the group into three sections based on word length
     // Section 1 - 0 to 5 lenght
-    if (wordlen > 0 && wordlen < 5)
+    if (wordlen > 0 && wordlen < 4)
     {
         hashcode = sum % (N / 6);
     }
     // Section 2 - 6 to 15 lenght
-    else if (wordlen >= 5 && wordlen < 9)
+    else if (wordlen >= 4 && wordlen < 9)
     {
         hashcode = (N / 6) + sum % (N / 6);
     }
     // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 9 && wordlen < 14)
+    else if (wordlen >= 9 && wordlen < 15)
     {
         hashcode = 2 * (N / 6) + sum % (N / 6);
     }
     // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 14 && wordlen < 19)
+    else if (wordlen >= 15 && wordlen < 22)
     {
         hashcode = 3 * (N / 6) + sum % (N / 6);
     }
     // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 19 && wordlen < 25)
+    else if (wordlen >= 22 && wordlen < 30)
     {
         hashcode = 4 * (N / 6) + sum % (N / 6);
     }
     // Section 3 - 15 to 45 lenght
-    else if (wordlen >= 25 && wordlen < 45)
+    else if (wordlen >= 30 && wordlen < 45)
     {
         hashcode = 5 * (N / 6) + sum % (N / 6);
     }
