@@ -45,7 +45,6 @@ bool check(const char *word)
 // Hashes word to a number
 unsigned int hash(const char *word)
 {
-    char *lower_word = 
     int wordlen = strlen(word);
     unsigned int hashcode = 0;
     int sum = 0;
@@ -54,25 +53,19 @@ unsigned int hash(const char *word)
     {
         for (int i = 0; i < 3; i++)
         {
-            sum += word[i];
-            printf(">2");
-            printf("%i", sum);
+            sum += tolower(word[i]);
         }
     }
     else if (wordlen == 2)
     {
         for (int i = 0; i < 2; i++)
         {
-            sum += word[i];
-            printf("=2");
-            printf("%i", sum);
+            sum += tolower(word[i]);
         }
     }
     else if (wordlen == 1)
     {
-        sum = word[0];
-        printf("=1");
-        printf("%i", sum);
+        sum = tolower(word[0]);
     }
     // Divide the group into three sections based on word length
     // Section 1 - 0 to 5 lenght
