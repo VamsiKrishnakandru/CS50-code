@@ -31,10 +31,14 @@ unsigned int hash(const char *word)
 {
     int wordlen = strlen(word);
     unsigned int hasdcode = 0;
+    int sum = 0;
     //logic to calculate hashcode using first three letters
     for (int i = 0; i < 3; i++)
     {
-        
+        if (word[i] != '\0' || wordlen > 3)
+        {
+            sum += word[i];
+        }
     }
     //divide the group into three sections based on word length
     //section 1 - 0 to 5 lenght
