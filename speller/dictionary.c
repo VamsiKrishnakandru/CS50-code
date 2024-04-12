@@ -91,7 +91,7 @@ bool load(const char *dictionary)
     while (fscanf(source, "%s", word) != EOF)
     {
         // Add each word to the hash table
-        node *dictionary_word = (node *)malloc(sizeof(node));
+        node *dictionary_word = (node *) malloc(sizeof(node));
         if (dictionary_word == NULL)
         {
             printf("failed to allocate memory to dictionary word");
