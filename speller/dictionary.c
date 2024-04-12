@@ -94,7 +94,7 @@ bool load(const char *dictionary)
     {
         table[i] = NULL;
     }
-    
+
     // Open the dictionary file
     FILE *source = fopen(dictionary, "r");
     if (source == NULL)
