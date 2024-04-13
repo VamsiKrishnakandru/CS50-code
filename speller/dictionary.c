@@ -33,7 +33,7 @@ bool check(const char *word)
     // Previous word is eqaul to the current word
     if (strcasecmp(previousword, word) == 0)
     {
-        if (previoustrav != NULL)
+        if (previoustrav == NULL)
         {
             return false;
         }
@@ -53,7 +53,7 @@ bool check(const char *word)
         }
         trav = trav->next;
     }
-    previousword = word;
+    strcpy(previousword, word);
     return false;
 }
 
