@@ -25,13 +25,13 @@ unsigned int sizeofdictionary = 0;
 // Hash table
 node *table[N] = {NULL};
 node *prevtrav;
-char prevword[LENGTH] = "\0";
+char prevword[LENGTH] = "Hehe";
 
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
 {
     // Checking with previous word
-    if (strcasecmp(prevword, word) && strcmp(prevword, "\0") != 0)
+    if (strcasecmp(prevword, word) && strcmp(prevword, "Hehe") != 0)
     {
         if (prevtrav == NULL)
         {
