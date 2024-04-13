@@ -51,6 +51,7 @@ bool check(const char *word)
     {
         if (strcasecmp(trav->word, word) == 0)
         {
+            strcpy(previousword, word);
             previoustrav = trav;
             return true;
         }
