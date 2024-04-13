@@ -39,7 +39,6 @@ bool check(const char *word)
         }
         else
         {
-            print
             return true;
         }
     }
