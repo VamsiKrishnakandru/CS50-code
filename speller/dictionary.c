@@ -17,7 +17,7 @@ typedef struct node
 } node;
 
 // TODO: Choose number of buckets in hash table
-const unsigned int N = 46800;
+const unsigned int N = 52650;
 unsigned int sizeofdictionary = 0;
 
 // Hash table
