@@ -30,8 +30,6 @@ node *table[N] = {NULL};
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
 {
-    // Obtaining the hashcode for the word
-    unsigned int hashcode = hash(word);
     // Previous word is eqaul to the current word
     if (strcasecmp(previousword, word) == 0)
     {
@@ -45,7 +43,7 @@ bool check(const char *word)
         }
     }
     // Accessing the linked list at that location
-    node *trav = table[hashcode];
+    node *trav = table[hash(word)];
     // Traverse linked list, looking for the word strcasecmp
     while (trav != NULL)
     {
