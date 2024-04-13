@@ -31,7 +31,17 @@ bool check(const char *word)
     // Obtaining the hashcode for the word
     unsigned int hashcode = hash(word);
     // Previous word is eqaul to the current word
-    if ()
+    if (strcasecmp(previousword, word) == 0)
+    {
+        if (previoustrav != NULL)
+        {
+            return false;
+        }
+        else
+        {
+            return true;
+        }
+    }
     // Accessing the linked list at that location
     node *trav = table[hashcode];
     // Traverse linked list, looking for the word strcasecmp
