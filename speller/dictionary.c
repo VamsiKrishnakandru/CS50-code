@@ -52,7 +52,14 @@ unsigned int hash(const char *word)
     {
         for (int i = 0; i < wordlen; i++)
         {
-            sum += ((i + 1) * tolower(word[i]));
+            if (word[i] == '\'')
+            {
+                sum += ((i + 1) * 27);
+            }
+            else
+            {
+                sum += ((i + 1) * (tolower(word[i] - 'a' + 1)));
+            }
         }
     }
     return wordlen * (N / LENGTH) + sum % (N / LENGTH);
