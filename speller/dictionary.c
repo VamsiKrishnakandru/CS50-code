@@ -46,7 +46,6 @@ bool check(const char *word)
 unsigned int hash(const char *word)
 {
     int wordlen = strlen(word);
-    unsigned int hashcode = 0;
     int sum = 0;
     // Logic to calculate hashcode using first three letters
     if (wordlen < LENGTH)
@@ -56,8 +55,7 @@ unsigned int hash(const char *word)
             sum += ((i + 1) * tolower(word[i]));
         }
     }
-    hashcode = wordlen * (N / LENGTH) + sum % (N / LENGTH);
-    return hashcode;
+    return wordlen * (N / LENGTH) + sum % (N / LENGTH);
 }
 
 // Loads dictionary into memory, returning true if successful, else false
