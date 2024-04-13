@@ -17,7 +17,7 @@ typedef struct node
 } node;
 
 // TODO: Choose number of buckets in hash table
-const unsigned int N = 459270;
+const unsigned int N = 1170;
 
 // Created global variables to track
 unsigned int sizeofdictionary = 0;
@@ -66,7 +66,7 @@ unsigned int hash(const char *word)
     int wordlen = strlen(word);
     int sum = 0;
     // Logic to calculate hashcode using first three letters
-    if (wordlen <= LENGTH)
+    if (wordlen < LENGTH)
     {
         for (int i = 0; i < wordlen; i++)
         {
