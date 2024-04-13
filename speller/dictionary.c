@@ -17,7 +17,7 @@ typedef struct node
 } node;
 
 // TODO: Choose number of buckets in hash table
-const unsigned int N = 365040;
+const unsigned int N = 410670;
 unsigned int sizeofdictionary = 0;
 
 // Hash table
@@ -55,7 +55,7 @@ unsigned int hash(const char *word)
             sum += ((i + 1) * tolower(word[i]));
         }
     }
-    return wordlen * (N / 40) + sum % (N / 40);
+    return wordlen * (N / LENGTH) + sum % (N / LENGTH);
 }
 
 // Loads dictionary into memory, returning true if successful, else false
