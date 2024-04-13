@@ -143,15 +143,13 @@ bool unload(void)
     // Iterate over each row in hash table
     for (int i = 0; i < N; i++)
     {
-        // create a pointer to individual table rows
-        node *trav = table[i];
         // Iterate over each node in the linked list
-        while (trav != NULL)
+        while (table[i] != NULL)
         {
-            node *tmp = trav->next;
+            node *tmp = table[i]->next;
             // Free the node
-            free(trav);
-            trav = tmp;
+            free(table[i]);
+            table[i] = tmp;
         }
     }
     return true;
