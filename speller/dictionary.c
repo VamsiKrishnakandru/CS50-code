@@ -24,10 +24,24 @@ unsigned int sizeofdictionary = 0;
 
 // Hash table
 node *table[N] = {NULL};
+node *prevtrav;
+char *prevword;
 
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
 {
+    // Checking with previous word
+    if (strcasecmp(prevword, word))
+    {
+        if (prevtrav == NULL)
+        {
+            return false;
+        }
+        else
+        {
+            return true;
+        }
+    }
     // Accessing the linked list at that location
     node *trav = table[hash(word)];
     // Traverse linked list, looking for the word strcasecmp
@@ -35,10 +49,14 @@ bool check(const char *word)
     {
         if (strcasecmp(trav->word, word) == 0)
         {
+            strcpy(prevword, word);
+            prevtrav = trav;
             return true;
         }
         trav = trav->next;
     }
+    strcpy(prevword, word);
+    prevtrav = NULL;
     return false;
 }
 
@@ -50,7 +68,14 @@ unsigned int hash(const char *word)
     // Logic to calculate hashcode using first three letters
     for (int i = 0; i < wordlen; i++)
     {
-        sum += ((i + 1) * (tolower(word[i]) - 'a' + 1));
+        if (word[i] == '\'')
+        {
+            sum += ((i + 1) * (27));
+        }
+        else
+        {
+            sum += ((i + 1) * (tolower(word[i]) - 'a' + 1));
+        }
     }
     return (wordlen - 1) * (N / LENGTH) + sum % (N / LENGTH);
 }
