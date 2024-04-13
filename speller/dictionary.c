@@ -30,6 +30,7 @@ char *prevword;
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
 {
+    prevword = malloc((LENGTH + 1) * sizeof(char));
     // Checking with previous word
     if (strcasecmp(prevword, word) && strcmp(prevword, "\0") != 0)
     {
