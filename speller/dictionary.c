@@ -31,7 +31,7 @@ char *prevword = "\0";
 bool check(const char *word)
 {
     // Checking with previous word
-    if (strcasecmp(prevword, word))
+    if (strcasecmp(prevword, word) && strcmp(prevword, "\0") != 0)
     {
         if (prevtrav == NULL)
         {
