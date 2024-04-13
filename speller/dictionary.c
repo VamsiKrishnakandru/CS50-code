@@ -39,6 +39,7 @@ bool check(const char *word)
         }
         else
         {
+            print
             return true;
         }
     }
@@ -56,7 +57,7 @@ bool check(const char *word)
         trav = trav->next;
     }
     strcpy(prevword, word);
-    prevtrav = NULL;
+    prevtrav = trav;
     return false;
 }
 
