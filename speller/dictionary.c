@@ -25,7 +25,7 @@ unsigned int sizeofdictionary = 0;
 // Hash table
 node *table[N] = {NULL};
 node *prevtrav;
-char *prevword = malloc((LENGTH + 1) * sizeof(char));
+char prevword[LENGTH];
 
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
