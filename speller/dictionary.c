@@ -35,12 +35,10 @@ bool check(const char *word)
     {
         if (prevtrav == NULL)
         {
-            strcpy(prevword, word);
             return false;
         }
         else
         {
-            strcpy(prevword, word);
             return true;
         }
     }
