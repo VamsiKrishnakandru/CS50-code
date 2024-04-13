@@ -58,7 +58,7 @@ unsigned int hash(const char *word)
             }
             else
             {
-                sum += ((i + 1) * (tolower(word[i] - 'a' + 1)));
+                sum += ((i + 1) * (tolower(word[i]) - 'a' + 1));
             }
         }
     }
