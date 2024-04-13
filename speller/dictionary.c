@@ -30,7 +30,7 @@ node *table[N] = {NULL};
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
 {
-    // Previous word is eqaul to the current word
+    // Previous word is equal to the current word
     if (strcasecmp(previousword, word) == 0)
     {
         if (previoustrav == NULL)
