@@ -1,13 +1,12 @@
 
 MISSPELLED WORDS
 
-
 WORDS MISSPELLED:     0
 WORDS IN DICTIONARY:  143091
 WORDS IN TEXT:        567967
-TIME IN load:         0.02
-TIME IN check:        0.54
+TIME IN load:         0.03
+TIME IN check:        0.59
 TIME IN size:         0.00
 TIME IN unload:       0.02
-TIME IN TOTAL:        0.58
+TIME IN TOTAL:        0.63
 
