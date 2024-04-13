@@ -60,7 +60,7 @@ unsigned int hash(const char *word)
     {
         if (wordlen < i)
         {
-            hashcode = i * (N / LENGTH) + sum % (N / LENGTH);
+            hashcode = i * (N / LENGTH) + sum % (N / (3 * LENGTH));
             break;
         }
     }
