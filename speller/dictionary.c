@@ -139,7 +139,6 @@ unsigned int size(void)
 // Unloads dictionary from memory, returning true if successful, else false
 bool unload(void)
 {
-    free(previoustrav);
     // Iterate over each row in hash table
     for (int i = 0; i < N; i++)
     {
