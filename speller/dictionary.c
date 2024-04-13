@@ -19,6 +19,8 @@ typedef struct node
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 459270;
 unsigned int sizeofdictionary = 0;
+char *previousword;
+node *previoustrav;
 
 // Hash table
 node *table[N] = {NULL};
@@ -28,6 +30,8 @@ bool check(const char *word)
 {
     // Obtaining the hashcode for the word
     unsigned int hashcode = hash(word);
+    // Previous word is eqaul to the current word
+    if ()
     // Accessing the linked list at that location
     node *trav = table[hashcode];
     // Traverse linked list, looking for the word strcasecmp
@@ -39,6 +43,7 @@ bool check(const char *word)
         }
         trav = trav->next;
     }
+    previousword = word;
     return false;
 }
 
