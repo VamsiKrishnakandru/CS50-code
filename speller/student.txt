@@ -13014,8 +13014,8 @@ WORDS MISSPELLED:     13008
 WORDS IN DICTIONARY:  143091
 WORDS IN TEXT:        567967
 TIME IN load:         0.02
-TIME IN check:        0.85
+TIME IN check:        0.81
 TIME IN size:         0.00
 TIME IN unload:       0.01
-TIME IN TOTAL:        0.89
+TIME IN TOTAL:        0.85
 
