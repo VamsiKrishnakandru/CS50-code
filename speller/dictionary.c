@@ -58,7 +58,7 @@ unsigned int hash(const char *word)
     }
     for (int i = 1; i < LENGTH; i++)
     {
-        if (wordlen < i)
+        if (wordlen == i)
         {
             hashcode = i * (N / LENGTH) + sum % (N / LENGTH);
             break;
