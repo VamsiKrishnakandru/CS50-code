@@ -52,7 +52,7 @@ unsigned int hash(const char *word)
     {
         sum += ((i + 1) * (tolower(word[i]) - 'a' + 1));
     }
-    return wordlen * (N / LENGTH) + sum % (N / LENGTH);
+    return (wordlen - 1) * (N / LENGTH) + sum % (N / LENGTH);
 }
 
 // Loads dictionary into memory, returning true if successful, else false
