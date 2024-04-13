@@ -21,8 +21,6 @@ const unsigned int N = 1170;
 
 // Created global variables to track
 unsigned int sizeofdictionary = 0;
-char *previousword;
-node *previoustrav;
 
 // Hash table
 node *table[N] = {NULL};
@@ -30,18 +28,6 @@ node *table[N] = {NULL};
 // Returns true if word is in dictionary, else false
 bool check(const char *word)
 {
-    // Previous word is equal to the current word
-    if (strcasecmp(previousword, word) == 0)
-    {
-        if (previoustrav == NULL)
-        {
-            return false;
-        }
-        else
-        {
-            return true;
-        }
-    }
     // Accessing the linked list at that location
     node *trav = table[hash(word)];
     // Traverse linked list, looking for the word strcasecmp
@@ -49,14 +35,10 @@ bool check(const char *word)
     {
         if (strcasecmp(trav->word, word) == 0)
         {
-            strcpy(previousword, word);
-            previoustrav = trav;
             return true;
         }
         trav = trav->next;
     }
-    strcpy(previousword, word);
-    previoustrav = trav;
     return false;
 }
 
