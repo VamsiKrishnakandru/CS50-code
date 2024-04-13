@@ -66,12 +66,9 @@ unsigned int hash(const char *word)
     int wordlen = strlen(word);
     int sum = 0;
     // Logic to calculate hashcode using first three letters
-    if (wordlen < LENGTH)
+    for (int i = 0; i < wordlen; i++)
     {
-        for (int i = 0; i < wordlen; i++)
-        {
-            sum += ((i + 1) * (tolower(word[i]) - 'a' + 1));
-        }
+        sum += ((i + 1) * (tolower(word[i]) - 'a' + 1));
     }
     return wordlen * (N / LENGTH) + sum % (N / LENGTH);
 }
