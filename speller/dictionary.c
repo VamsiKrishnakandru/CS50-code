@@ -39,6 +39,7 @@ bool check(const char *word)
         }
         else
         {
+            printf("%s", prevword);
             return true;
         }
     }
