@@ -18,6 +18,8 @@ typedef struct node
 
 // TODO: Choose number of buckets in hash table
 const unsigned int N = 459270;
+
+// Created global variables to track
 unsigned int sizeofdictionary = 0;
 char *previousword;
 node *previoustrav;
@@ -54,6 +56,7 @@ bool check(const char *word)
         trav = trav->next;
     }
     strcpy(previousword, word);
+    previoustrav = trav;
     return false;
 }
 
