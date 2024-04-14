@@ -8,3 +8,5 @@ for i in range(3):
     books.append(book)
 
 # Print list of books
+for book in books:
+    print(book)
