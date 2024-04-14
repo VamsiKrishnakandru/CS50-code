@@ -5,4 +5,11 @@ def check(word):
 
 def load(dictionary):
     with open(dictionary) as file:
-        words.update(file)
+        words.update(file.read().splitlines())
+    return True
+
+def size():
+    retrun len(words)
+
+def unload():
+    return True
