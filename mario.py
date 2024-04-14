@@ -6,4 +6,7 @@ while True:
         break
 
 for i in range(n):
-    print("#")
+    print("?", end="")
+print()
+
+print("?"*n)
