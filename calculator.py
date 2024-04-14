@@ -1,9 +1,9 @@
 def get_int(prompt):
-    while
-    try:
-        return int(input(prompt))
-    except ValueError:
-        print("Not a integer")
+    while True:
+        try:
+            return int(input(prompt))
+        except ValueError:
+            print("Not a integer")
 
 
 def main():
