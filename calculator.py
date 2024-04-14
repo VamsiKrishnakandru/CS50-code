@@ -1,4 +1,16 @@
-a = int(input("a: "))
-b = int(input("b: "))
-c = a / b
-print(f"{z:.50f}")
+def get_int(prompt):
+    while
+    try:
+        return int(input(prompt))
+    except ValueError:
+        print("Not a integer")
+
+
+def main():
+    x = get_int("x: ")
+    y = get_int("y: ")
+
+    print(x + y)
+
+
+main()
