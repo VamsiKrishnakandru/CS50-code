@@ -57,3 +57,6 @@ SELECT name
         AND duration < 60);
 
 -- 2 names are matching in all three scenarios -> Bruce, Diana
+
+-- In the third transcript using the aeroplane tickets
+
