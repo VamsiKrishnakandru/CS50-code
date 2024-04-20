@@ -58,5 +58,14 @@ SELECT name
 
 -- 2 names are matching in all three scenarios -> Bruce, Diana.
 
--- In the third transcript using the aeroplane tickets getting the passports.
+-- In the third transcript using the aeroplane tickets getting the flight id.
+SELECT id, hour, minute
+    FROM flights
+    WHERE origin_airport_id IN (
+        SELECT airports.id
+        FROM airports
+        WHERE city = 'Fiftyville')
+        ORDER BY hour ASC, minute ASC
+ LIMIT 1;
 
+-- 
