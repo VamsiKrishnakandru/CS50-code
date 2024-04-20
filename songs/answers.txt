@@ -1,3 +1,4 @@
 The averag energy is 0.65906, average valence is 0.484443 and averge danceability is 0.71646. Using above values I would say the user listens to more sad songs which have moderate energy and danceability.
 
-Basing audio aura on average values is not that helpful because the effect of outliers is more. Better way to calculate would be to use variance, which gives how evenly the values are spread around the average.
+Basing audio aura on average values is not that helpful because the effect of outliers is more. Better way to calculate would be to add variance, which gives how evenly the values are spread around the average.
+If variance is low than we can settle with average value and if it is high we cannot clearly determine the values.
