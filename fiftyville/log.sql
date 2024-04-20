@@ -70,8 +70,12 @@ SELECT id, hour, minute
 
 -- Using above query found the id of the earliest flight
 -- Using the flight ID finding the list passengers who are on the flight
-SELECT *
-FROM flights JOIN airports ON origin_airport_id = airports.id WHERE city = 'Fiftyville' AND day = 29  ORDER BY hour ASC, minute ASC;
+SELECT flights.id
+    FROM flights
+    JOIN airports ON origin_airport_id = airports.id
+    WHERE city = 'Fiftyville'
+    AND day = 29
+    ORDER BY hour ASC, minute ASC LIMIT 1;
 
---
+-- 
 
