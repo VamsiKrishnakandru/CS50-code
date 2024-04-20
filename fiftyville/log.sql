@@ -27,4 +27,4 @@ SELECT *
     AND hour = 10
     AND minute BETWEEN 15 AND 25;
 
--- Using the 2nd transcript 
+-- Using the 2nd transcript get the list of all account numbers which fit the time line and location. 
