@@ -18,4 +18,13 @@ SELECT *
     WHERE transcript LIKE '%bakery%'
     AND day = 28;
 
--- Using the third transcript to identify the exact time at which
+-- Using the 1st transcript getting the list of cars that left the parking lot within the mentioned time frame.
+SELECT *
+    FROM bakery_security_logs
+    WHERE year = 2023
+    AND month = 7
+    AND day = 28
+    AND hour = 10
+    AND minute BETWEEN 15 AND 25;
+
+-- Using the 2nd transcript 
