@@ -69,4 +69,13 @@ SELECT id, hour, minute
  LIMIT 1;
 
 -- Using above query found the id of the earliest flight
+-- Using the flight ID finding the list passengers who are on the flight
+SELECT name
+    FROM people
+    WHERE passport_number IN (
+        SELECT passport_number
+        FROM passengers
+        WHERE flight_id = 30);
+
+-- 
 
