@@ -45,4 +45,4 @@ SELECT name
 
 -- Burce, Diana, Iman, Luca are the four common names identified from above two searches.
 
--- Using the 3rd transcript 
+-- Using the 3rd transcript
