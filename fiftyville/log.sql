@@ -68,4 +68,5 @@ SELECT id, hour, minute
         ORDER BY hour ASC, minute ASC
  LIMIT 1;
 
--- Using above query found the id of the flight 
+-- Using above query found the id of the earliest flight
+
