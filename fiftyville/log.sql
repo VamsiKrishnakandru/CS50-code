@@ -87,6 +87,16 @@ SELECT city
 
 -- Answer 2 is New York City
 -- Using the culprit 1 and call logs, I will find culprit 2.
+SELECT name
+    FROM people
+    JOIN phone_calls ON receiver = people.phone_number
+    WHERE caller IN (
+        SELECT phone_number
+        FROM people
+        WHERE name = 'Bruce')
+    AND day = 28
+    AND duration < 60;
 
+-- Answer 3 is Robin
 
 
