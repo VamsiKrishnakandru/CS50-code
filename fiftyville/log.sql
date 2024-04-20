@@ -42,3 +42,7 @@ SELECT name
         AND day = 28
         AND atm_location = 'Leggett Street'
         AND transaction_type = 'withdraw');
+
+-- Burce, Diana, Iman, Luca are the four common names identified from above two searches.
+
+-- Using the 3rd transcript 
