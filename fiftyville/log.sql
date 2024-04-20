@@ -45,4 +45,15 @@ SELECT name
 
 -- Burce, Diana, Iman, Luca are the four common names identified from above two searches.
 
--- Using the 3rd transcript
+-- Using the 3rd transcript identifying the person who called during that time frame and talked less than 1 minute
+SELECT name
+    FROM people
+    WHERE phone_number IN (
+        SELECT CALLER
+        FROM phone_calls
+        WHERE year = 2023
+        AND month = 7
+        AND day = 28
+        AND duration < 60);
+
+-- 2 names are matching in all three scenarios -> B
