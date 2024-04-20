@@ -30,11 +30,15 @@ SELECT id, name
         AND hour = 10
         AND minute BETWEEN 15 AND 25);
 
--- Using the 2nd transcript get the list of all account numbers which fit the time line and location.
-SELECT account_number
-    FROM atm_transactions
-    WHERE year = 2023
-    AND month = 7
-    AND day = 28
-    AND atm_location = 'Leggett Street'
-    AND transaction_type = 'withdraw';
+-- Using the 2nd transcript get the list of all names who have used the atm to withdraw cash and fit the time line and location.
+SELECT name
+    FROM people
+    JOIN bank_accounts ON person_id = people.id
+    WHERE bank_accounts.account_number IN (
+        SELECT account_number
+        FROM atm_transactions
+        WHERE year = 2023
+        AND month = 7
+        AND day = 28
+        AND atm_location = 'Leggett Street'
+        AND transaction_type = 'withdraw');
