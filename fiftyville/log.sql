@@ -56,7 +56,7 @@ SELECT name
         AND day = 28
         AND duration < 60);
 
--- 2 names are matching in all three scenarios -> Bruce, Diana
+-- 2 names are matching in all three scenarios -> Bruce, Diana.
 
--- In the third transcript using the aeroplane tickets
+-- In the third transcript using the aeroplane tickets getting the passports.
 
