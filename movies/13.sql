@@ -1,3 +1,4 @@
+-- Gives the list of people who starred in a movie in which Kevin Bacon also starred.
 SELECT name
     FROM movies
     JOIN stars ON movies.id = stars.movie_id
@@ -9,4 +10,5 @@ SELECT name
             SELECT people.id
             FROM people
             WHERE name = 'Kevin Bacon'
-            AND birth = 1958));
+            AND birth = 1958))
+    AND people.name != 'Kevin Bacon';
