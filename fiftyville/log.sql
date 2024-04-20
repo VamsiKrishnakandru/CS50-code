@@ -76,12 +76,17 @@ SELECT name
         WHERE flight_id = 36);
 
 -- The only person who is satisfying all the transcripts and is a passenger on the flight is Bruce.
--- Answer is Bruce
+-- Answer 1 is Bruce
 -- Using the flight id I can find the desination city
-SELECT *
-    FROM flights
-    JOIN airports ON origin_airport_id = airports.id
-    WHERE city = 'Fiftyville'
-    AND day = 29
-    ORDER BY hour ASC, minute ASC LIMIT 1;
+SELECT city
+    FROM airports
+    WHERE airports.id IN (
+        SELECT destination_airport_id
+        FROM flights
+        WHERE flights.id = 36);
+
+-- Answer 2 is New York City
+-- Using the culprit 1 and call logs, I will find culprit 2.
+
+
 
