@@ -23,4 +23,4 @@ SELECT *
     AND month = 7
     AND day = 28;
 
--- 
+-- Using the third transcript to identify the exact time at which 
