@@ -19,7 +19,7 @@ SELECT *
     AND day = 28;
 
 -- Using the 1st transcript getting the list of cars that left the parking lot within the mentioned time frame.
-SELECT *
+SELECT license_plate
     FROM bakery_security_logs
     WHERE year = 2023
     AND month = 7
@@ -27,4 +27,11 @@ SELECT *
     AND hour = 10
     AND minute BETWEEN 15 AND 25;
 
--- Using the 2nd transcript get the list of all account numbers which fit the time line and location. 
+-- Using the 2nd transcript get the list of all account numbers which fit the time line and location.
+SELECT account_number
+    FROM atm_transactions
+    WHERE year = 2023
+    AND month = 7
+    AND day = 28
+    AND atm_location = 'Leggett Street'
+    AND transaction_type = 'withdraw';
