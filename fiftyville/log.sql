@@ -77,7 +77,7 @@ SELECT name
 
 -- The only person who is satisfying all the transcripts and is a passenger on the flight is Bruce.
 -- Answer is Bruce
--- Using the flight id I can find the desination airport
+-- Using the flight id I can find the desination city
 SELECT *
     FROM flights
     JOIN airports ON origin_airport_id = airports.id
