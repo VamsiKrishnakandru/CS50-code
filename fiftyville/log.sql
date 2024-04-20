@@ -13,4 +13,4 @@ SELECT *
  FROM crime_scene_reports
  WHERE description LIKE '%CS50 duck%';
 
--- 
+-- Going through the 
