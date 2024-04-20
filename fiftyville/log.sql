@@ -59,17 +59,6 @@ SELECT name
 -- 2 names are matching in all three scenarios -> Bruce, Diana.
 
 -- In the third transcript using the aeroplane tickets getting the flight id.
-SELECT id, hour, minute
-    FROM flights
-    WHERE origin_airport_id IN (
-        SELECT airports.id
-        FROM airports
-        WHERE city = 'Fiftyville')
-        ORDER BY hour ASC, minute ASC
- LIMIT 1;
-
--- Using above query found the id of the earliest flight
--- Using the flight ID finding the list passengers who are on the flight
 SELECT flights.id
     FROM flights
     JOIN airports ON origin_airport_id = airports.id
@@ -77,5 +66,22 @@ SELECT flights.id
     AND day = 29
     ORDER BY hour ASC, minute ASC LIMIT 1;
 
--- 
+-- Using above query found the id of the earliest flight -> 36
+-- Using the flight ID finding the list passengers who are on the flight
+SELECT name
+    FROM people
+    WHERE passport_number IN (
+        SELECT passport_number
+        FROM passengers
+        WHERE flight_id = 36);
+
+-- The only person who is satisfying all the transcripts and is a passenger on the flight is Bruce.
+-- Answer is Bruce
+-- Using the flight id I can find the desination airport
+SELECT *
+    FROM flights
+    JOIN airports ON origin_airport_id = airports.id
+    WHERE city = 'Fiftyville'
+    AND day = 29
+    ORDER BY hour ASC, minute ASC LIMIT 1;
 
