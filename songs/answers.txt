@@ -1,0 +1,3 @@
+The averag energy is 0.65906, average valence is 0.484443 and averge danceability is 0.71646. Using above values I would say the user listens to more sad songs which have moderate energy and danceability.
+
+
