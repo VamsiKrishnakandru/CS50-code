@@ -9,4 +9,8 @@ SELECT *
     AND street = 'Humphrey Street';
 
 -- Getting the id of the specific crime related to stolen CS50 duck.
+ SELECT id
+ FROM crime_scene_reports
+ WHERE description LIKE '%CS50 duck%';
 
+-- 
