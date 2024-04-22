@@ -9,13 +9,14 @@
             // Code to check answers to questions
             document.addEventListener('DOMContentLoaded', function() {
                 let message = document.querySelector('#message');
-                let 
-                document.querySelector('#correct').addEventListener('click', function() {
+                let correctButton = document.querySelector('#correct');
+                let incorrectButton = document.querySelector('#incorrect');
+                correctButton.addEventListener('click', function() {
                     correctButton.style.backgroundColor = 'green';
                     message.innerHTML = 'Correct!';
                 });
-                document.querySelector('#incorrect').addEventListener('click', function() {
-                    correctButton.style.backgroundColor = 'red';
+                incorrectButton.addEventListener('click', function() {
+                    incorrectButton.style.backgroundColor = 'red';
                     message.innerHTML = 'Incorrect!';
                 });
             });
