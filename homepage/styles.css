@@ -52,30 +52,30 @@ body {
 }
 
 /* Navigation Bar */
-.navBar {
+/* .navBar {
     display: flex;
     position: relative;
     flex-direction: row;
     align-items: center;
     background-color: #000;
     color: #FFF
-}
+} */
 
 /* Navigation Text on NavBar */
-.brand-title {
+/* .brand-title {
     margin: 0 5px;
     padding-right: 35px;
     color: #FFF;
     font-size: 2.5rem;
     font-weight: 100;
     text-decoration: none;
-}
+} */
 
 .brand-title:hover {
     color: #FFF;
 }
 
-.navBar-links ul {
+/* .navBar-links ul {
     margin: 0;
     padding: 0;
     display: flex;
@@ -93,7 +93,7 @@ body {
     font-weight: 100;
     text-decoration: none;
     transition: 0.6s ease-in-out;
-}
+} */
 
 .navBar-links li a:hover {
     transform: translateY(5%);
