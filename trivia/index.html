@@ -9,17 +9,19 @@
             // Code to check answers to questions
             document.addEventListener('DOMContentLoaded', function() {
                 let message = document.querySelector('#message');
-                let correctButton = document.querySelector('#correct');
-                let incorrectButton = document.querySelectorAll('#incorrect');
-                correctButton.addEventListener('click', function() {
-                    correctButton.style.backgroundColor = 'green';
-                    message.innerHTML = 'Correct!';
-                });
-                for (button of incorrectButton) {
-                    button.addEventListener('click', function() {
-                        button.style.backgroundColor = 'red';
-                    message.innerHTML = 'Incorrect!';
-                });
+                let buttons = document.querySelectorAll('button');
+                for (button of buttons) {
+                    if (button.innerHTML == 'W3C') {
+                        button.addEventListener('click', function() {
+                            button.style.backgroundColor = 'green';
+                            message.innerHTML = 'Correct!';
+                        });
+                    } else {
+                        button.addEventListener('click', function() {
+                            button.style.backgroundColor = 'red';
+                            message.innerHTML = 'Incorrect';
+                        });
+                    }
                 }
             });
         </script>
