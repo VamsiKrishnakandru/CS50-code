@@ -9,7 +9,8 @@
         <script>
             // Code to check answers to questions
             document.addEventListener('DOMContentLoaded', function() {
-                let message = document.querySelector('#message');
+                let message1 = document.querySelector('#message1');
+                let message2 = document.querySelector('#message2');
                 let buttons = document.querySelectorAll('button');
                 let checkbutton = document.querySelector('#checkAnswer');
                 for (button of buttons) {
@@ -19,7 +20,7 @@
                                 button.style.backgroundColor = '#d9edff';
                             });
                             e.target.style.backgroundColor = 'green';
-                            message.innerHTML = 'Correct!';
+                            message1.innerHTML = 'Correct!';
                         });
                     } else {
                         button.addEventListener('click', function(e) {
@@ -27,7 +28,7 @@
                                 button.style.backgroundColor = '#d9edff';
                             });
                             e.target.style.backgroundColor = 'red';
-                            message.innerHTML = 'Incorrect';
+                            message1.innerHTML = 'Incorrect';
                         });
                     }
                 }
@@ -47,8 +48,7 @@
             <div class="section">
                 <h2>Part 1: Multiple Choice </h2>
                 <hr>
-                <h3>World Wide Web is being standard by <div id="message"></div>
-                </h3>
+                <h3>World Wide Web is being standard by <div id="message1"></div></h3>
                 <button id="incorrect">Worldwide corporation</button>
                 <button id="correct">W3C</button>
                 <button id="incorrect">World Wide Consortium</button>
@@ -58,7 +58,7 @@
             <div class="section">
                 <h2>Part 2: Free Response</h2>
                 <hr>
-                <h3>Which country has the largest population?</h3>
+                <h3>Which country has the largest population?<div id="message2"></div></h3>
                 <form>
                     <input type="text" name="answer"/>
                     <button id="checkAnswer">Check Answer</button>
