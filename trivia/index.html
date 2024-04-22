@@ -11,6 +11,7 @@
             document.addEventListener('DOMContentLoaded', function() {
                 let message = document.querySelector('#message');
                 let buttons = document.querySelectorAll('button');
+                let checkbutton = document.querySelector('#checkAnswer');
                 for (button of buttons) {
                     if (button.innerHTML == 'W3C') {
                         button.addEventListener('click', function(e) {
@@ -30,6 +31,9 @@
                         });
                     }
                 }
+                checkbutton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                });
             });
         </script>
     </head>
@@ -54,7 +58,11 @@
             <div class="section">
                 <h2>Part 2: Free Response</h2>
                 <hr>
-                <h3></h3>
+                <h3>Which country has the largest population?</h3>
+                <form>
+                    <input type="text" name="answer"/>
+                    <button id="checkAnswer">Check Answer</button>
+                </form>
             </div>
         </div>
     </body>
