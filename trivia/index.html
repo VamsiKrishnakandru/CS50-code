@@ -8,11 +8,15 @@
         <script>
             // Code to check answers to questions
             document.addEventListener('DOMContentLoaded', function() {
-                let correctButton = document.querySelector('#correct');
                 let message = document.querySelector('#message');
-                correctButton.addEventListener('click', function() {
+                let 
+                document.querySelector('#correct').addEventListener('click', function() {
                     correctButton.style.backgroundColor = 'green';
                     message.innerHTML = 'Correct!';
+                });
+                document.querySelector('#incorrect').addEventListener('click', function() {
+                    correctButton.style.backgroundColor = 'red';
+                    message.innerHTML = 'Incorrect!';
                 });
             });
         </script>
@@ -27,10 +31,10 @@
                 <h2>Part 1: Multiple Choice </h2>
                 <hr>
                 <h3>World Wide Web is being standard by <div id="message"></div></h3>
-                <button>Worldwide corporation</button>
+                <button id="incorrect">Worldwide corporation</button>
                 <button id="correct">W3C</button>
-                <button>World Wide Consortium</button>
-                <button>World Wide Web Standard</button>
+                <button id="incorrect">World Wide Consortium</button>
+                <button id="incorrect">World Wide Web Standard</button>
             </div>
 
             <div class="section">
