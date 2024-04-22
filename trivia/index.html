@@ -7,9 +7,8 @@
         <title>Trivia!</title>
         <script>
             // Code to check answers to questions
-            let button = document.querySelector('button');
-            button.addEventListener('click', function() {
-                button.style.backgroundColor = 'red';
+            document.querySelector('button').addEventListener('click', function(event) {
+                document.querySelector('button').style.backgroumdColor = 'red';
             });
         </script>
     </head>
@@ -25,7 +24,7 @@
                 <h3>World Wide Web is being standard by </h3>
                 <div></div>
                 <button>Worldwide corporation</button>
-                <button>W3C</button>
+                <button id="correct">W3C</button>
                 <button>World Wide Consortium</button>
                 <button>World Wide Web Standard</button>
             </div>
