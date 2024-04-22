@@ -71,8 +71,8 @@ body {
     text-decoration: none;
 } */
 
-.brand-title:hover {
-    color: #FFF;
+.navbar-brand:hover {
+    color: 'red';
 }
 
 /* .navBar-links ul {
@@ -165,11 +165,11 @@ body {
 }
 
 /* Media Query for Search Bar */
-@media (max-width:1175px){
+/* @media (max-width:1175px){
     .search-container {
         display: none;
     }
-}
+} */
 
 
 /* Scroll Animation Effects */
