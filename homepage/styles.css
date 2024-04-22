@@ -95,12 +95,12 @@ body {
     transition: 0.6s ease-in-out;
 } */
 
-.navBar-links li a:hover {
+/* .navBar-links li a:hover {
     transform: translateY(5%);
     color: #111;
     background-color: #CCC;
     border-top: 1pt solid grey;
-}
+} */
 
 
 /* Creating Hamburger Menu */
