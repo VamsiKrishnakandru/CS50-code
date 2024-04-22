@@ -10,15 +10,17 @@
             document.addEventListener('DOMContentLoaded', function() {
                 let message = document.querySelector('#message');
                 let correctButton = document.querySelector('#correct');
-                let incorrectButton = document.querySelector('#incorrect');
+                let incorrectButton = document.querySelectorAll('#incorrect');
                 correctButton.addEventListener('click', function() {
                     correctButton.style.backgroundColor = 'green';
                     message.innerHTML = 'Correct!';
                 });
-                incorrectButton.addEventListener('click', function() {
-                    incorrectButton.style.backgroundColor = 'red';
+                for (button of incorrectButton) {
+                    button.addEventListener('click', function() {
+                        button.style.backgroundColor = 'red';
                     message.innerHTML = 'Incorrect!';
                 });
+                }
             });
         </script>
     </head>
