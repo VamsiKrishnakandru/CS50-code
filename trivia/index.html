@@ -12,8 +12,7 @@
                 let message1 = document.querySelector('#message1');
                 let message2 = document.querySelector('#message2');
                 let buttons = document.querySelectorAll('button');
-                let checkbutton = document.querySelector('#checkAnswer');
-                let textfield = doucument.querySelector('#textfield');
+                let check = document.querySelector('#checkAnswer');
                 for (button of buttons) {
                     if (button.innerHTML == 'W3C') {
                         button.addEventListener('click', function(e) {
@@ -22,6 +21,17 @@
                             });
                             e.target.style.backgroundColor = 'green';
                             message1.innerHTML = 'Correct!';
+                        });
+                    } else if (button.innerHTML == 'Check Answer') {
+                        check.addEventListener('click', function(e) {
+                            if (textfield.value.tolower == 'india') {
+                                textfield.style.backgroundColor = 'green';
+                                message2.innerHTML = 'Correct!';
+                            } else {
+                                textfield.style.backgroundColor = 'red';
+                                message2.innerHTML = 'Incorrect';
+                            }
+                            e.preventDefault();
                         });
                     } else {
                         button.addEventListener('click', function(e) {
