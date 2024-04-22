@@ -25,6 +25,13 @@
                         });
                     } else if (button.innerHTML == 'Check Answer') {
                         checkbutton.addEventListener('click', function(e) {
+                            if (textfield.value.tolower() == 'india') {
+                                textfield.style.backgroundColor = 'green';
+                                message2.innerHTML = 'Correct!';
+                            } else {
+                                textfield.style.backgroundColor = 'red';
+                                message2.innerHTML = 'Incorrect';
+                            }
                             e.preventDefault();
                         });
                     } else {
