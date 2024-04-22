@@ -13,12 +13,12 @@
                 for (button of buttons) {
                     if (button.innerHTML == 'W3C') {
                         button.addEventListener('click', function() {
-                            document.querySelector('#correct').style.backgroundColor = 'green';
+                            button.style.backgroundColor = 'green';
                             message.innerHTML = 'Correct!';
                         });
                     } else {
                         button.addEventListener('click', function() {
-                            document.querySelector('#incorrect').style.backgroundColor = 'red';
+                            button.style.backgroundColor = 'red';
                             message.innerHTML = 'Incorrect';
                         });
                     }
