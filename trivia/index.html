@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 
 <html lang="en">
+
     <head>
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
         <link href="styles.css" rel="stylesheet">
@@ -13,11 +14,17 @@
                 for (button of buttons) {
                     if (button.innerHTML == 'W3C') {
                         button.addEventListener('click', function(e) {
+                            buttons.forEach((button) => {
+                                button.style.backgroundColor = '#d9edff';
+                            });
                             e.target.style.backgroundColor = 'green';
                             message.innerHTML = 'Correct!';
                         });
                     } else {
                         button.addEventListener('click', function(e) {
+                            buttons.forEach((button) => {
+                                button.style.backgroundColor = '#d9edff';
+                            });
                             e.target.style.backgroundColor = 'red';
                             message.innerHTML = 'Incorrect';
                         });
@@ -26,6 +33,7 @@
             });
         </script>
     </head>
+
     <body>
         <div class="header">
             <h1>Trivia!</h1>
@@ -35,7 +43,8 @@
             <div class="section">
                 <h2>Part 1: Multiple Choice </h2>
                 <hr>
-                <h3>World Wide Web is being standard by <div id="message"></div></h3>
+                <h3>World Wide Web is being standard by <div id="message"></div>
+                </h3>
                 <button id="incorrect">Worldwide corporation</button>
                 <button id="correct">W3C</button>
                 <button id="incorrect">World Wide Consortium</button>
@@ -49,4 +58,5 @@
             </div>
         </div>
     </body>
+
 </html>
