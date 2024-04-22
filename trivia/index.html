@@ -7,8 +7,11 @@
         <title>Trivia!</title>
         <script>
             // Code to check answers to questions
-            document.querySelector('button').addEventListener('click', function(event) {
-                document.querySelector('button').style.backgroumdColor = 'red';
+            document.addEventListener('DOMContentLoaded', function() {
+                let button = document.querySelector('button');
+                button.addEventListener('click', function() {
+                    button.style.backgroundColor = 'red';
+                });
             });
         </script>
     </head>
