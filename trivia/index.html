@@ -13,6 +13,7 @@
                 let message2 = document.querySelector('#message2');
                 let buttons = document.querySelectorAll('button');
                 let checkbutton = document.querySelector('#checkAnswer');
+                let textfield = doucument.querySelector('#textfield');
                 for (button of buttons) {
                     if (button.innerHTML == 'W3C') {
                         button.addEventListener('click', function(e) {
@@ -21,6 +22,10 @@
                             });
                             e.target.style.backgroundColor = 'green';
                             message1.innerHTML = 'Correct!';
+                        });
+                    } else if (button.innerHTML == 'Check Answer') {
+                        checkbutton.addEventListener('click', function(e) {
+                            e.preventDefault();
                         });
                     } else {
                         button.addEventListener('click', function(e) {
@@ -32,9 +37,6 @@
                         });
                     }
                 }
-                checkbutton.addEventListener('click', function(e) {
-                    e.preventDefault();
-                });
             });
         </script>
     </head>
@@ -48,7 +50,8 @@
             <div class="section">
                 <h2>Part 1: Multiple Choice </h2>
                 <hr>
-                <h3>World Wide Web is being standard by <div id="message1"></div></h3>
+                <h3>World Wide Web is being standard by <div id="message1"></div>
+                </h3>
                 <button id="incorrect">Worldwide corporation</button>
                 <button id="correct">W3C</button>
                 <button id="incorrect">World Wide Consortium</button>
@@ -58,9 +61,10 @@
             <div class="section">
                 <h2>Part 2: Free Response</h2>
                 <hr>
-                <h3>Which country has the largest population?<div id="message2"></div></h3>
+                <h3>Which country has the largest population?<div id="message2"></div>
+                </h3>
                 <form>
-                    <input type="text" name="answer"/>
+                    <input id="textfield" type="text" name="answer" />
                     <button id="checkAnswer">Check Answer</button>
                 </form>
             </div>
