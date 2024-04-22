@@ -37,6 +37,10 @@ h1 {
     font-size: 48px;
 }
 
+h3 {
+    padding: 1rem, 0.2rem;
+}
+
 button, input[type="submit"] {
     background-color: #d9edff;
     border: 1px solid transparent;
