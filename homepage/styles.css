@@ -32,6 +32,7 @@
 
 #mypicture {
     width: 15rem;
+    border: 4px dotted blue;
 }
 
 .about-section {
