@@ -1,9 +1,11 @@
 .carousel-caption h5 {
     font-size: 60px;
     align-content: center;
+    color: darkOrange;
 }
 
 .carousel-caption p {
     font-size: 30px;
     align-content: center;
+    color: DarkSlateBlue;
 }
