@@ -1,13 +1,15 @@
 .carousel-caption h5 {
-    font-size: 3.5rem;
+    font-size: 3.25rem;
     align-content: center;
     color: darkgreen;
+    padding-bottom: 5%;
 }
 
 .carousel-caption p {
-    font-size: 2.5rem;
+    font-size: 1.75rem;
     align-content: center;
     color: DarkSlateBlue;
+    padding-bottom: 0.5rem;
 }
 
 .degreeicon {
