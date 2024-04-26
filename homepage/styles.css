@@ -9,3 +9,8 @@
     align-content: center;
     color: DarkSlateBlue;
 }
+
+.degreeicon {
+    width: 10rem;
+    height: 10rem;
+}
