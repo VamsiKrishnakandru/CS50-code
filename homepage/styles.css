@@ -21,4 +21,4 @@
     margin-top: 5rem;
 }
 
-body {background-color: rgba(0, 255, 0, 0.5);}
+body {background-color: $orange-100;}
