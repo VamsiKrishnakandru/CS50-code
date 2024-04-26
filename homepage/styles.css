@@ -1,6 +1,9 @@
 .carousel-caption h5 {
-    width: 70px;
-    height: 300px;
-    display: flex;
+    font-size: 60px;
+    align-content: center;
+}
+
+.carousel-caption p {
+    font-size: 30px;
     align-content: center;
 }
