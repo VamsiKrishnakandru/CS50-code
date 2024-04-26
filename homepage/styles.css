@@ -1,3 +1,6 @@
 .carousel-caption h5 {
-    animation: mymove 5s infinite;
+    width: 70px;
+    height: 300px;
+    display: flex;
+    align-content: center;
 }
