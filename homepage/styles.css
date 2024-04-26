@@ -22,5 +22,5 @@
 }
 
 #educationpage {
-    background-image: conic-gradient(red, yellow, green);
+    background-image: repeating-linear-gradient(red,blue,green);
 }
