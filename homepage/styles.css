@@ -33,6 +33,7 @@ body {
 #mypicture {
     width: 15rem;
     border: 4px Solid blue;
+    margin-top: 1rem;
 }
 
 .about-section {
