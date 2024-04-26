@@ -30,11 +30,7 @@
     background-image: repeating-linear-gradient(red,blue,green);
 }
 
-.aboutmecard {
-    display: flex;
-    align-items: center;
-}
-
 #mypicture {
     width: 15rem;
+    
 }
