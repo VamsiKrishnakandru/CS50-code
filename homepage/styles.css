@@ -26,6 +26,6 @@
     font-size: 3.25rem;
 }
 
-#educationpage {
+#educationpage#home-background {
     background-image: repeating-linear-gradient(red,blue,green);
 }
