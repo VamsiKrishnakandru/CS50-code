@@ -29,3 +29,7 @@
 #educationpage {
     background-image: repeating-linear-gradient(red,blue,green);
 }
+
+.aboutMe {
+    alignment: center;
+}
