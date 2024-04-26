@@ -30,7 +30,7 @@
     background-image: repeating-linear-gradient(red,blue,green);
 }
 
-.aboutMe {
+.about-section {
     display: flex;
     align-items: center;
 }
