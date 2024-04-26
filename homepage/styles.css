@@ -22,5 +22,5 @@
 }
 
 #educationpage {
-    background-color: "--bs-indigo";
+    background-color: var(--bs-gray-900);
 }
