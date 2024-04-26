@@ -12,6 +12,10 @@
     margin-bottom: 0;
 }
 
+.carousel-caption p {
+    padding-bottom: 5%;
+}
+
 .degreeicon {
     width: 10rem;
     height: 10rem;
