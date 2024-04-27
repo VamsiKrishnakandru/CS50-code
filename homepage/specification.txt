@@ -1,0 +1,21 @@
+10 HTML tags used -
+1. div
+2. nav
+3. table
+4. button
+5. img
+6. ul
+7. p
+8. rect
+9. a
+10. h5
+
+5 CSS properties used -
+1. font-weight
+2. margin-bottom
+3. padding-bottom
+4. box-shadow
+5. display
+
+Used bootstrap for most of the design components like carosols, navbar, collapse and made some custom css changes where ever needed.
+Used the javascript to add scroll animation whenever a page gets loaded. 
