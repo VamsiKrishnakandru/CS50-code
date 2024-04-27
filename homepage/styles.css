@@ -64,13 +64,10 @@ table {
 @media (max-width: 450px) {
     .navbar-toggler {
         display: flex;
-
-    }
-    .container-fluid {
-        width: 100%;
     }
 
     .navBar {
+        width: 100%;
         flex-direction: column;
         align-items: flex-start;
     }
