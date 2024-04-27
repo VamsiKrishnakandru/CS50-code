@@ -1,12 +1,12 @@
 /* Hamburger Menu Animation */
-document.addEventListener("DOMContentLoaded", function(){
+// document.addEventListener("DOMContentLoaded", function(){
 
-    const toggleButton = document.getElementsByClassName('toggle-button')[0];
-    const navbarLinks = document.getElementsByClassName('navBar-links')[0];
-    toggleButton.addEventListener('click', () => {
-        navbarLinks.classList.toggle('active');
-    });
-});
+//     const toggleButton = document.getElementsByClassName('toggle-button')[0];
+//     const navbarLinks = document.getElementsByClassName('navBar-links')[0];
+//     toggleButton.addEventListener('click', () => {
+//         navbarLinks.classList.toggle('active');
+//     });
+// });
 
 
 /* Scroll Animation */
