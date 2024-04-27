@@ -121,3 +121,39 @@ ul.experienceInfo {
         width: 90%;
     }
 }
+
+/* Scroll Animation Effects */
+.hiddenTop {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(-100%);
+    transition: 0.7s ease-in;
+}
+
+.hiddenLeft {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateX(-100%);
+    transition: 0.7s ease-out;
+}
+
+.hiddenRight {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateX(100%);
+    transition: 0.7s ease-out;
+}
+
+.hiddenBottom {
+    opacity: 0;
+    filter: blur(10px);
+    transform: translateY(100%);
+    transition: 0.7s ease-in;
+}
+
+.show {
+    transform: translateX(0);
+    transform: translateY(0);
+    opacity: 1;
+    filter: blur(0);
+}
