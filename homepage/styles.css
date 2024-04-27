@@ -82,4 +82,8 @@ table {
     .about-section div {
         width: 90%;
     }
+
+    #navigationLabel {
+        display: none;
+    }
 }
