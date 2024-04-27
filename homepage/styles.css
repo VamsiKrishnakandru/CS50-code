@@ -61,7 +61,7 @@ table {
 }
 
 /* Media Query for Navigation */
-@media (max-width: 950px) {
+@media (max-width: 450px) {
     .navbar-toggler {
         display: flex;
 
@@ -80,5 +80,8 @@ table {
     .offcanvas-body li {
         text-align: center;
         border-bottom: 1pt solid #252525;
+    }
+    .about-section .card {
+        width: 80%;
     }
 }
