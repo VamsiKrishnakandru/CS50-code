@@ -67,9 +67,12 @@ table {
     }
 
     .navBar {
-        width: 100%;
         flex-direction: column;
         align-items: flex-start;
+    }
+
+    #offcanvasDarkNavbar {
+        width: 100%;
     }
 
     .offcanvas-body ul {
