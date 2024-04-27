@@ -28,7 +28,7 @@
 }
 
 body {
-    background-image: linear-gradient(red, blue, green);
+    background-image: repeating-radial-gradient(red, blue, green);
 }
 
 #mypicture {
