@@ -21,7 +21,7 @@ const observer = new IntersectionObserver(entries => {
     });
 });
 
-const hiddenTop = document.querySelectorAll('.hiddenTop');
+const hiddenTop = document.querySelectorAll('.about-section');
 const hiddenRight = document.querySelectorAll('.hiddenRight');
 const hiddenBottom = document.querySelectorAll('.hiddenBottom');
 const hiddenLeft = document.querySelectorAll('.hiddenLeft');
