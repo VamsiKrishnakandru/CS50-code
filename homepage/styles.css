@@ -104,4 +104,8 @@ table {
     .carousel-caption {
         padding-bottom: 10%;
     }
+
+    #experienceCard {
+        width: 20rem;
+    }
 }
