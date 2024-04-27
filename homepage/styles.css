@@ -81,7 +81,7 @@ table {
         text-align: center;
         border-bottom: 1pt solid #252525;
     }
-    .about-section .card {
+    .about-section.card {
         width: 80%;
     }
 }
