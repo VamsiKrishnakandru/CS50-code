@@ -63,6 +63,7 @@ ul.experienceInfo {
 
 table {
     margin-top: 10%;
+    width: 70%;
 }
 
 /* Media Query to adjust webpages for mobile sizes*/
@@ -107,5 +108,13 @@ table {
 
     #experienceCard {
         width: 20rem;
+    }
+
+    td {
+        font-size: 0.7rem;
+    }
+
+    table {
+        width: 80%;
     }
 }
