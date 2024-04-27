@@ -45,6 +45,6 @@ body {
     margin-bottom: 3rem;
 }
 
-/* .collapse-horizontal .card-body {
+.collapse .card-body {
     margin-bottom: 0;
-} */
+}
