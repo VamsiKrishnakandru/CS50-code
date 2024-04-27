@@ -67,12 +67,6 @@ ul.experienceInfo {
     width: 70%;
 }
 
-.offcanvas-body li:hover {
-    transform: translateY(5%);
-    background-color: #CCC;
-    border-top: 1pt solid grey;
-}
-
 /* Media Query to adjust webpages for mobile sizes*/
 @media (max-width: 450px) {
     .navbar-toggler {
