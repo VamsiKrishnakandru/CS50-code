@@ -61,7 +61,7 @@ ul.experienceInfo {
     width: 50%;
 }
 
-table {
+#certificationTable {
     margin-top: 10%;
     width: 70%;
 }
@@ -111,10 +111,10 @@ table {
     }
 
     td {
-        font-size: 0.7rem;
+        font-size: 0.9rem;
     }
 
-    table {
-        width: 80%;
+    #certificationTable {
+        width: 90%;
     }
 }
