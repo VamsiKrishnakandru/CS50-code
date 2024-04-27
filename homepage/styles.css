@@ -31,7 +31,7 @@ body {
 }
 
 #mypicture {
-    width: 50%;
+    width: 15em;
     border: 4px Solid blue;
     margin-top: 1rem;
 }
