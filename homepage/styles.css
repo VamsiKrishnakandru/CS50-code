@@ -66,6 +66,9 @@ table {
         display: flex;
 
     }
+    .container-fluid {
+        width: 100%;
+    }
 
     .navBar {
         flex-direction: column;
