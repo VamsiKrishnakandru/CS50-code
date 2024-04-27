@@ -66,10 +66,6 @@ table {
         display: flex;
 
     }
-    .navBar-links {
-        width: 100%;
-        display: none;
-    }
 
     .navBar {
         flex-direction: column;
