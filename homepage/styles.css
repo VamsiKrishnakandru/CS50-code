@@ -59,3 +59,36 @@ ul.experienceInfo {
 table {
     margin-top: 10%;
 }
+
+@media (max-width: 950px) {
+    .navbar-toggler {
+        display: flex;
+
+    }
+    .navBar-links {
+        width: 100%;
+        display: none;
+    }
+
+    .navBar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .offcanvas-body ul {
+        width: 100%;
+        flex-direction: column;
+
+    }
+    .navBar-links li {
+        text-align: center;
+        border-bottom: 1pt solid #252525;
+    }
+
+    .navBar-links li a{
+        padding: .5rem 0.5rem;
+    }
+    .navBar-links.active {
+        display: flex;
+    }
+}
