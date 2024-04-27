@@ -69,7 +69,6 @@ ul.experienceInfo {
 
 .offcanvas-body li:hover {
     transform: translateY(5%);
-    color: #111;
     background-color: #CCC;
     border-top: 1pt solid grey;
 }
