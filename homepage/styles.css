@@ -97,9 +97,10 @@ table {
     }
 
     .carousel-caption p {
-        font-size: 1.75rem;
-        align-content: center;
-        color: DarkSlateBlue;
-        margin-bottom: 0;
+        font-size: 1.5rem;
+    }
+
+    .carousel-caption {
+        padding-bottom: 10%;
     }
 }
