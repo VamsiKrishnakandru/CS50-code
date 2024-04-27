@@ -87,9 +87,11 @@ ul.experienceInfo {
         font-size: 2rem;
         border-bottom: 1pt solid #252525;
     }
+
     #aboutMeCard {
         width: 90%;
     }
+
     #mypicture {
         width: 60%;
     }
