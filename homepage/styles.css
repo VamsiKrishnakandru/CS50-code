@@ -77,13 +77,10 @@ table {
 
     .offcanvas-body li {
         text-align: center;
+        font-size: 3rem;
         border-bottom: 1pt solid #252525;
     }
     .about-section div {
         width: 90%;
-    }
-
-    #navigationLabel {
-        display: none;
     }
 }
