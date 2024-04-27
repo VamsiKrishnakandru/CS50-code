@@ -80,7 +80,7 @@ table {
         font-size: 2rem;
         border-bottom: 1pt solid #252525;
     }
-    .about-section div {
+    .about-section.card {
         width: 90%;
     }
 }
