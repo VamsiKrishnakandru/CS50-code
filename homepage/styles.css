@@ -29,7 +29,7 @@
 }
 
 body {
-    background-image: repeating-radial-gradient(blue, blue, green);
+    background-image: repeating-radial-gradient(#4100d4, #4c63e8, green);
 }
 
 #mypicture {
