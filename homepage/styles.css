@@ -56,6 +56,10 @@ ul.experienceInfo {
     padding: 0;
 }
 
+#aboutMeCard {
+    width: 50%;
+}
+
 table {
     margin-top: 10%;
 }
@@ -80,7 +84,7 @@ table {
         font-size: 2rem;
         border-bottom: 1pt solid #252525;
     }
-    .about-section.card {
+    #aboutMeCard {
         width: 90%;
     }
 }
