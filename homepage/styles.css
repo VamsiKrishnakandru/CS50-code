@@ -46,7 +46,9 @@ body {
 }
 
 ul.experienceInfo {
-    margin: 0;
+    padding: 1rem 2rem 1rem 2rem;
+    margin-bottom: 0;
+    font-weight: 500;
 }
 
 #experienceCard {
