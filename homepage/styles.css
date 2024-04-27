@@ -41,6 +41,6 @@ body {
     margin-bottom: 2rem;
 }
 
-.about-section .btn-primary {
-    margin-bottom: 0;
+.about-section .collapse-horizontal {
+    margin-top: 0;
 }
