@@ -1,8 +1,8 @@
 /* Hamburger Menu Animation */
 document.addEventListener("DOMContentLoaded", function(){
 
-    const toggleButton = document.getElementsByClassName('navbar-toggler')[0];
-    const navbarLinks = document.getElementsByClassName('navbar-nav')[0];
+    const toggleButton = document.getElementsByClassName('toggle-button')[0];
+    const navbarLinks = document.getElementsByClassName('navBar-links')[0];
     toggleButton.addEventListener('click', () => {
         navbarLinks.classList.toggle('active');
     });
