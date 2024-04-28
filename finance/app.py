@@ -36,7 +36,7 @@ def after_request(response):
 def index():
     """Show portfolio of stocks"""
     portfolio = db.execute(
-        "SELECT id, symbol, SUM(shares) FROM portfolio WHERE id = ? GROUP BY symbol HAVING SUM(shares) > 0 ORDER BY price DESC", session["user_id"])
+        "SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? GROUP BY symbol HAVING SUM(shares) > 0 ORDER BY price DESC", session["user_id"])
 
     user = db.execute("SELECT * FROM users WHERE id = ?", session["user_id"])
     totalStock = 0
@@ -73,7 +73,7 @@ def buy():
         if user[0]["cash"] < (share * quotedata["price"]):
             return apology("can't afford", 400)
 
-        db.execute("INSERT INTO portfolio (id, symbol, shares, price) VALUES(?, ?, ?, ?)",
+        db.execute("INSERT INTO trades (id, symbol, shares, price) VALUES(?, ?, ?, ?)",
                        session["user_id"], quotedata['symbol'], share, quotedata['price'])
         db.execute("UPDATE users SET cash = ? WHERE id = ?", (user[0]["cash"] - share * quotedata["price"]), session["user_id"])
         flash('Bought!')
@@ -88,7 +88,7 @@ def buy():
 def history():
     """Show history of transactions"""
     portfolio = db.execute(
-        "SELECT id, symbol, shares, price, transaction_id FROM portfolio WHERE id = ? ORDER BY transaction_id", session["user_id"])
+        "SELECT id, symbol, shares, price, transaction_id FROM trades WHERE id = ? ORDER BY transaction_id", session["user_id"])
 
     return render_template("history.html", portfolio=portfolio)
 
