@@ -14,7 +14,7 @@ db = SQL("sqlite:///birthdays.db")
 
 # Vairable to validate date and month
 DAY = [range(1, 31, 1)]
-MONTH = [range(1, 7, 1)]
+MONTH = [range(1, 12, 1)]
 
 
 @app.after_request

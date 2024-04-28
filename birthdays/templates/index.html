@@ -17,8 +17,8 @@
                 <!-- Creating a form for users to submit a name, a month, and a day -->
                 <form action="/" method="post">
                     <input type="text" name="name" placeholder="Name" required>
-                    <input type="text" name="day" placeholder="Day" required min="" max="">
-                    <input type="text" name="month" placeholder="Month" required>
+                    <input type="text" name="day" placeholder="Day" required min="1" max="31">
+                    <input type="text" name="month" placeholder="Month" required min="1" max="12">
                     <button type="submit">Submit Birthday</button>
                 </form>
             </div>
@@ -35,6 +35,12 @@
                     </thead>
                     <tbody>
                         <!-- Looping through the database entries to display them in this table -->
+                        {% for birthday in birthdays %}
+                        <tr>
+                            <td>{{ birthday["name"] }}</td>
+                            <td>{{ birthday["month"] }}/{{ birthday["day"] }}</td>
+                        </tr>
+                        {% endfor %}
                     </tbody>
                 </table>
             </div>
