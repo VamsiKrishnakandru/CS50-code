@@ -13,8 +13,8 @@ app.config["TEMPLATES_AUTO_RELOAD"] = True
 db = SQL("sqlite:///birthdays.db")
 
 # Vairable to validate date and month
-DAY = [range(1, 31)]
-MONTH = [range(1, 12)]
+DAY = [range(1, 31, 1)]
+MONTH = [range(1, 12, 1)]
 
 
 @app.after_request
@@ -36,13 +36,10 @@ def index():
         month = request.form.get("month")
 
         if day not in DAY:
-            print(day)
             return redirect("/")
         if month not in MONTH:
-            print(month)
             return redirect("/")
         if name:
-            print(name)
             db.execute("INSERT INTO birthdays (name, month, day) VALUES (?, ?, ?)", name, month, day)
 
         return redirect("/")
