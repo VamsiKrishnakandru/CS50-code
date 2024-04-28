@@ -6,6 +6,6 @@
 
 {% block main %}
     <p>
-        A share of {{}} ({{}}) costs {{ value | usd }}
+        A share of {{quotedata.symbol}} costs {{ quotedata.price | usd }}
     </p>
 {% endblock %}
