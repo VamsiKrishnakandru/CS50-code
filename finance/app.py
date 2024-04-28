@@ -110,9 +110,9 @@ def quote():
         if not request.form.get("symbol"):
             apology("symbol invalid", 400)
 
-        
+        quotedata = lookup(request.form.get("symbol"))
 
-        return render_template("quoted.html")
+        return render_template("quoted.html", quotedata)
 
     return render_template("quote.html")
 
