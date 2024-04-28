@@ -88,7 +88,7 @@ def buy():
 def history():
     """Show history of transactions"""
     portfolio = db.execute(
-        "SELECT id, symbol, shares, price, transaction_id FROM trades WHERE id = ? ORDER BY transaction_id", session["user_id"])
+        "SELECT id, symbol, shares, price, transacted  FROM trades WHERE id = ? ORDER BY transacted", session["user_id"])
 
     return render_template("history.html", portfolio=portfolio)
 
