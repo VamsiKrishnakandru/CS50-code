@@ -204,8 +204,7 @@ def sell():
             return apology("invalid shares", 400)
         if quotedata == None:
             return apology("invalid symbol", 400)
-        portfolio = db.execute(
-            "SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? AND symbol = ? GROUP BY symbol HAVING SUM(shares)>0 ", session["user_id"], stock_quote['symbol'])
+        portfolio = db.execute("SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? AND symbol = ? GROUP BY symbol HAVING SUM(shares)>0 ", session["user_id"], quotedata['symbol'])
         user = db.execute("SELECT * FROM users WHERE id = ?", session["user_id"])
         if portfolio[0]["SUM(shares)"] < share:
             return apology("TOO MANY SHARES", 400)
