@@ -218,3 +218,37 @@ def sell():
     portfolio = db.execute("SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? GROUP BY symbol HAVING SUM(shares)>0 ORDER BY symbol", session["user_id"])
 
     return render_template("sell.html", portfolio=portfolio)
+
+
+
+@app.route("/settings")
+@login_required
+def settings():
+    """Show settings"""
+    # Query database
+    username = db.execute("SELECT username FROM users WHERE id = ?", session["user_id"])
+    return render_template("settings.html", username=username[0]['username'])
+
+
+@app.route("/updatepassword", methods=["GET", "POST"])
+@login_required
+def updatepassword():
+    """Show settings"""
+    if request.method == "POST":
+
+        currentpassword = request.form.get("currentpassword")
+        newpassword = request.form.get("newpassword")
+        confirmation = request.form.get("confirmation")
+        rows = db.execute("SELECT * FROM users WHERE id = ?", session["user_id"])
+        if not (newpassword == confirmation):
+            return apology("the passwords do not match", 400)
+        if currentpassword == "" or newpassword == "" or confirmation == "":
+            return apology("input is blank", 400)
+        if not check_password_hash(rows[0]["hash"], currentpassword):
+            return apology("invalid password", 403)
+        hashcode = generate_password_hash(newpassword, method='pbkdf2:sha256', salt_length=8)
+        db.execute("UPDATE users SET hash = ? WHERE id = ?", hashcode, session["user_id"])
+        return redirect("/settings")
+
+    else:
+        return render_template("updatepassword.html")
