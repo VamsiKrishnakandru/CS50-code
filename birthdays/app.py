@@ -37,6 +37,7 @@ def index():
 
         if day not in DAY:
             print(day)
+            print(DAY)
             return redirect("/")
         if month not in MONTH:
             return redirect("/")
