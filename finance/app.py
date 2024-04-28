@@ -59,6 +59,8 @@ def buy():
         if share < 1:
             return apology("invalid shares", 400)
 
+        if 
+
         key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
 
         return redirect("/", key=key)
