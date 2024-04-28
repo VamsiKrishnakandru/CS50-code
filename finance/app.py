@@ -117,7 +117,7 @@ def register():
         if not request.form.get("username"):
             apology("username is blank", 400)
         for row in rows:
-            if request.form.get("username") == rows["username"]:
+            if request.form.get("username") == row["username"]:
                 apology("username already exists", 400)
         if not request.form.get("password") or not request.form.get("confirmation"):
             apology("password is blank", 400)
