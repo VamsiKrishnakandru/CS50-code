@@ -187,4 +187,18 @@ def register():
 @login_required
 def sell():
     """Sell shares of stock"""
+    quotedata = lookup(request.form.get("symbol"))
+
+        if quotedata == None:
+            return apology("invalid symbol", 400)
+
+        shares = request.form.get("shares")
+        if not shares:
+            return apology("invalid shares", 400)
+        try:
+            share = int(shares)
+        except ValueError:
+            return apology("invalid shares", 400)
+        if share < 1:
+            return apology("invalid shares", 400)
     return apology("TODO")
