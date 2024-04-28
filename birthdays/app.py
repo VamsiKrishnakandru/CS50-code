@@ -39,7 +39,7 @@ def index():
             return redirect("/")
         if not month in MONTH:
             return redirect("/")
-        if name == "":
+        if name:
             db.execute("INSERT INTO birthdays (name, month, day) VALUES (?, ?, ?)", name, month, day)
 
         return redirect("/")
