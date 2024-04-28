@@ -53,4 +53,8 @@ def index():
 
         return render_template("index.html", birthdays=birthdays)
 
+@app.route("/", methods=["POST"])
+def delete():
+     redirect
+
 
