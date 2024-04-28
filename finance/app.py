@@ -187,7 +187,8 @@ def register():
 @login_required
 def sell():
     """Sell shares of stock"""
-    quotedata = lookup(request.form.get("symbol"))
+    if request.method == "POST":
+        quotedata = lookup(request.form.get("symbol"))
 
         if quotedata == None:
             return apology("invalid symbol", 400)
