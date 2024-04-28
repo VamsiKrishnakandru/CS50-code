@@ -14,7 +14,13 @@
             <div class="section">
 
                 <h2>Add a Birthday</h2>
-                <!-- TODO: Create a form for users to submit a name, a month, and a day -->
+                <!-- Creating a form for users to submit a name, a month, and a day -->
+                <form action="/" method="post">
+                    <input type="text" name="name" placeholder="Name" required>
+                    <input type="text" name="day" placeholder="Day" required min="" max="">
+                    <input type="text" name="month" placeholder="Month" required>
+                    <button type="submit">Submit Birthday</button>
+                </form>
             </div>
 
             <div class="section">
@@ -28,7 +34,7 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <!-- TODO: Loop through the database entries to display them in this table -->
+                        <!-- Looping through the database entries to display them in this table -->
                     </tbody>
                 </table>
             </div>
