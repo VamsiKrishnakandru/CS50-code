@@ -74,8 +74,9 @@ def buy():
             return apology("can't afford", 400)
 
         db.execute("INSERT INTO trades (id, symbol, shares, price) VALUES(?, ?, ?, ?)",
-                       session["user_id"], quotedata['symbol'], share, quotedata['price'])
-        db.execute("UPDATE users SET cash = ? WHERE id = ?", (user[0]["cash"] - share * quotedata["price"]), session["user_id"])
+                   session["user_id"], quotedata['symbol'], share, quotedata['price'])
+        db.execute("UPDATE users SET cash = ? WHERE id = ?",
+                   (user[0]["cash"] - share * quotedata["price"]), session["user_id"])
         flash('Bought!')
 
         return redirect("/")
@@ -176,7 +177,8 @@ def register():
         if request.form.get("password") != request.form.get("confirmation"):
             return apology("passwords don't match", 400)
 
-        key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
+        key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get(
+            "username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
 
         return redirect("/")
 
@@ -204,21 +206,24 @@ def sell():
             return apology("invalid shares", 400)
         if quotedata == None:
             return apology("invalid symbol", 400)
-        portfolio = db.execute("SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? AND symbol = ? GROUP BY symbol HAVING SUM(shares)>0 ", session["user_id"], quotedata['symbol'])
+        portfolio = db.execute(
+            "SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? AND symbol = ? GROUP BY symbol HAVING SUM(shares)>0 ", session["user_id"], quotedata['symbol'])
         user = db.execute("SELECT * FROM users WHERE id = ?", session["user_id"])
         if not portfolio:
             return apology("symbol not owned", 400)
         if portfolio[0]["SUM(shares)"] < share:
             return apology("TOO MANY SHARES", 400)
-        db.execute("UPDATE users SET cash = ? WHERE id = ?", (user[0]["cash"] + quotedata['price'] * share), session["user_id"])
-        db.execute("INSERT INTO trades (id, symbol, shares, price) VALUES(?, ?, ?, ?)", session["user_id"], quotedata['symbol'], -share, quotedata['price'])
+        db.execute("UPDATE users SET cash = ? WHERE id = ?",
+                   (user[0]["cash"] + quotedata['price'] * share), session["user_id"])
+        db.execute("INSERT INTO trades (id, symbol, shares, price) VALUES(?, ?, ?, ?)",
+                   session["user_id"], quotedata['symbol'], -share, quotedata['price'])
         flash('Sold!')
         return redirect("/")
 
-    portfolio = db.execute("SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? GROUP BY symbol HAVING SUM(shares)>0 ORDER BY symbol", session["user_id"])
+    portfolio = db.execute(
+        "SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? GROUP BY symbol HAVING SUM(shares)>0 ORDER BY symbol", session["user_id"])
 
     return render_template("sell.html", portfolio=portfolio)
-
 
 
 @app.route("/settings")
