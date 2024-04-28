@@ -116,9 +116,10 @@ def register():
         rows = db.execute("SELECT username FROM users")
         if not request.form.get("username"):
             apology("username is blank", 403)
-        elif request.form.get("username") in rows:
-            apology("username already exists", 403)
-        
+        for row in rows:
+            if request.form.get("username") == rows["username"]:
+                apology("username already exists", 403)
+        if 
 
     return apology("TODO")
 
