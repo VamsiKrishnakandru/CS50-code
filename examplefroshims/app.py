@@ -12,6 +12,7 @@ def index():
 def register():
     if not request.form.get("name"):
         return render_template("failure.html")
-    for sport in request.form.getall("sport"):
-        if sport not in sport:
+    for sport in request.form.getlist("sport"):
+        if sport not in SPORTS:
+            return render_template("failure.html")
     return render_template("success.html")
