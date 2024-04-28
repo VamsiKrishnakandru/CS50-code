@@ -35,20 +35,18 @@ def after_request(response):
 @login_required
 def index():
     """Show portfolio of stocks"""
-    user_portfolio = db.execute(
+    portfolio = db.execute(
         "SELECT id, symbol, SUM(shares) FROM portfolio WHERE id = ? GROUP BY symbol HAVING SUM(shares) > 0 ORDER BY price DESC", session["user_id"])
 
-    user_cash = db.execute("SELECT * FROM users WHERE id = ?", session["user_id"])
-
-    # update user_portfolio with stock current price and total actual price of shares
-    current_worth = 0
+    user = db.execute("SELECT * FROM users WHERE id = ?", session["user_id"])
+    totalStock = 0
     for stock in user_portfolio:
         stock_data = lookup(stock["symbol"])
         stock["currentprice"] = stock_data["price"]
         stock["totalprice"] = stock_data["price"] * stock["SUM(shares)"]
-        current_worth += stock["totalprice"]
+        totalStock += stock["totalprice"]
 
-    return render_template("index.html", user_portfolio=user_portfolio, user_cash=user_cash, current_worth=current_worth)
+    return render_template("index.html", portfolio=portfolio, user=user, totalStock=totalStock)
 
 
 @app.route("/buy", methods=["GET", "POST"])
