@@ -15,6 +15,7 @@ db = SQL("sqlite:///birthdays.db")
 # Vairable to validate date and month
 DAY = list(range(1, 32, 1))
 MONTH = list(range(1, 13, 1))
+YEAR = list(range(1970, 2021, 1))
 
 
 @app.after_request
@@ -36,13 +37,14 @@ def index():
         try:
             day = int(request.form.get("day"))
             month = int(request.form.get("month"))
+            year = int(request.form.get("year"))
         except ValueError:
 	        return redirect("/")
 
-        if day not in DAY or month not in MONTH:
+        if day not in DAY or month not in MONTH or year not in YEAR:
             return redirect("/")
         if name:
-            db.execute("INSERT INTO birthdays (name, month, day) VALUES (?, ?, ?)", name, month, day)
+            db.execute("INSERT INTO birthdays (name, month, day, year) VALUES (?, ?, ?, ?)", name, month, day, year)
 
         return redirect("/")
 

@@ -19,6 +19,7 @@
                     <input type="text" name="name" placeholder="Name" required>
                     <input type="number" name="day" placeholder="Day" required min="1" max="31">
                     <input type="number" name="month" placeholder="Month" required min="1" max="12">
+                    <input type="number" name="year" placeholder="Year" required min="1970" max="2020">
                     <button type="submit">Submit Birthday</button>
                 </form>
             </div>
@@ -38,7 +39,7 @@
                         {% for birthday in birthdays %}
                         <tr>
                             <td>{{ birthday["name"] }}</td>
-                            <td>{{ birthday["month"] }}/{{ birthday["day"] }}</td>
+                            <td>{{ birthday["month"] }}/{{ birthday["day"] }}/{{ birthday["year"] }}</td>
                             <td>
                                 <form action="/delete" method="post">
                                     <input name="id" type="hidden" value="{{ birthday.id }}">
