@@ -31,6 +31,7 @@ def index():
     if request.method == "POST":
 
         # Adding the user's entry into the database
+        # converting the user input to int variable and catching if there is an error converting it
         name = request.form.get("name")
         try:
             day = int(request.form.get("day"))
