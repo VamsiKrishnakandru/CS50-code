@@ -112,6 +112,9 @@ def quote():
 
         quotedata = lookup(request.form.get("symbol"))
 
+        if quotedata == None:
+            apology("invalid symbol", 400)
+
         return render_template("quoted.html", quotedata=quotedata)
 
     return render_template("quote.html")
