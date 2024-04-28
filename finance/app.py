@@ -108,12 +108,12 @@ def quote():
     """Get stock quote."""
     if request.method == "POST":
         if not request.form.get("symbol"):
-            apology("symbol invalid", 400)
+            return apology("symbol invalid", 400)
 
         quotedata = lookup(request.form.get("symbol"))
 
         if quotedata == None:
-            apology("invalid symbol", 400)
+            return apology("invalid symbol", 400)
 
         return render_template("quoted.html", quotedata=quotedata)
 
@@ -126,14 +126,14 @@ def register():
     if request.method == "POST":
         rows = db.execute("SELECT username FROM users")
         if not request.form.get("username"):
-            apology("username is blank", 400)
+            return apology("username is blank", 400)
         for row in rows:
             if request.form.get("username") == row["username"]:
-                apology("username already exists", 400)
+                return apology("username already exists", 400)
         if not request.form.get("password"):
-            apology("password is blank", 400)
+            return apology("password is blank", 400)
         if request.form.get("password") != request.form.get("confirmation"):
-            apology("passwords don't match", 400)
+            return apology("passwords don't match", 400)
 
         key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
 
