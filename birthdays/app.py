@@ -32,8 +32,8 @@ def index():
 
         # Adding the user's entry into the database
         name = request.form.get("name")
-        day = request.form.get("day")
-        month = request.form.get("month")
+        day = int(request.form.get("day"))
+        month = int(request.form.get("month"))
 
         if day not in DAY or month not in MONTH:
             return redirect("/")
