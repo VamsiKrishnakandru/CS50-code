@@ -124,11 +124,11 @@ def register():
         if request.form.get("password") != request.form.get("confirmation"):
             apology("passwords don't match", 400)
 
-        return render_template("register.html")
+        return redirect("/")
 
     db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password")))
 
-    return render_template("login.html")
+    return render_template("register.html")
 
 
 @app.route("/sell", methods=["GET", "POST"])
