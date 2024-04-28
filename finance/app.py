@@ -53,10 +53,10 @@ def buy():
         if not shares:
             return apology("invalid shares", 400)
         try:
-            shares = int(month)
+            share = int(shares)
         except ValueError:
             return apology("invalid shares", 400)
-        if shares < 1:
+        if share < 1:
             return apology("invalid shares", 400)
 
         key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
