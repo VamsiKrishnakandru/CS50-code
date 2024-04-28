@@ -39,12 +39,13 @@ def index():
             month = int(request.form.get("month"))
             year = int(request.form.get("year"))
         except ValueError:
-	        return redirect("/")
+            return redirect("/")
 
         if day not in DAY or month not in MONTH or year not in YEAR:
             return redirect("/")
         if name:
-            db.execute("INSERT INTO birthdays (name, month, day, year) VALUES (?, ?, ?, ?)", name, month, day, year)
+            db.execute(
+                "INSERT INTO birthdays (name, month, day, year) VALUES (?, ?, ?, ?)", name, month, day, year)
 
         return redirect("/")
 
@@ -55,11 +56,10 @@ def index():
 
         return render_template("index.html", birthdays=birthdays)
 
+
 @app.route("/delete", methods=["POST"])
 def delete():
-     id = request.form.get("id")
-     if id:
-          db.execute("DELETE FROM birthdays WHERE id = ?", id)
-     return redirect("/")
-
-
+    id = request.form.get("id")
+    if id:
+        db.execute("DELETE FROM birthdays WHERE id = ?", id)
+    return redirect("/")
