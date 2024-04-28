@@ -128,7 +128,7 @@ def register():
 
     db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password")))
 
-    return render_template("/")
+    return render_template("login.html")
 
 
 @app.route("/sell", methods=["GET", "POST"])
