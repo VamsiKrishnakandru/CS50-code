@@ -44,8 +44,11 @@ def buy():
     """Buy shares of stock"""
     if request.method == "POST":
         rows = db.execute("SELECT username FROM users")
-        if not request.form.get("symbol"):
-            return apology("username is blank", 400)
+        quotedata = lookup(request.form.get("symbol"))
+
+        if quotedata == None or not request.form.get("symbol"):
+            return apology("invalid symbol", 400)
+        
         for row in rows:
             if request.form.get("username") == row["username"]:
                 return apology("username already exists", 400)
