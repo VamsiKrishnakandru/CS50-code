@@ -35,9 +35,9 @@ def index():
         day = request.form.get("day")
         month = request.form.get("month")
 
-        if not day in DAY:
+        if day not in DAY:
             return redirect("/")
-        if not month in MONTH:
+        if month not in MONTH:
             return redirect("/")
         if name:
             db.execute("INSERT INTO birthdays (name, month, day) VALUES (?, ?, ?)", name, month, day)
