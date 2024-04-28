@@ -49,13 +49,15 @@ def buy():
         if quotedata == None:
             return apology("invalid symbol", 400)
 
-        for row in rows:
-            if request.form.get("username") == row["username"]:
-                return apology("username already exists", 400)
-        if not request.form.get("password"):
-            return apology("password is blank", 400)
-        if request.form.get("password") != request.form.get("confirmation"):
-            return apology("passwords don't match", 400)
+        shares = request.form.get("shares")
+        if not shares:
+            return redirect("/")
+        try:
+            month = int(month)
+        except ValueError:
+            return redirect("/")
+        if month < 1:
+            return redirect("/")
 
         key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
 
