@@ -27,7 +27,7 @@ def index():
     if request.method == "POST":
 
         # Adding the user's entry into the database
-        if not request.form.get("name")
+        if not request.form.get("name") or not 
 
         return redirect("/")
 
