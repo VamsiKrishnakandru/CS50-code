@@ -44,7 +44,7 @@ def buy():
     """Buy shares of stock"""
     if request.method == "POST":
         rows = db.execute("SELECT username FROM users")
-        if not request.form.get("username"):
+        if not request.form.get("symbol"):
             return apology("username is blank", 400)
         for row in rows:
             if request.form.get("username") == row["username"]:
