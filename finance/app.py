@@ -87,7 +87,10 @@ def buy():
 @login_required
 def history():
     """Show history of transactions"""
-    return apology("TODO")
+    user_transactions = db.execute(
+        "SELECT id, symbol, shares, price FROM portfolio WHERE id = ? ORDER BY id", session["user_id"])
+
+    return render_template("history.html", user_transactions=user_transactions)
 
 
 @app.route("/login", methods=["GET", "POST"])
