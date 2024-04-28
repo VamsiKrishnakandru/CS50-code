@@ -124,9 +124,9 @@ def register():
         if request.form.get("password") != request.form.get("confirmation"):
             apology("passwords don't match", 400)
 
-        return redirect("/register")
+        db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
 
-    db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
+        return redirect("/register")
 
     return render_template("register.html")
 
