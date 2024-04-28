@@ -40,14 +40,15 @@ def index():
         if not month in MONTH:
             return redirect("/")
         if name:
-            db.execute("INSERT INTO birthdays (name, day, month) VALUES (?, ?, ?)", name, day, month)
+            db.execute("INSERT INTO birthdays (name, month, day) VALUES (?, ?, ?)", name, month, day)
 
         return redirect("/")
 
     else:
 
         # Displaying the entries in the database on index.html
+        birthdays = db.execute("SELECT * FROM birthdays")
 
-        return render_template("index.html")
+        return render_template("index.html", birthdays=birthdays)
 
 
