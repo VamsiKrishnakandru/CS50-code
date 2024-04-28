@@ -211,7 +211,7 @@ def sell():
         if portfolio[0]["SUM(shares)"] < share:
             return apology("TOO MANY SHARES", 400)
         db.execute("UPDATE users SET cash = ? WHERE id = ?", (user[0]["cash"] + quotedata['price'] * share), session["user_id"])
-        db.execute("INSERT INTO trades (id, symbol, shares, price) VALUES(?, ?, ?, ?, ?)", session["user_id"], quotedata['symbol'], -share, quotedata['price'])
+        db.execute("INSERT INTO trades (id, symbol, shares, price) VALUES(?, ?, ?, ?)", session["user_id"], quotedata['symbol'], -share, quotedata['price'])
         flash('Sold!')
         return redirect("/")
 
