@@ -112,6 +112,12 @@ def quote():
 @app.route("/register", methods=["GET", "POST"])
 def register():
     """Register user"""
+    if request.method == "POST":
+        rows = db.execute("SELECT username FROM users")
+        if not request.form.get("username"):
+            request.form.get("username") in rows:
+            apology(")
+
     return apology("TODO")
 
 
