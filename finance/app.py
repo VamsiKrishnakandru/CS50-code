@@ -106,6 +106,10 @@ def logout():
 @login_required
 def quote():
     """Get stock quote."""
+    if request.method == "POST":
+        if not request.form.get("symbol"):
+            apology("symbol invalid", 400)
+            
     return apology("TODO")
 
 
