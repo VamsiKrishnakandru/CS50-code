@@ -40,7 +40,7 @@ def index():
 
     user = db.execute("SELECT * FROM users WHERE id = ?", session["user_id"])
     totalStock = 0
-    for stock in user_portfolio:
+    for stock in portfolio:
         stock_data = lookup(stock["symbol"])
         stock["currentprice"] = stock_data["price"]
         stock["totalprice"] = stock_data["price"] * stock["SUM(shares)"]
