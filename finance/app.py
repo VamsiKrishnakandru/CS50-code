@@ -115,8 +115,9 @@ def register():
     if request.method == "POST":
         rows = db.execute("SELECT username FROM users")
         if not request.form.get("username"):
-            request.form.get("username") in rows:
-            apology(")
+            apology("")
+        elif request.form.get("username") in rows:
+            apology("")
 
     return apology("TODO")
 
