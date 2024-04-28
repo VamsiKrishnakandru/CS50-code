@@ -51,13 +51,13 @@ def buy():
 
         shares = request.form.get("shares")
         if not shares:
-            return redirect("/")
+            return apology("invalid shares", 400)
         try:
-            month = int(month)
+            shares = int(month)
         except ValueError:
-            return redirect("/")
-        if month < 1:
-            return redirect("/")
+            return apology("invalid shares", 400)
+        if shares < 1:
+            return apology("invalid shares", 400)
 
         key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
 
