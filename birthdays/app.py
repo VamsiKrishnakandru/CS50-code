@@ -55,6 +55,9 @@ def index():
 
 @app.route("/", methods=["POST"])
 def delete():
-     redirect
+     id = request.form.get("id")
+     if id:
+          db.execute("DELETE FROM birthdays WHERE id = ?", id)
+    return redirect("/")
 
 
