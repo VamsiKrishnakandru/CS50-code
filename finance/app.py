@@ -194,7 +194,7 @@ def sell():
             return apology("invalid symbol", 400)
 
         shares = request.form.get("shares")
-        if not shares or not is_int(shares):
+        if not shares:
             return apology("invalid shares", 400)
         try:
             share = int(shares)
@@ -210,11 +210,11 @@ def sell():
             return apology("symbol not owned", 400)
         if portfolio[0]["SUM(shares)"] < share:
             return apology("TOO MANY SHARES", 400)
-        currentprice = quotedata['price'] * share
-        cash = user[0]["cash"]
-        db.execute("UPDATE users SET cash = ? WHERE id = ?", cash + currentprice, session["user_id"])
-        db.execute("INSERT INTO trades (id, symbol, name, shares, price) VALUES(?, ?, ?, ?, ?)",
-                       session["user_id"], stock_quote['symbol'], stock_quote['name'], -int(shares_nbr), stock_quote['price'])
+        db.execute("UPDATE users SET cash = ? WHERE id = ?", (user[0]["cash"] + quotedata['price'] * share), session["user_id"])
+        db.execute("INSERT INTO trades (id, symbol, shares, price) VALUES(?, ?, ?, ?, ?)", session["user_id"], quotedata['symbol'], -share, quotedata['price'])
         flash('Sold!')
+        return redirect("/")
 
-    return apology("TODO")
+    portfolio = db.execute("SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? GROUP BY symbol HAVING SUM(shares)>0 ORDER BY symbol", session["user_id"])
+
+    return render_template("sell.html", portfolio=portfolio)
