@@ -46,9 +46,9 @@ def buy():
         rows = db.execute("SELECT username FROM users")
         quotedata = lookup(request.form.get("symbol"))
 
-        if quotedata == None or not request.form.get("symbol"):
+        if quotedata == None:
             return apology("invalid symbol", 400)
-        
+
         for row in rows:
             if request.form.get("username") == row["username"]:
                 return apology("username already exists", 400)
