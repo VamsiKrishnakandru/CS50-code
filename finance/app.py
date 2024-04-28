@@ -62,8 +62,10 @@ def buy():
         if user[0]["cash"] < (share * quotedata["price"]):
             return apology("can't afford", 400)
 
-        db.execute("INSERT INTO trades (id, symbol, shares, price) VALUES(?, ?, ?, ?)",
+        db.execute("INSERT INTO portfolio (id, symbol, shares, price) VALUES(?, ?, ?, ?)",
                        session["user_id"], quotedata['symbol'], share, quotedata['price'])
+        db.execute("UPDATE users SET cash = ? WHERE id = ?", (user[0]["cash"] - share * quotedata["price"]), session["user_id"])
+        flash('Bought!')
 
         return redirect("/")
 
