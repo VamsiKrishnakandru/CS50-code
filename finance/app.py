@@ -43,7 +43,7 @@ def index():
 def buy():
     """Buy shares of stock"""
     if request.method == "POST":
-        rows = db.execute("SELECT username FROM users")
+        rows = db.execute("SELECT * FROM users WHERE username = ?", session["user_id"])
         quotedata = lookup(request.form.get("symbol"))
 
         if quotedata == None:
@@ -59,7 +59,7 @@ def buy():
         if share < 1:
             return apology("invalid shares", 400)
 
-        if 
+        if
 
         key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
 
