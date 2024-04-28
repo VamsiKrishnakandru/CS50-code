@@ -13,8 +13,8 @@ app.config["TEMPLATES_AUTO_RELOAD"] = True
 db = SQL("sqlite:///birthdays.db")
 
 # Vairable to validate date and month
-DAY = [range(1, 31, 1)]
-MONTH = [range(1, 12, 1)]
+DAY = list(range(1, 31, 1))
+MONTH = list(range(1, 12, 1))
 
 
 @app.after_request
