@@ -59,6 +59,8 @@ def buy():
         if share < 1:
             return apology("invalid shares", 400)
 
+        print(user["cash"])
+
         if user["cash"] < (share * quotedata["price"]):
             return apology("can't afford", 400)
 
