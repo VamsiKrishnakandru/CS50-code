@@ -108,7 +108,7 @@ def quote():
     """Get stock quote."""
     if request.method == "POST":
         if not request.form.get("symbol"):
-            return apology("symbol invalid", 400)
+            return apology("empty symbol", 400)
 
         quotedata = lookup(request.form.get("symbol"))
 
