@@ -112,7 +112,7 @@ def quote():
 
         quotedata = lookup(request.form.get("symbol"))
 
-        return render_template("quoted.html", quotedata)
+        return render_template("quoted.html", quotedata=quotedata)
 
     return render_template("quote.html")
 
