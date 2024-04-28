@@ -12,6 +12,10 @@ app.config["TEMPLATES_AUTO_RELOAD"] = True
 # Configure CS50 Library to use SQLite database
 db = SQL("sqlite:///birthdays.db")
 
+# Vairable to validate date and month
+DAY = [range(1, 31, 1)]
+MONTH = [range(1, 7, 1)]
+
 
 @app.after_request
 def after_request(response):
@@ -27,13 +31,22 @@ def index():
     if request.method == "POST":
 
         # Adding the user's entry into the database
-        if not request.form.get("name") or not 
+        name = request.form.get("name")
+        day = request.form.get("day")
+        month = request.form.get("month")
+
+        if not day in DAY:
+            return redirect("/")
+        if not month in MONTH:
+            return redirect("/")
+        if name:
+            db.execute("INSERT INTO birthdays (name, day, month) VALUES (?, ?, ?)", name, day, month)
 
         return redirect("/")
 
     else:
 
-        # TODO: Display the entries in the database on index.html
+        # Displaying the entries in the database on index.html
 
         return render_template("index.html")
 
