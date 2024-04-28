@@ -62,7 +62,8 @@ def buy():
         if user[0]["cash"] < (share * quotedata["price"]):
             return apology("can't afford", 400)
 
-        key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
+        db.execute("INSERT INTO trades (id, symbol, shares, price) VALUES(?, ?, ?, ?)",
+                       session["user_id"], quotedata['symbol'], share, quotedata['price'])
 
         return redirect("/")
 
