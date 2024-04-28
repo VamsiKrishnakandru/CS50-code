@@ -59,9 +59,7 @@ def buy():
         if share < 1:
             return apology("invalid shares", 400)
 
-        print(user["cash"])
-
-        if user["cash"] < (share * quotedata["price"]):
+        if user[0]["cash"] < (share * quotedata["price"]):
             return apology("can't afford", 400)
 
         key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
