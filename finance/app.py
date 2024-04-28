@@ -115,11 +115,14 @@ def register():
     if request.method == "POST":
         rows = db.execute("SELECT username FROM users")
         if not request.form.get("username"):
-            apology("username is blank", 403)
+            apology("username is blank", 400)
         for row in rows:
             if request.form.get("username") == rows["username"]:
-                apology("username already exists", 403)
-        if 
+                apology("username already exists", 400)
+        if not request.form.get("password") or not request.form.get("confirmation"):
+            apology("password is blank", 400)
+        if request.form.get("password") != request.form.get("confirmation"):
+            apology("passwords don't match", 400)
 
     return apology("TODO")
 
