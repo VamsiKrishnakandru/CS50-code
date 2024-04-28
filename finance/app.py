@@ -124,6 +124,10 @@ def register():
         if request.form.get("password") != request.form.get("confirmation"):
             apology("passwords don't match", 400)
 
+        return render_template("register.html")
+
+    db.execute("INSERT INTO users ())
+
     return apology("TODO")
 
 
