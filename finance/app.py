@@ -42,8 +42,23 @@ def index():
 @login_required
 def buy():
     """Buy shares of stock"""
-    
-    return apology("TODO")
+    if request.method == "POST":
+        rows = db.execute("SELECT username FROM users")
+        if not request.form.get("username"):
+            return apology("username is blank", 400)
+        for row in rows:
+            if request.form.get("username") == row["username"]:
+                return apology("username already exists", 400)
+        if not request.form.get("password"):
+            return apology("password is blank", 400)
+        if request.form.get("password") != request.form.get("confirmation"):
+            return apology("passwords don't match", 400)
+
+        key = db.execute("INSERT INTO users (username, hash) VALUES (?, ?)", request.form.get("username"), generate_password_hash(request.form.get("password"), method='pbkdf2', salt_length=16))
+
+        return redirect("/", key=key)
+
+    return render_template("buy.html")
 
 
 @app.route("/history")
