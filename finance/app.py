@@ -210,4 +210,11 @@ def sell():
             return apology("symbol not owned", 400)
         if portfolio[0]["SUM(shares)"] < share:
             return apology("TOO MANY SHARES", 400)
+        currentprice = quotedata['price'] * share
+        cash = user[0]["cash"]
+        db.execute("UPDATE users SET cash = ? WHERE id = ?", cash + currentprice, session["user_id"])
+        db.execute("INSERT INTO trades (id, symbol, name, shares, price) VALUES(?, ?, ?, ?, ?)",
+                       session["user_id"], stock_quote['symbol'], stock_quote['name'], -int(shares_nbr), stock_quote['price'])
+        flash('Sold!')
+
     return apology("TODO")
