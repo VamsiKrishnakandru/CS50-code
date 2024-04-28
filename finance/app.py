@@ -194,7 +194,7 @@ def sell():
             return apology("invalid symbol", 400)
 
         shares = request.form.get("shares")
-        if not shares:
+        if not shares or not is_int(shares):
             return apology("invalid shares", 400)
         try:
             share = int(shares)
@@ -202,4 +202,11 @@ def sell():
             return apology("invalid shares", 400)
         if share < 1:
             return apology("invalid shares", 400)
+        if quotedata == None:
+            return apology("invalid symbol", 400)
+        portfolio = db.execute(
+            "SELECT id, symbol, SUM(shares) FROM trades WHERE id = ? AND symbol = ? GROUP BY symbol HAVING SUM(shares)>0 ", session["user_id"], stock_quote['symbol'])
+        user = db.execute("SELECT * FROM users WHERE id = ?", session["user_id"])
+        if portfolio[0]["SUM(shares)"] < share:
+            return apology("TOO MANY SHARES", 400)
     return apology("TODO")
