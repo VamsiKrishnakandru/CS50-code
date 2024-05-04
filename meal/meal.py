@@ -5,13 +5,14 @@ def main():
         if time[2] == "a.m.":
             convert(time[0])
         else:
-            convert(time[0])
+            convert(f"{int(time[0]) + 12}")
     else:
         convert(time[0])
 
 
 def convert(time):
     hours, minutes = time.split(":")
+    hours
 
 
 if __name__ == "__main__":
