@@ -3,16 +3,23 @@ def main():
     time = input("Enter the time: ").strip().lower().partition(" ")
     if time[2] == "a.m." or time[2] == "p.m.":
         if time[2] == "a.m.":
-            convert(time[0])
+            hours = convert(time[0])
         else:
-            convert(f"{int(time[0]) + 12}")
+            hours = convert(f"{int(time[0]) + 12}")
     else:
-        convert(time[0])
+        hours = convert(time[0])
+    if 7 <= hours <= 8:
+        print("breakfast time")
+    elif 12 <= hours <= 13:
+        print("lunch time")
+    elif 18 <= hours <= 19:
+        print("dinner time")
 
 
 def convert(time):
     hours, minutes = time.split(":")
-    hours = float(hours) + float(minutes) / 60 * 100;
+    hours = float(hours) + float(minutes) / 60 * 100
+    return hours
 
 
 if __name__ == "__main__":
