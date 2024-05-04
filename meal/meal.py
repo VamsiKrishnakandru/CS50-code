@@ -1,7 +1,6 @@
 # Prompt the user for the time
-if input("Enter the time: ").rfind()
+time = input("Enter the time: ").partition(" ")
 
 
 
 print(time)
-print(meridian)
