@@ -7,15 +7,16 @@ def main():
 
 
 def is_valid(s):
-    if s.isalum() or s.isaplha:
-        return False
-    for character in s[0:2]:
-        if character.isalpha() == False:
+    if s.isalum() or s.isaplha():
+        for character in s[0:2]:
+            if character.isalpha() == False:
+                return False
+        if len(s) < 2 or len(s) > 6:
             return False
-    if len(s) < 2 or len(s) > 6:
+        for character in s:
+            if int(character) in range(0, 9):
+    else:
         return False
-    for character in s:
-        if int(character) in range(0, 9):
 
 
 
