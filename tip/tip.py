@@ -7,11 +7,12 @@ def main():
 
 def dollars_to_float(d):
     # Converting str to float
-    return d.
+    return float(d.replace("$", ""))
 
 
 def percent_to_float(p):
-    # TODO
+    # Converting percent string to float
+    return float(p.replace("%", ""))
 
 
 main()
