@@ -6,6 +6,9 @@ total_user_amount = 0
 # Start another loop to check for user input crosses the coke_amount
 while total_user_amount < coke_amount:
 
+    # Initialize the user_input
+    user_input = 0
+
     # Start another loop to continously prompt the user to enter correct denomiation of the coin
     while user_input != 5 and user_input != 10 and user_input != 25:
         user_input = int(input("Insert Coin: "))
