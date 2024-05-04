@@ -1,7 +1,9 @@
 # Prompt the user for the input file
 filename = input("Enter the filename: ")
 
-match filename.strip().lower().rsplit(sep=".", maxsplit=1)[1]:
+list = filename.strip().lower().rsplit(sep=".", maxsplit=1)
+
+match list[1]:
     case "gif":
         print("image/gif")
     case "jpg" | "jpeg":
