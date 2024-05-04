@@ -1,6 +1,9 @@
 def main():
+
     # Prompt the user for the time
     time = input("Enter the time: ").strip().lower().partition(" ")
+
+    # Check if the user has given am or pm in the input
     if time[2] == "a.m." or time[2] == "p.m.":
         if time[2] == "a.m.":
             hours = convert(time[0])
@@ -9,6 +12,8 @@ def main():
             hours += 12
     else:
         hours = convert(time[0])
+
+    # Check for what time is it
     if 7.0 <= hours <= 8.0:
         print("breakfast time")
     elif 12.0 <= hours <= 13.0:
@@ -20,7 +25,6 @@ def main():
 def convert(time):
     hours, minutes = time.split(":")
     hours = float(hours) + (float(minutes) / 60)
-    print(hours)
     return hours
 
 
