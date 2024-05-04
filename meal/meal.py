@@ -18,6 +18,7 @@ def main():
 
 
 def convert(time):
+    print(time)
     hours, minutes = time.split(":")
     hours = float(hours) + (float(minutes) / 60) * 100
     print(hours)
