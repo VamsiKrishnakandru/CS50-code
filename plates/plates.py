@@ -16,7 +16,8 @@ def is_valid(s):
         if s.isalnum():
             if s[len(s) - 1].isalpha():
                 return False
-            
+            for char in s:
+                if char.
     else:
         return False
 
