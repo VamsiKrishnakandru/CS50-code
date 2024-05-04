@@ -16,8 +16,13 @@ def is_valid(s):
         if s.isalnum():
             if s[len(s) - 1].isalpha():
                 return False
+            numstring = str()
             for char in s:
-                if char.
+                if char.isdigit():
+                    numstring += char
+            if numstring[0] == "0":
+                return False
+        return True
     else:
         return False
 
