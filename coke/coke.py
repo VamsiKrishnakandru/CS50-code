@@ -1,13 +1,21 @@
 # Initializing the cost of one coke
 coke_amount = 50
-
 user_input = 0
+total_user_amount = 0
 
-# Start a loop to continously prompt the user to enter correct denomiation of the coin
-for user_input in [5, 10, 25]:
+# Start another loop to check for user input crosses the coke_amount
+while total_user_amount > coke_amount:
 
-    
+    # Start another loop to continously prompt the user to enter correct denomiation of the coin
+    for user_input in [5, 10, 25]:
+        user_input = int(input("Insert Coin: "))
 
-    # Start another loop to check for user input crosses the coke_amount
-    while
+    # Add the user_input to total_user_amount
+    total_user_amount += user_amount
+
+    # Print the Amount Due
+    print(f"Amount Due: {coke_amount - total_user_amount}")
+
+# Print the Changed Owed
+print(f"Changed Owed: {total_user_amount - coke_amount}")
 
