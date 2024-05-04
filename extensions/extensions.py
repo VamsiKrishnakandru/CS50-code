@@ -3,7 +3,8 @@ filename = input("Enter the filename: ")
 
 list = filename.strip().lower().rsplit(sep=".", maxsplit=1)
 
-match list[1]:
+if len(list) == 2:
+    match list[1]:
     case "gif":
         print("image/gif")
     case "jpg" | "jpeg":
