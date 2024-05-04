@@ -12,7 +12,8 @@ def is_valid(s):
             return False
     if len(s) < 2 or len(s) > 6:
         return False
-    
+    for character in s:
+        
 
 
 
