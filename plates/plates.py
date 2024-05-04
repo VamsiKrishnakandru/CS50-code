@@ -16,7 +16,7 @@ def is_valid(s):
         if s.isalnum():
             numstring = str()
             for i in range(len(s)):
-                if s[i].isdigit() and s[i + 1].isalpha():
+                if s[i - 1].isdigit() and s[i].isalpha():
                     return False
                 elif s[i].isdigit():
                     numstring += s[i]
