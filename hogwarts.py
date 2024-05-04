@@ -12,3 +12,6 @@ for student in students:
 for i in range(len(students)):
     print(i + 1, students[i])
 
+for student in student1:
+    print(student, student1[student], sep=", ")
+
