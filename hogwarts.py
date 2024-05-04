@@ -21,3 +21,5 @@ for i in range(len(students)):
 for student in student1:
     print(student, student1[student], sep=", ")
 
+for student in student2:
+    print(student["name"], student["house"], student["patronus"], sep=", ")
