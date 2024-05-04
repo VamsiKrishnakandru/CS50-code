@@ -6,7 +6,8 @@ def main():
 
 
 def dollars_to_float(d):
-    # TODO
+    # Converting str to float
+    return d.
 
 
 def percent_to_float(p):
