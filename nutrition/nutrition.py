@@ -4,7 +4,7 @@ fruit = input("Enter the fruit: ")
 match fruit.lower():
     case "apple":
         print("Calories: 130")
-    case "avocado california":
+    case "avocado":
         print("Calories: 50")
     case "banana":
         print("Calories: 110")
