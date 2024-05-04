@@ -2,7 +2,9 @@
 answer = input("Greeting: ")
 
 # Check the answer
-if answer.strip() == "42" or answer.lower().strip() == "forty-two" or answer.lower().strip() == "forty two":
-    print("Yes")
+if answer.lower().strip().startswith("hello"):
+    print("0")
+elif answer.lower().strip().startswith("h"):
+    print("20")
 else:
-    print("No")
+    print("100")
