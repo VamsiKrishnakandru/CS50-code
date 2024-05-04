@@ -1,6 +1,7 @@
 def main():
     # Prompt the user for the time
     time = input("Enter the time: ").strip().lower().partition(" ")
+    print(time)
     if time[2] == "a.m." or time[2] == "p.m.":
         if time[2] == "a.m.":
             hours = convert(time[0])
