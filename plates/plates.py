@@ -13,15 +13,14 @@ def is_valid(s):
                 return False
         if len(s) < 2 or len(s) > 6:
             return False
-        if s.isalnum():
-            numstring = ""
-            for i in range(1, len(s)):
-                if s[i - 1].isdigit() and s[i].isalpha():
-                    return False
-                elif s[i].isdigit():
-                    numstring += s[i]
-            if numstring[0] == "0":
+        numstring = ""
+        for i in range(1, len(s)):
+            if s[i - 1].isdigit() and s[i].isalpha():
                 return False
+            elif s[i].isdigit():
+                numstring += s[i]
+        if numstring[0] == "0":
+            return False
         return True
     else:
         return False
