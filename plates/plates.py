@@ -19,7 +19,7 @@ def is_valid(s):
                 return False
             elif s[i].isdigit():
                 numstring += s[i]
-        if numstring[1] == "0":
+        if len(numstring) > 1 and numstring[1] == "0":
             return False
         return True
     else:
