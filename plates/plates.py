@@ -14,8 +14,6 @@ def is_valid(s):
         if len(s) < 2 or len(s) > 6:
             return False
         if s.isalnum():
-            if s[len(s) - 1].isalpha():
-                return False
             numstring = str()
             for char in s:
                 if char.isdigit():
