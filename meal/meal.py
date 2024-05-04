@@ -12,7 +12,7 @@ def main():
 
 def convert(time):
     hours, minutes = time.split(":")
-    hours
+    hours = float(hours) + float(minutes) / 60 * 100;
 
 
 if __name__ == "__main__":
