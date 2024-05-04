@@ -1,5 +1,7 @@
 # Prompt the user for the time
-time, meridian = input("Enter the time: ").split(" ")
+if input("Enter the time: ").rfind()
+
+
 
 print(time)
 print(meridian)
