@@ -6,5 +6,6 @@
         "string_view": "c",
         "stdbool.h": "c",
         "resource.h": "c"
-    }
+    },
+    "python.REPL.enableREPLSmartSend": false
 }
