@@ -12,6 +12,7 @@ while total_user_amount < coke_amount:
     # Start another loop to continously prompt the user to enter correct denomiation of the coin
     while user_input != 5 and user_input != 10 and user_input != 25:
         user_input = int(input("Insert Coin: "))
+        print(f"Amount Due: {coke_amount - total_user_amount}")
 
     # Add the user_input to total_user_amount
     total_user_amount += user_input
@@ -21,5 +22,5 @@ while total_user_amount < coke_amount:
         print(f"Amount Due: {coke_amount - total_user_amount}")
 
 # Print the Changed Owed
-print(f"Changed Owed: {total_user_amount - coke_amount}")
+print(f"Change Owed: {total_user_amount - coke_amount}")
 
