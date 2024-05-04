@@ -5,6 +5,9 @@ camel_case = input("camelCase: ")
 print("snake_case: ", end="")
 
 for charactor in camel_case:
-    print(charactor, end="")
+    if charactor.isupper():
+        print("_" + charactor.lower(), end="")
+    else:
+        print(charactor, end="")
 
 print("")
