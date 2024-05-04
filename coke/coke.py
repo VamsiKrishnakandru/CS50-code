@@ -4,7 +4,7 @@ user_input = 0
 total_user_amount = 0
 
 # Start another loop to check for user input crosses the coke_amount
-while total_user_amount > coke_amount:
+while total_user_amount < coke_amount:
 
     # Start another loop to continously prompt the user to enter correct denomiation of the coin
     for user_input in [5, 10, 25]:
