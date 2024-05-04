@@ -1,2 +1,15 @@
-# Prompt the user for the vanity plate
-vanity_plate = input(")
+def main():
+    plate = input("Plate: ")
+    if is_valid(plate):
+        print("Valid")
+    else:
+        print("Invalid")
+
+
+def is_valid(s):
+    for character in s[0:2]:
+        if character.isalpha():
+            
+
+
+main()
