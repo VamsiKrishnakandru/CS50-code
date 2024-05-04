@@ -14,8 +14,8 @@ while total_user_amount < coke_amount:
     total_user_amount += user_input
 
     # Print the Amount Due
-    if 
-    print(f"Amount Due: {coke_amount - total_user_amount}")
+    if coke_amount > total_user_amount:
+        print(f"Amount Due: {coke_amount - total_user_amount}")
 
 # Print the Changed Owed
 print(f"Changed Owed: {total_user_amount - coke_amount}")
