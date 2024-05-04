@@ -9,7 +9,11 @@ def main():
 def is_valid(s):
     for character in s[0:2]:
         if character.isalpha() == False:
-            print("Invalid")
+            return False
+    if len(s) < 2 or len(s) > 6:
+        return False
+    
+
 
 
 
