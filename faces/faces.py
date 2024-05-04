@@ -1,3 +1,4 @@
+# replaces the text with emojis
 def convert(text):
     return text.replace(":)", "🙂").replace(":(", "🙁")
 
