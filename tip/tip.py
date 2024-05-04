@@ -12,7 +12,7 @@ def dollars_to_float(d):
 
 def percent_to_float(p):
     # Converting percent string to float
-    return float(p.replace("%", ""))
+    return float(p.replace("%", "")) / 100
 
 
 main()
