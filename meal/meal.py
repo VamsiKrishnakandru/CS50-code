@@ -1,7 +1,6 @@
 def main():
     # Prompt the user for the time
     time = input("Enter the time: ").strip().lower().partition(" ")
-    print(time)
     if time[2] == "a.m." or time[2] == "p.m.":
         if time[2] == "a.m.":
             hours = convert(time[0])
@@ -10,11 +9,11 @@ def main():
             hours += 12
     else:
         hours = convert(time[0])
-    if 7 <= hours <= 8:
+    if 7.0 <= hours <= 8.0:
         print("breakfast time")
-    elif 12 <= hours <= 13:
+    elif 12.0 <= hours <= 13.0:
         print("lunch time")
-    elif 18 <= hours <= 19:
+    elif 18.0 <= hours <= 19.0:
         print("dinner time")
 
 
