@@ -3,10 +3,10 @@ x, y, z = input("Enter the arithematic expression: ").split(" ")
 
 match y:
     case "+":
-        print(f"{int(x) + int(y)}")
+        print(f"float{int(x) + int(z)}")
     case "-":
-        print("image/jpeg")
+        print(f"{int(x) - int(z)}")
     case "*":
-        print("image/png")
+        print(f"{int(x) * int(z)}")
     case "/":
-        print("application/pdf")
+        print(f"{int(x) / int(z)}")
