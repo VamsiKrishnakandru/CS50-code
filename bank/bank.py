@@ -3,8 +3,8 @@ answer = input("Greeting: ")
 
 # Check the answer
 if answer.lower().strip().startswith("hello"):
-    print("0")
+    print("$0")
 elif answer.lower().strip().startswith("h"):
-    print("20")
+    print("$20")
 else:
-    print("100")
+    print("$100")
