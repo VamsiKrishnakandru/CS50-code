@@ -8,6 +8,7 @@ def main():
 
 def is_valid(s):
     if s.isalum() == False:
+        return False
     for character in s[0:2]:
         if character.isalpha() == False:
             return False
