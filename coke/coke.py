@@ -11,7 +11,7 @@ while total_user_amount < coke_amount:
         user_input = int(input("Insert Coin: "))
 
     # Add the user_input to total_user_amount
-    total_user_amount += user_amount
+    total_user_amount += user_input
 
     # Print the Amount Due
     print(f"Amount Due: {coke_amount - total_user_amount}")
