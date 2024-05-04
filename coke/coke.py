@@ -7,13 +7,14 @@ total_user_amount = 0
 while total_user_amount < coke_amount:
 
     # Start another loop to continously prompt the user to enter correct denomiation of the coin
-    for user_input not in [5, 10, 25]:
+    if user_input not in [5, 10, 25]:
         user_input = int(input("Insert Coin: "))
 
     # Add the user_input to total_user_amount
     total_user_amount += user_input
 
     # Print the Amount Due
+    if 
     print(f"Amount Due: {coke_amount - total_user_amount}")
 
 # Print the Changed Owed
