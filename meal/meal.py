@@ -3,4 +3,4 @@ time = input("Enter the time: ").partition(" ")
 
 
 
-print(time)
+print(time[2])
