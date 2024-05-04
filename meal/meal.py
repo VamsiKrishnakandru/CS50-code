@@ -6,7 +6,8 @@ def main():
         if time[2] == "a.m.":
             hours = convert(time[0])
         else:
-            hours = convert(f"{int(time[0]) + 12}")
+            hours = convert(time[0])
+            hours += 12
     else:
         hours = convert(time[0])
     if 7 <= hours <= 8:
